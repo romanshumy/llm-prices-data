@@ -241425,12 +241425,40 @@
       },
       {
         "date": "2026-11-30",
-        "input_per_mtok": 0.0347,
-        "output_per_mtok": 0.139,
-        "cached_input_per_mtok": 0.0014,
+        "input_per_mtok": 0.0695,
+        "output_per_mtok": 0.278,
+        "cached_input_per_mtok": 0.0028,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.0347,
+            "new": 0.0695,
+            "direction": "up",
+            "change_pct": 100.3
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.139,
+            "new": 0.278,
+            "direction": "up",
+            "change_pct": 100.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.0014,
+            "new": 0.0028,
+            "direction": "up",
+            "change_pct": 100.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.tencent.com/document/product/1823/130055",
+        "captured_at": "2026-11-30T14:22:02Z",
+        "snapshot": "data/evidence/tencent-hy4-flash/2026-11-30.txt",
+        "sha": "f0b0ba19e0"
       }
     ]
   },

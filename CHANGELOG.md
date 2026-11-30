@@ -9,6 +9,7 @@ did not re-price. It is listed here for the record, not as a market move.
 
 ## 2026-11-30
 
+- **Hy4 flash** price change — input $0.0347 → $0.0695, output $0.139 → $0.278, cached input $0.0014 → $0.0028 per 1M tokens
 - **Pareto** removed/retired
 
 ## 2026-11-26
