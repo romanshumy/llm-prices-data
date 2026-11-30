@@ -51,7 +51,7 @@
       "mid-tier"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.ai21.com/pricing"
   },
   {
@@ -280,7 +280,7 @@
     "last_updated": "2026-08-06",
     "released_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "released_verified": "2026-08-06",
-    "status_verified": "2026-10-09",
+    "status_verified": "2026-11-23",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
@@ -381,7 +381,7 @@
     "last_updated": "2026-11-16",
     "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
     "released_verified": "2026-11-16",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
@@ -413,7 +413,7 @@
     "last_updated": "2026-08-15",
     "released_source": "https://qwen.ai/blog?id=qwen3.8",
     "released_verified": "2026-08-03",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
@@ -473,7 +473,7 @@
     "last_updated": "2026-08-28",
     "released_source": "https://openrouter.ai/qwen/qwen3.8-27b",
     "released_verified": "2026-08-28",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
@@ -994,7 +994,7 @@
     ],
     "featured": false,
     "last_updated": "2026-06-25",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://aws.amazon.com/nova/pricing/"
   },
   {
@@ -1025,7 +1025,7 @@
     ],
     "last_updated": "2026-07-02",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   {
@@ -1432,7 +1432,7 @@
     "last_updated": "2026-09-23",
     "released_source": "https://www.anthropic.com/news/claude-opus-5-5",
     "released_verified": "2026-09-23",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   {
@@ -1449,43 +1449,26 @@
       "image"
     ],
     "released": "2025-09-29",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": false,
     "parameters": null,
-    "description": "Deprecated: Anthropic retires Claude Sonnet 4.5 from the Claude API on 2026-11-30, after which requests to it fail. Until then it is still sold at $3/$15 per 1M tokens. Sonnet-tier model with hybrid reasoning; Anthropic recommends Sonnet 5.5 instead.",
+    "description": "Retired from the Claude API on 2026-11-30; requests to it now fail. Sonnet-tier model with hybrid reasoning, last priced at $3/$15 per 1M tokens. Use Sonnet 5.5 instead.",
     "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
     "tags": [
       "reasoning",
       "mid-tier",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-10-11",
+    "last_updated": "2026-11-30",
     "source": "firecrawl_scrape",
     "status_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "status_verified": "2026-10-11",
     "shutdown_date": "2026-11-30",
     "superseded_by": "anthropic-claude-sonnet-5-5",
-    "availability_note": "Anthropic deprecated Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) on 2026-09-30 and retires it from the Claude API on 2026-11-30. It stays available, billed at the listed rate, until that date; Anthropic's recommended replacement is Claude Sonnet 5.5.",
-    "scheduled_price_change": {
-      "effective_at": "2026-11-30T09:00:00Z",
-      "announced_on": "2026-10-11",
-      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "reason": "Anthropic retirement of claude-sonnet-4-5-20250929 on the Claude API",
-      "decided_in": "MOD-1578",
-      "set": {
-        "status": "Retired",
-        "retired_on": "2026-11-30",
-        "tags": [
-          "reasoning",
-          "mid-tier",
-          "multimodal",
-          "retired"
-        ],
-        "description": "Retired from the Claude API on 2026-11-30; requests to it now fail. Sonnet-tier model with hybrid reasoning, last priced at $3/$15 per 1M tokens. Use Sonnet 5.5 instead.",
-        "availability_note": "Retired from the Claude API 2026-11-30 (deprecated 2026-09-30). Anthropic's recommended replacement is Claude Sonnet 5.5."
-      }
-    }
+    "availability_note": "Retired from the Claude API 2026-11-30 (deprecated 2026-09-30). Anthropic's recommended replacement is Claude Sonnet 5.5.",
+    "retired_on": "2026-11-30"
   },
   {
     "id": "anthropic-claude-sonnet-4",
@@ -1666,7 +1649,7 @@
     ],
     "featured": true,
     "last_updated": "2026-08-22",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.cohere.com/docs/command-a"
   },
   {
@@ -1812,7 +1795,7 @@
     "source": "verified",
     "released_source": "https://api-docs.deepseek.com/news/news261017",
     "released_verified": "2026-10-18",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://api-docs.deepseek.com/quick_start/pricing",
     "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $0.30 input (cache miss) / $0.006 input (cache hit) / $1.20 output per 1M tokens. Off-peak is exactly half: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; every other hour, and all of Saturday and Sunday, is off-peak. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Third-party catalogues that quote this model at $0.15/$0.60 per 1M are printing the OFF-PEAK tier, not a different rate card."
   },
@@ -1967,7 +1950,7 @@
     "last_updated": "2026-09-11",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://api-docs.deepseek.com/quick_start/pricing",
     "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $1.32 input / $0.044 cached input / $3.96 output per 1M tokens. Off-peak is exactly half: $0.66 / $0.022 / $1.98. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; every other hour, and all of Saturday and Sunday, is off-peak. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Until 16:00 UTC on 2026-08-16 this model billed a single flat $0.435 / $0.003625 / $0.87. These rates were announced on 2026-09-10 to stop being purchasable at 2026-09-14T04:00Z; DeepSeek withdrew that on 2026-09-11, stating the billing method is unchanged past 2026-09-14, so they remain the live rates."
   },
@@ -2121,7 +2104,7 @@
     "last_updated": "2026-08-28",
     "released_source": "https://z.ai/blog/glm-5.3",
     "released_verified": "2026-08-28",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.fireworks.ai/serverless/pricing"
   },
   {
@@ -2505,7 +2488,7 @@
     "featured": false,
     "last_updated": "2026-09-24",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://fireworks.ai/models/fireworks/ember-1"
   },
   {
@@ -2725,7 +2708,7 @@
     "last_updated": "2026-10-14",
     "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "released_verified": "2026-10-14",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -3372,7 +3355,7 @@
       "fast"
     ],
     "last_updated": "2026-08-14",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://developers.cloudflare.com/workers-ai/models/granite-4.0-h-micro/",
     "availability_note": "This row is IBM's HYBRID 3B (4 attention / 36 Mamba2 layers), not the dense 3B Granite 4.0 Micro that IBM ships alongside it. The two are separate models on IBM's own model cards, and only the hybrid has a per-token price: Cloudflare Workers AI serves @cf/ibm-granite/granite-4.0-h-micro, while Artificial Analysis states the dense Granite 4.0 Micro \"is not currently available through any API providers we benchmark\". Until 2026-08-14 we published this price under the dense model's name and benchmarks; OpenRouter titles the same granite-4.0-h-micro slug \"IBM: Granite 4.0 Micro\", which is how the two were conflated. This is Cloudflare's price for hosting IBM's model, not a price from IBM: IBM's watsonx.ai rate card lists granite-4h-micro as \"Not available\" for per-million-token pay-as-you-go while pricing its siblings on the same table (granite-4h-small is USD 0.0636 in / USD 0.265 out), and sells it only as hourly on-demand GPU hosting, which is not comparable per token. The output rate is $0.112 to three decimals on Cloudflare's Workers AI pricing table; the model page rounds it to $0.11."
   },
@@ -3496,7 +3479,7 @@
     ],
     "last_updated": "2026-10-20",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.inceptionlabs.ai/get-started/models"
   },
   {
@@ -3831,7 +3814,7 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/01/minimax-releases-minimax-m3-with-msa-architecture-supporting-1m-token-context-native-multimodality-and-agentic-coding/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
   },
   {
@@ -3864,7 +3847,7 @@
     ],
     "last_updated": "2026-10-20",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
   },
   {
@@ -3890,7 +3873,7 @@
     ],
     "featured": false,
     "last_updated": "2026-06-25",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://mistral.ai/pricing/api/",
     "availability_note": "Tracks Mistral's Codestral alias (codestral-latest), which today serves Codestral 25.08 — the $0.30/$0.90 price and 256K context shown are that version's. The 2024-05-29 date is the Codestral family's debut, not the version being served: Mistral retired the original codestral-2405 on 2025-06-16 and codestral-2501 on 2025-11-30. For the pinned version see Codestral 2508."
   },
@@ -4063,7 +4046,7 @@
     "featured": false,
     "last_updated": "2026-10-29",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://mistral.ai/pricing/api/"
   },
   {
@@ -4514,7 +4497,7 @@
     "last_updated": "2026-10-23",
     "released_source": "https://platform.kimi.ai/docs/pricing/chat",
     "released_verified": "2026-10-23",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.kimi.ai/docs/pricing/chat"
   },
   {
@@ -4547,7 +4530,7 @@
     "last_updated": "2026-10-23",
     "released_source": "https://platform.kimi.ai/docs/pricing/chat",
     "released_verified": "2026-10-23",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.kimi.ai/docs/pricing/chat"
   },
   {
@@ -4893,7 +4876,7 @@
     "featured": true,
     "last_updated": "2026-09-03",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://developers.openai.com/api/docs/pricing"
   },
   {
@@ -5026,7 +5009,7 @@
     "featured": false,
     "last_updated": "2026-11-17",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://developers.openai.com/api/docs/pricing"
   },
   {
@@ -5387,7 +5370,7 @@
     ],
     "featured": true,
     "last_updated": "2026-07-03",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.openai.com/docs/pricing"
   },
   {
@@ -5662,7 +5645,7 @@
     "featured": false,
     "last_updated": "2026-10-05",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.perplexity.ai/docs/agent-api/models"
   },
   {
@@ -5990,7 +5973,7 @@
     "featured": false,
     "last_updated": "2026-10-08",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
   },
   {
@@ -6021,7 +6004,7 @@
     "featured": false,
     "last_updated": "2026-10-08",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
   },
   {
@@ -6082,7 +6065,7 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/14/z-ai-launches-glm-5-2-with-a-usable-1m-token-context-two-thinking-effort-levels-and-no-benchmarks-at-launch/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.together.ai/pricing"
   },
   {
@@ -6111,7 +6094,7 @@
     "featured": false,
     "last_updated": "2026-10-22",
     "released_source": "https://openrouter.ai/z-ai/glm-5.3-prime",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
@@ -6514,7 +6497,7 @@
     "released_verified": "2026-07-25",
     "promo": false,
     "price_note": "$2.50 in / $0.50 cached / $7.50 out is Together's serverless rate, read from its pricing table on 2026-11-18. The table printed $1.50/$0.30/$4.50 on every weekly read from 2026-09-28 to 2026-11-02 and has printed $2.50/$0.50/$7.50 since the 2026-11-09 read; its serverless-models docs page prints the same $2.50/$0.50/$7.50. Together now matches Alibaba's first-party $2.50/$7.50 for the same model (the alibaba-qwen3-7-max row).",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.together.ai/pricing"
   },
   {
@@ -6549,7 +6532,7 @@
     "last_updated": "2026-11-24",
     "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
     "released_verified": "2026-11-18",
-    "status_verified": "2026-11-19",
+    "status_verified": "2026-11-24",
     "status_source": "https://www.together.ai/pricing"
   },
   {
@@ -6924,7 +6907,7 @@
     "last_updated": "2026-09-10",
     "released_source": "https://docs.z.ai/release-notes/new-released",
     "released_verified": "2026-09-10",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
   {
@@ -7080,7 +7063,7 @@
     "last_updated": "2026-09-10",
     "released_source": "https://docs.z.ai/release-notes/new-released",
     "released_verified": "2026-09-10",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
   {
@@ -7120,7 +7103,7 @@
     "last_updated": "2026-09-10",
     "released_source": "https://docs.z.ai/release-notes/new-released",
     "released_verified": "2026-09-10",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
   {
@@ -7384,7 +7367,7 @@
     "last_updated": "2026-08-28",
     "released_source": "https://z.ai/blog/glm-5.3",
     "released_verified": "2026-08-18",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
   {
@@ -7611,7 +7594,7 @@
     ],
     "featured": false,
     "last_updated": "2026-08-15",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.x.ai/developers/models/grok-4.20"
   },
   {
@@ -7641,7 +7624,7 @@
     "last_updated": "2026-09-22",
     "released_source": "https://docs.x.ai/developers/release-notes",
     "released_verified": "2026-09-21",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://docs.x.ai/developers/models/grok-4.7"
   },
   {
@@ -7828,7 +7811,7 @@
     "featured": false,
     "last_updated": "2026-11-04",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://longcat.ai/platform/docs/pricing/longcat-2.5"
   },
   {
@@ -8020,7 +8003,7 @@
     "featured": false,
     "last_updated": "2026-08-28",
     "source": "verified",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-30",
     "status_source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -8114,7 +8097,7 @@
     "featured": false,
     "last_updated": "2026-11-16",
     "source": "verified",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-23",
     "status_source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -8154,7 +8137,7 @@
     "featured": false,
     "last_updated": "2026-10-19",
     "source": "verified",
-    "status_verified": "2026-11-16",
+    "status_verified": "2026-11-30",
     "status_source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -8293,7 +8276,7 @@
     "released_verified": "2026-06-27",
     "last_updated": "2026-08-14",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://deepinfra.com/pricing"
   },
   {
@@ -8417,7 +8400,7 @@
     "released_verified": "2026-08-17",
     "last_updated": "2026-10-19",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://deepinfra.com/pricing",
     "availability_note": "The 256K context here is DeepInfra's, and it is what you get on this endpoint. NVIDIA's own model page and other catalogues advertise 1M tokens for the open weights, so the same model served elsewhere or self-hosted may accept a longer prompt than this row's price buys.",
     "price_note": "DeepInfra's own list price, per 1M tokens: deepinfra.com/pricing prints NVIDIA-Nemotron-3.5-Lightning at 256k context, \"$0.06 / $0.03 cached\" input and \"$0.16\" output, and DeepInfra's model API returns the same rates. Until October 2026 DeepInfra listed it at $0.08 input, $0.04 cached and $0.20 output. Read 2026-10-18 and 2026-10-19."
@@ -8450,7 +8433,7 @@
     "featured": false,
     "last_updated": "2026-08-01",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -8516,7 +8499,7 @@
     "featured": false,
     "last_updated": "2026-08-01",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -8548,7 +8531,7 @@
     "featured": false,
     "last_updated": "2026-10-12",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -8584,7 +8567,7 @@
     "featured": false,
     "last_updated": "2026-08-01",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
   },
   {
@@ -8620,7 +8603,7 @@
     "featured": false,
     "last_updated": "2026-08-01",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
   },
   {
@@ -8655,7 +8638,7 @@
     "featured": false,
     "last_updated": "2026-11-21",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
   },
   {
@@ -8690,7 +8673,7 @@
     "featured": false,
     "last_updated": "2026-11-21",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
   },
   {
@@ -8726,7 +8709,7 @@
     "featured": false,
     "last_updated": "2026-09-05",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://dev.meta.ai/docs/pricing-rate-limits"
   },
   {
@@ -8800,7 +8783,7 @@
     "featured": false,
     "last_updated": "2026-09-05",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://dev.meta.ai/docs/pricing-rate-limits"
   },
   {
@@ -8909,7 +8892,7 @@
     "featured": false,
     "last_updated": "2026-09-11",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://sakana.ai/fugu/",
     "product_kind": {
       "kind": "orchestrator",
@@ -9083,7 +9066,7 @@
     "featured": false,
     "last_updated": "2026-10-19",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://console.upstage.ai/docs/models/solar-pro-4.md"
   },
   {
@@ -9212,7 +9195,7 @@
     "featured": false,
     "last_updated": "2026-10-19",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://openrouter.ai/relace/relace-search"
   },
   {
@@ -9242,7 +9225,7 @@
     "featured": false,
     "last_updated": "2026-10-19",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://openrouter.ai/relace/relace-apply-3"
   },
   {
@@ -9281,7 +9264,7 @@
     "featured": false,
     "last_updated": "2026-08-10",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.streamlake.com/product/wanqing"
   },
   {
@@ -9320,7 +9303,7 @@
     "featured": false,
     "last_updated": "2026-08-10",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://www.streamlake.com/product/wanqing"
   },
   {
@@ -9835,7 +9818,7 @@
     "last_updated": "2026-10-02",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://unbiased.ai/pricing/"
   },
   {
@@ -9925,7 +9908,7 @@
     "featured": false,
     "last_updated": "2026-11-23",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.apodex.ai/docs/pricing"
   },
   {
@@ -9956,7 +9939,7 @@
     "featured": false,
     "last_updated": "2026-11-23",
     "source": "verified",
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://platform.apodex.ai/docs/pricing"
   },
   {
@@ -10306,7 +10289,7 @@
     "last_updated": "2026-10-16",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-11-23",
+    "status_verified": "2026-11-30",
     "status_source": "https://moondream.ai/pricing"
   },
   {
