@@ -5861,6 +5861,38 @@
     "status_source": "https://docs.reka.ai/chat/models"
   },
   {
+    "id": "stepfun-step-5",
+    "provider": "StepFun",
+    "model": "Step 5",
+    "category": "mid-tier",
+    "input_per_mtok": 1.0,
+    "output_per_mtok": 2.7,
+    "cached_input_per_mtok": 0.1,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-11-30",
+    "released_source": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "status": "Current",
+    "open_source": false,
+    "description": "StepFun's flagship for agentic work, the general release that follows Step 5 Preview, sold on its Open Platform as step-5. It takes text, image and video input with a 1M-token context and up to 64K output tokens, and output tokens include its reasoning. StepFun says it uses fewer output tokens per task than the preview at the same per-token rate. StepFun has not released weights, so it is API-only. $1.00/$2.70 per 1M tokens.",
+    "pricing_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+    "tags": [
+      "mid-tier",
+      "multimodal",
+      "long-context",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-01",
+    "source": "verified",
+    "status_verified": "2026-12-01",
+    "status_source": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+  },
+  {
     "id": "stepfun-step-5-preview",
     "provider": "StepFun",
     "model": "Step 5 Preview",
@@ -5876,9 +5908,10 @@
     ],
     "released": "2026-10-08",
     "released_source": "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview",
-    "status": "Preview",
+    "status": "Deprecated",
     "open_source": false,
     "description": "StepFun's new flagship, released 2026-10-08 as a preview on its Open Platform and built for agentic work, coding and long-document tasks. It takes text, image and video input with a 1M-token context and up to 64K output tokens, and output tokens include its reasoning. StepFun has not released weights, so it is API-only. $1.00/$2.70 per 1M tokens.",
+    "availability_note": "StepFun has released Step 5 (step-5) as the general release of this preview, at the same $1.00/$2.70 rate. step-5-preview is still listed and sold on StepFun's rate card, and StepFun has published no shutdown date for it. Checked against StepFun's pricing and model lifecycle pages on 2026-12-01.",
     "pricing_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
     "tags": [
       "mid-tier",
@@ -5890,8 +5923,9 @@
     "featured": false,
     "last_updated": "2026-11-30",
     "source": "verified",
-    "status_verified": "2026-10-08",
-    "status_source": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    "status_verified": "2026-12-01",
+    "status_source": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "superseded_by": "stepfun-step-5"
   },
   {
     "id": "stepfun-step-3-7-flash",

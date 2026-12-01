@@ -243071,5 +243071,26 @@
         "changes": []
       }
     ]
+  },
+  "stepfun-step-5": {
+    "model": "Step 5",
+    "provider": "StepFun",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+        "captured_at": "2026-12-01T14:20:27Z",
+        "snapshot": "data/evidence/stepfun-step-5/2026-12-01.txt",
+        "sha": "9c5bfdfee9"
+      }
+    ]
   }
 }
