@@ -167369,12 +167369,40 @@
       },
       {
         "date": "2026-12-01",
-        "input_per_mtok": 0.95,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.15,
+        "input_per_mtok": 1.9,
+        "output_per_mtok": 6.0,
+        "cached_input_per_mtok": 0.3,
         "context_window": 262144,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.95,
+            "new": 1.9,
+            "direction": "up",
+            "change_pct": 100.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 4.0,
+            "new": 6.0,
+            "direction": "up",
+            "change_pct": 50.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.15,
+            "new": 0.3,
+            "direction": "up",
+            "change_pct": 100.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.sakana.ai/pricing",
+        "captured_at": "2026-11-06T11:06:17Z",
+        "snapshot": "data/evidence/sakana-namazu/2026-12-01.txt",
+        "sha": "5ce7d07509"
       }
     ]
   },

@@ -12,6 +12,7 @@ did not re-price. It is listed here for the record, not as a market move.
 - **Gemini 4 Argon** price change — input $2.00 → $4.00, output $10.00 → $20.00, cached input $0.10 → $0.20 per 1M tokens
 - **Gemini 4 Carbon** price change — input $2.00 → $4.00, output $10.00 → $20.00, cached input $0.10 → $0.20 per 1M tokens
 - **Step 5 Preview** price change — cached input $0.05 → $0.10 per 1M tokens
+- **Sakana Namazu** price change — input $0.95 → $1.90, output $4.00 → $6.00, cached input $0.15 → $0.30 per 1M tokens
 - **Clairic** price change — input $0.10 → $0.24 per 1M tokens
 
 ## 2026-11-30
