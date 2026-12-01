@@ -2657,9 +2657,9 @@
     "provider": "Google",
     "model": "Gemini 4 Argon",
     "category": "flagship",
-    "input_per_mtok": 2.0,
-    "output_per_mtok": 10.0,
-    "cached_input_per_mtok": 0.1,
+    "input_per_mtok": 4.0,
+    "output_per_mtok": 20.0,
+    "cached_input_per_mtok": 0.2,
     "context_window": 1048576,
     "modality": [
       "text",
@@ -2671,7 +2671,7 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Google's flagship reasoning model, generally available since 2026-10-13 — built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Currently $2/1M input and $10/1M output on Google's dated schedule, rising to $4/$20 on 2026-12-01. 1M-token context with native image, audio and video input.",
+    "description": "Google's flagship reasoning model, generally available since 2026-10-13 — built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the dated launch schedule ended. 1M-token context with native image, audio and video input.",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
       "flagship",
@@ -2679,33 +2679,12 @@
       "multimodal"
     ],
     "featured": true,
-    "promo": true,
-    "promo_price": {
-      "input_per_mtok": 2.0,
-      "output_per_mtok": 10.0,
-      "cached_input_per_mtok": 0.1
-    },
-    "promo_until": "2026-11-30",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-01T00:00:00Z",
-      "announced_on": "2026-10-14",
-      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "reason": "Google's dated pricing for Gemini 4 Argon prints $2.00/$10.00 through November 30 2026; the rate card's $4.00/$20.00 applies from December 1 2026",
-      "decided_in": "MOD-1604",
-      "set": {
-        "input_per_mtok": 4.0,
-        "output_per_mtok": 20.0,
-        "cached_input_per_mtok": 0.2,
-        "promo": false,
-        "promo_until": null,
-        "promo_price": null,
-        "description": "Google's flagship reasoning model, generally available since 2026-10-13 — built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the dated launch schedule ended. 1M-token context with native image, audio and video input.",
-        "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only) — the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The dated launch schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate."
-      }
-    },
-    "price_note": "Google's Gemini API pricing page prints a dated, two-phase schedule for this model on its Standard tier: $2.00 per 1M input tokens through November 30, 2026, rising to $4.00 on December 1, 2026, and $10.00 per 1M output tokens (thinking tokens included), rising to $20.00. Context caching follows the same dates ($0.10, then $0.20; implicit caching only). We publish the rate you would pay today and re-verify it before the changeover. Batch and Flex requests cost half the Standard rate. Google also sells a Priority tier at $3.60 input and $18.00 output through November 30 ($7.20 and $36.00 from December 1); OpenRouter lists that Priority route beside the Standard one. We publish the Standard rate.",
+    "promo": false,
+    "promo_price": null,
+    "promo_until": null,
+    "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only) — the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The dated launch schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate.",
     "availability_note": "Paid tier only: Google says Gemini 4 Argon is not available on the Gemini API Free tier or on the Google AI Pro plan. Generally available since October 13, 2026 through the Gemini API and Google AI Studio, and served on Google Cloud's Vertex AI. The 1,048,576-token window is shared by input and output; replies run up to 65,536 tokens by default, longer with Google's long-decode mode.",
-    "last_updated": "2026-10-14",
+    "last_updated": "2026-12-01",
     "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "released_verified": "2026-10-14",
     "status_verified": "2026-11-30",
@@ -2788,9 +2767,9 @@
     "provider": "Google",
     "model": "Gemini 4 Carbon",
     "category": "flagship",
-    "input_per_mtok": 2.0,
-    "output_per_mtok": 10.0,
-    "cached_input_per_mtok": 0.1,
+    "input_per_mtok": 4.0,
+    "output_per_mtok": 20.0,
+    "cached_input_per_mtok": 0.2,
     "context_window": 1048576,
     "modality": [
       "text",
@@ -2802,7 +2781,7 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Google's most capable reasoning model, generally available since 2026-11-10, built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Currently $2/1M input and $10/1M output on Google's introductory schedule, rising to $4/$20 on 2026-12-01. 1M-token context with native image, audio and video input.",
+    "description": "Google's most capable reasoning model, generally available since 2026-11-10, built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the introductory schedule ended. 1M-token context with native image, audio and video input.",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
       "flagship",
@@ -2810,33 +2789,12 @@
       "multimodal"
     ],
     "featured": false,
-    "promo": true,
-    "promo_price": {
-      "input_per_mtok": 2.0,
-      "output_per_mtok": 10.0,
-      "cached_input_per_mtok": 0.1
-    },
-    "promo_until": "2026-11-30",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-01T00:00:00Z",
-      "announced_on": "2026-11-13",
-      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "reason": "Google's dated pricing for Gemini 4 Carbon prints $2.00/$10.00 through November 30 2026; the rate card's $4.00/$20.00 applies from December 1 2026",
-      "decided_in": "MOD-1843",
-      "set": {
-        "input_per_mtok": 4.0,
-        "output_per_mtok": 20.0,
-        "cached_input_per_mtok": 0.2,
-        "promo": false,
-        "promo_until": null,
-        "promo_price": null,
-        "description": "Google's most capable reasoning model, generally available since 2026-11-10, built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the introductory schedule ended. 1M-token context with native image, audio and video input.",
-        "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only), the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The introductory schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate."
-      }
-    },
-    "price_note": "Google's Gemini API pricing page prints a dated, two-phase schedule for this model on its Standard tier: $2.00 per 1M input tokens through November 30, 2026, rising to $4.00 on December 1, 2026, and $10.00 per 1M output tokens (thinking tokens included), rising to $20.00. Context caching follows the same dates ($0.10, then $0.20; implicit caching only). We publish the rate you would pay today and re-verify it before the changeover. Batch and Flex requests cost half the Standard rate. Google also sells a Priority tier at $3.60 input and $18.00 output through November 30 ($7.20 and $36.00 from December 1). We publish the Standard rate.",
+    "promo": false,
+    "promo_price": null,
+    "promo_until": null,
+    "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only), the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The introductory schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate.",
     "availability_note": "Paid tier only: Google says Gemini 4 Carbon is not available on the Gemini API Free tier. Generally available since November 10, 2026 through the Gemini API and Google AI Studio; Google first released it on October 28 to a limited group of cyber defenders and trusted partners. The 1,048,576-token window is shared by input and output; replies run up to 65,536 tokens by default, longer with Google's long-decode mode.",
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-12-01",
     "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "released_verified": "2026-11-13",
     "status_verified": "2026-11-13",
@@ -5916,7 +5874,7 @@
     "category": "mid-tier",
     "input_per_mtok": 1.0,
     "output_per_mtok": 2.7,
-    "cached_input_per_mtok": 0.05,
+    "cached_input_per_mtok": 0.1,
     "context_window": 1000000,
     "modality": [
       "text",
@@ -5937,7 +5895,7 @@
       "preview"
     ],
     "featured": false,
-    "last_updated": "2026-10-08",
+    "last_updated": "2026-11-30",
     "source": "verified",
     "status_verified": "2026-10-08",
     "status_source": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
@@ -10011,7 +9969,7 @@
     "provider": "Cloudflare",
     "model": "Clairic",
     "category": "budget",
-    "input_per_mtok": 0.1,
+    "input_per_mtok": 0.24,
     "output_per_mtok": 0.0,
     "cached_input_per_mtok": null,
     "context_window": 65536,
@@ -10025,7 +9983,7 @@
     "open_source": false,
     "parameters": null,
     "description": "Cloudflare's extraction model, in preview on Workers AI. You send an input and a schema of typed fields (text, number, date, duration, list, estimate or forecast) and it returns one valid value per field, read from the input, worked out from it or predicted beyond it, or null when the input does not settle it. Each answer carries a confidence score and the probability that it is null; estimates and forecasts add a median and an 80% interval. It does not generate text. Up to four images can go with the input. No output charge; input is $0.10 per 1M tokens on a launch promo through 2026-11-30 and $0.24 per 1M from 2026-12-01.",
-    "price_note": "Cloudflare's own Workers AI pricing page lists @cf/cloudflare/clairic at a launch-promo $0.100 per M input tokens (9,091 neurons) until December 1, 2026, rising to $0.240 (21,818 neurons) from December 1. We publish the rate you would pay today and re-verify it before the changeover. The page prints no output rate, and Cloudflare's launch note says: \"Because it generates no tokens, there is no output token charge.\" So the $0 output here is Cloudflare's own published rate, not a missing number.",
+    "price_note": "Cloudflare's own Workers AI pricing page lists @cf/cloudflare/clairic at $0.240 per M input tokens (21,818 neurons) from December 1, 2026, when its launch promo of $0.100 ended, and prints no output rate. Cloudflare's launch note says Clairic generates no tokens, so there is no output token charge: the $0 output here is Cloudflare's own published rate, not a missing number.",
     "availability_note": "Hosted by Cloudflare on Workers AI as @cf/cloudflare/clairic, launched 2026-10-19 as a preview and billed against the Workers AI neuron allowance (10,000 neurons a day free, then pay-as-you-go). Cloudflare says it intends to release the weights soon; they are not published yet.",
     "pricing_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
     "tags": [
@@ -10033,28 +9991,11 @@
       "multimodal"
     ],
     "featured": false,
-    "last_updated": "2026-11-18",
+    "last_updated": "2026-12-01",
     "source": "verified",
-    "promo": true,
-    "promo_price": {
-      "input_per_mtok": 0.1,
-      "output_per_mtok": 0.0
-    },
-    "promo_until": "2026-11-30",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-01T00:00:00Z",
-      "announced_on": "2026-11-18",
-      "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
-      "reason": "Cloudflare's Workers AI pricing page prints a Clairic launch promo: $0.100 per M input tokens until December 1 2026, then $0.240 per M input tokens from December 1 2026",
-      "decided_in": "MOD-1889",
-      "set": {
-        "input_per_mtok": 0.24,
-        "promo": false,
-        "promo_until": null,
-        "promo_price": null,
-        "price_note": "Cloudflare's own Workers AI pricing page lists @cf/cloudflare/clairic at $0.240 per M input tokens (21,818 neurons) from December 1, 2026, when its launch promo of $0.100 ended, and prints no output rate. Cloudflare's launch note says Clairic generates no tokens, so there is no output token charge: the $0 output here is Cloudflare's own published rate, not a missing number."
-      }
-    },
+    "promo": false,
+    "promo_price": null,
+    "promo_until": null,
     "status_verified": "2026-11-18",
     "status_source": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
   },
