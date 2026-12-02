@@ -11,6 +11,7 @@ did not re-price. It is listed here for the record, not as a market move.
 
 - **Voxtral Small 24B** price change — output $0.40 → $0.30 per 1M tokens
 - **GPT-5.6 Sol** price change — input $4.00 → $5.00, output $20.00 → $30.00, cached input $0.40 → $0.50 per 1M tokens
+- **GLM-5.4** (Z.AI) launched — $1.4 in / $4.4 out per 1M tokens
 
 ## 2026-12-01
 

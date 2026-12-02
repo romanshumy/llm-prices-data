@@ -243881,5 +243881,26 @@
         "changes": []
       }
     ]
+  },
+  "zhipu-glm-5-4": {
+    "model": "GLM-5.4",
+    "provider": "Z.AI",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "input_per_mtok": 1.4,
+        "output_per_mtok": 4.4,
+        "cached_input_per_mtok": 0.26,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.z.ai/guides/overview/pricing",
+        "captured_at": "2026-12-02T05:02:28Z",
+        "snapshot": "data/evidence/zhipu-glm-5-4/2026-12-02.txt",
+        "sha": "85b62bc761"
+      }
+    ]
   }
 }

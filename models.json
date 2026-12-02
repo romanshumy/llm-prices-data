@@ -7356,6 +7356,38 @@
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
   {
+    "id": "zhipu-glm-5-4",
+    "provider": "Z.AI",
+    "model": "GLM-5.4",
+    "category": "flagship",
+    "input_per_mtok": 1.4,
+    "output_per_mtok": 4.4,
+    "cached_input_per_mtok": 0.26,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-11-23",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Z.AI's flagship model and its first built on a Loop Transformer architecture, which runs 28 layers of the GLM-5 base twice for deeper reasoning without more parameters. Video, image, text and file input, 1M-token context, 128K max output; thinking mode is always on. $1.40/$4.40 per 1M tokens, cached input $0.26, the same rate as GLM-5.3. Released to GLM Coding Plan subscribers on November 23, 2026, before Z.AI listed a per-token API rate. Z.AI says weights will be released but has given no date.",
+    "pricing_url": "https://docs.z.ai/guides/overview/pricing",
+    "tags": [
+      "flagship",
+      "multimodal",
+      "caching",
+      "long-context"
+    ],
+    "last_updated": "2026-12-02",
+    "released_source": "https://docs.z.ai/guides/llm/glm-5.4",
+    "released_verified": "2026-12-02",
+    "status_verified": "2026-12-02",
+    "status_source": "https://docs.z.ai/guides/overview/pricing"
+  },
+  {
     "id": "zhipu-glm-5-3-flash",
     "provider": "Z.AI",
     "model": "GLM-5.3-Flash",
