@@ -4247,7 +4247,7 @@
     "model": "Voxtral Small 24B",
     "category": "budget",
     "input_per_mtok": 0.1,
-    "output_per_mtok": 0.4,
+    "output_per_mtok": 0.3,
     "cached_input_per_mtok": null,
     "context_window": 128000,
     "modality": [
@@ -4258,14 +4258,14 @@
     "status": "Current",
     "open_source": true,
     "parameters": "24B",
-    "description": "Speech-to-text and audio understanding model. $0.10/$0.40 per 1M tokens.",
+    "description": "Speech-to-text and audio understanding model. $0.10/$0.30 per 1M tokens.",
     "pricing_url": "https://mistral.ai/pricing/api/",
     "tags": [
       "budget",
       "audio",
       "open-weights"
     ],
-    "last_updated": "2026-08-31",
+    "last_updated": "2026-12-01",
     "status_verified": "2026-08-31",
     "status_source": "https://docs.mistral.ai/models/overview"
   },
@@ -4706,9 +4706,9 @@
     "provider": "OpenAI",
     "model": "GPT-5.6 Sol",
     "category": "flagship",
-    "input_per_mtok": 4.0,
-    "output_per_mtok": 20.0,
-    "cached_input_per_mtok": 0.4,
+    "input_per_mtok": 5.0,
+    "output_per_mtok": 30.0,
+    "cached_input_per_mtok": 0.5,
     "context_window": 1050000,
     "modality": [
       "text",
@@ -4718,8 +4718,8 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "OpenAI's highest-intelligence GPT-5.6 tier. Sol/Terra/Luna are durable capability tiers replacing the numbered-variant scheme; Sol targets the hardest coding, agentic, and research workloads. 1.05M context, 128K max output, text + image input. $4/$20 per 1M tokens (cached input $0.40), down from $5/$30 on 2026-08-21. OpenAI called the $4/$20 rate promotional until 2026-11-30 but still prints it and has published no other rate.",
-    "price_note": "OpenAI's pricing page and model page still print $4 input / $0.40 cached input / $20 output per 1M tokens, and still call it promotional pricing with the sentence \"GPT-5.6 Sol’s promotional pricing is available until November 30, 2026.\" When we re-read both pages on December 1, 2026, OpenAI had published no other rate for this model. We show the rate OpenAI bills today and will reprice when OpenAI changes it. Until 2026-08-21 this model billed $5 input / $0.50 cached input / $30 output per 1M tokens. OpenAI's rate card also prices this model by context length: the tracked figure is the short-context tier, and prompts over the short-context threshold bill at the long-context tier of $8 input / $0.80 cached input / $10 cache write / $30 output per 1M tokens. Cache writes bill at 1.25x the uncached input rate.",
+    "description": "OpenAI's highest-intelligence GPT-5.6 tier. Sol/Terra/Luna are durable capability tiers replacing the numbered-variant scheme; Sol targets the hardest coding, agentic, and research workloads. 1.05M context, 128K max output, text + image input. $5/$30 per 1M tokens (cached input $0.50). OpenAI billed a promotional $4/$20 from 2026-08-21 to 2026-11-30, then returned to $5/$30.",
+    "price_note": "OpenAI's pricing page printed $5 input / $0.50 cached input / $30 output per 1M tokens for this model when we re-read it late on December 1, 2026. From 2026-08-21 until the promotion ended on 2026-11-30, OpenAI billed a promotional $4 input / $0.40 cached input / $20 output. The tracked figure is the short-context tier; OpenAI bills prompts over the short-context threshold at a separate long-context rate. Cache writes bill at 1.25x the uncached input rate.",
     "pricing_url": "https://platform.openai.com/docs/pricing",
     "tags": [
       "reasoning",
@@ -4727,7 +4727,7 @@
       "flagship"
     ],
     "featured": true,
-    "last_updated": "2026-08-21",
+    "last_updated": "2026-12-01",
     "source": "verified",
     "released_source": "https://openai.com/index/previewing-gpt-5-6-sol/",
     "released_verified": "2026-07-09",

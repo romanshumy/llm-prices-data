@@ -7,6 +7,11 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-02
+
+- **Voxtral Small 24B** price change — output $0.40 → $0.30 per 1M tokens
+- **GPT-5.6 Sol** price change — input $4.00 → $5.00, output $20.00 → $30.00, cached input $0.40 → $0.50 per 1M tokens
+
 ## 2026-12-01
 
 - **Gemini 4 Argon** price change — input $2.00 → $4.00, output $10.00 → $20.00, cached input $0.10 → $0.20 per 1M tokens
