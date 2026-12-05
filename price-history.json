@@ -246125,5 +246125,68 @@
         "changes": []
       }
     ]
+  },
+  "alibaba-qwen4-35b-a3b": {
+    "model": "Qwen4-35B-A3B",
+    "provider": "Alibaba",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.36,
+        "cached_input_per_mtok": null,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "captured_at": "2026-12-05T14:26:04Z",
+        "snapshot": "data/evidence/alibaba-qwen4-35b-a3b/2026-12-05.txt",
+        "sha": "45b2786afa"
+      }
+    ]
+  },
+  "amazon-ergo-1-0": {
+    "model": "Ergo 1.0",
+    "provider": "Amazon",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 3.0,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://aws.amazon.com/bedrock/pricing/",
+        "captured_at": "2026-12-05T14:30:12Z",
+        "snapshot": "data/evidence/amazon-ergo-1-0/2026-12-05.txt",
+        "sha": "a658f82654"
+      }
+    ]
+  },
+  "minimax-m4": {
+    "model": "MiniMax-M4",
+    "provider": "MiniMax",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "input_per_mtok": 0.8,
+        "output_per_mtok": 3.1,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+        "captured_at": "2026-12-05T14:22:15Z",
+        "snapshot": "data/evidence/minimax-m4/2026-12-05.txt",
+        "sha": "e876593871"
+      }
+    ]
   }
 }

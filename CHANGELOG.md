@@ -7,6 +7,12 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-05
+
+- **Qwen4-35B-A3B** (Alibaba) launched — $0.06 in / $0.36 out per 1M tokens
+- **Ergo 1.0** (Amazon) launched — $1.0 in / $3.0 out per 1M tokens
+- **MiniMax-M4** (MiniMax) launched — $0.8 in / $3.1 out per 1M tokens
+
 ## 2026-12-02
 
 - **Voxtral Small 24B** price change — output $0.40 → $0.30 per 1M tokens
