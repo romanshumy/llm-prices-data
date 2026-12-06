@@ -43248,7 +43248,7 @@
         "event": "correction",
         "changes": [],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://groq.com/pricing",
         "captured_at": "2026-07-04T15:49:20Z",
         "snapshot": "data/evidence/groq-gpt-oss-120b/2026-07-04.txt",
@@ -44064,12 +44064,33 @@
       },
       {
         "date": "2026-12-06",
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
+        "input_per_mtok": 0.33,
+        "output_per_mtok": 0.71,
         "cached_input_per_mtok": null,
         "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.15,
+            "new": 0.33,
+            "direction": "up",
+            "change_pct": 120.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.6,
+            "new": 0.71,
+            "direction": "up",
+            "change_pct": 18.3
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.groq.com/docs/models",
+        "captured_at": "2026-12-06T20:43:05Z",
+        "snapshot": "data/evidence/groq-gpt-oss-120b/2026-12-06.txt",
+        "sha": "7698e08088"
       }
     ]
   },
@@ -44161,7 +44182,7 @@
         "event": "correction",
         "changes": [],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://groq.com/pricing",
         "captured_at": "2026-07-04T15:49:22Z",
         "snapshot": "data/evidence/groq-gpt-oss-20b/2026-07-04.txt",
@@ -44977,12 +44998,33 @@
       },
       {
         "date": "2026-12-06",
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
+        "input_per_mtok": 0.17,
+        "output_per_mtok": 0.36,
         "cached_input_per_mtok": null,
         "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.075,
+            "new": 0.17,
+            "direction": "up",
+            "change_pct": 126.7
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.3,
+            "new": 0.36,
+            "direction": "up",
+            "change_pct": 20.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.groq.com/docs/models",
+        "captured_at": "2026-12-06T20:42:33Z",
+        "snapshot": "data/evidence/groq-gpt-oss-20b/2026-12-06.txt",
+        "sha": "7698e08088"
       }
     ]
   },

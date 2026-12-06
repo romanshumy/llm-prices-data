@@ -3077,8 +3077,8 @@
     "provider": "Groq",
     "model": "GPT-OSS 120B",
     "category": "fast",
-    "input_per_mtok": 0.15,
-    "output_per_mtok": 0.6,
+    "input_per_mtok": 0.33,
+    "output_per_mtok": 0.71,
     "cached_input_per_mtok": null,
     "context_window": 131072,
     "modality": [
@@ -3088,7 +3088,7 @@
     "status": "Current",
     "open_source": true,
     "parameters": "120B",
-    "description": "OpenAI's open-source 120B model on Groq. ~500 tokens/sec. $0.15/$0.60 per 1M.",
+    "description": "OpenAI's open-source 120B model on Groq. ~500 tokens/sec. $0.33/$0.71 per 1M.",
     "pricing_url": "https://console.groq.com/docs/models",
     "tags": [
       "fast",
@@ -3097,7 +3097,7 @@
     ],
     "speed_tps": 500,
     "featured": false,
-    "last_updated": "2026-07-04",
+    "last_updated": "2026-12-06",
     "source": "firecrawl_scrape",
     "status_verified": "2026-10-19",
     "status_source": "https://console.groq.com/docs/models"
@@ -3107,8 +3107,8 @@
     "provider": "Groq",
     "model": "GPT-OSS 20B",
     "category": "fast",
-    "input_per_mtok": 0.075,
-    "output_per_mtok": 0.3,
+    "input_per_mtok": 0.17,
+    "output_per_mtok": 0.36,
     "cached_input_per_mtok": null,
     "context_window": 131072,
     "modality": [
@@ -3118,7 +3118,7 @@
     "status": "Current",
     "open_source": true,
     "parameters": "20B",
-    "description": "OpenAI's open-source 20B model on Groq's LPU. ~1000 tokens/sec. $0.075/$0.30 per 1M.",
+    "description": "OpenAI's open-source 20B model on Groq's LPU. ~1000 tokens/sec. $0.17/$0.36 per 1M.",
     "pricing_url": "https://console.groq.com/docs/models",
     "tags": [
       "fast",
@@ -3127,7 +3127,7 @@
     ],
     "speed_tps": 1000,
     "featured": false,
-    "last_updated": "2026-07-04",
+    "last_updated": "2026-12-06",
     "source": "firecrawl_scrape",
     "status_verified": "2026-08-09",
     "status_source": "https://console.groq.com/docs/models"

@@ -7,6 +7,11 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-06
+
+- **GPT-OSS 120B** price change — input $0.15 → $0.33, output $0.60 → $0.71 per 1M tokens
+- **GPT-OSS 20B** price change — input $0.075 → $0.17, output $0.30 → $0.36 per 1M tokens
+
 ## 2026-12-05
 
 - **Qwen4-35B-A3B** (Alibaba) launched — $0.06 in / $0.36 out per 1M tokens
