@@ -2009,15 +2009,16 @@
     ],
     "released": "2026-04-24",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "1.6T (49B active)",
     "description": "DeepSeek's open-weight (MIT) flagship — a 1.6T-parameter MoE (49B active) with a 1M-token context and thinking/non-thinking modes. Leads open models on world knowledge, math, and coding (~80.6% SWE-bench Verified, top open-weights). DeepSeek announced on 2026-09-10 that it would retire this model on 2026-09-14, then reversed that on 2026-09-11: it now says V4 Pro keeps its API service and its billing past that date. Served at $1.32/$3.96 per 1M tokens at peak (01:00-04:00 and 06:00-10:00 UTC, Monday to Friday); half that in every other hour.",
     "availability_note": "Generally available, with no end-of-life date. DeepSeek REVERSED the retirement it had announced for this model. On 2026-09-10 footnote (2) of its rate card said V4.1 Flash had \"comprehensively surpassed\" V4 Pro and that from 12:00 Beijing Time on 2026-09-14 all deepseek-v4-pro requests would be routed to V4.1 Flash; we staged that flip. Re-read 2026-09-11T14:59Z, the SAME footnote (2) now reads: \"In response to user demand, we have decided to continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged. We will provide further notice should there be any changes.\" All retirement language for this model is gone from the page. The reversal is on three of DeepSeek's own surfaces — the rate card, quick_start/first_api_call, and the /updates change log, whose 2026-09-10 entry was itself edited to carry it. So the staged flip was withdrawn before it could fire, and this row stays Current at the rates shown, which the same read re-confirmed unchanged (MODEL VERSION still DeepSeek-V4-Pro-0813). DeepSeek promises \"further notice should there be any changes\", so a future retirement is possible but is undated and unannounced; nothing is publishable from it today.",
     "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
     "tags": [
       "reasoning",
       "caching",
-      "mid-tier"
+      "mid-tier",
+      "open-weights"
     ],
     "featured": false,
     "last_updated": "2026-09-11",
@@ -2074,8 +2075,8 @@
     ],
     "released": "2026-04-24",
     "status": "Retired",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "1.6T (49B active)",
     "description": "DeepSeek V4 Pro on Fireworks, retired from serverless on 2026-09-25. Last listed at $1.32/$3.96 per 1M; cached $0.044.",
     "price_note": "Fireworks Standard serving path; the Priority column ($1.65/$0.055/$4.95) is a different path and is not what we track. Fireworks listed exactly one DeepSeek V4 Pro row, and between our Aug 24 and Aug 31 2026 readings of the page it changed from 'DeepSeek V4 Pro' at $1.74/$0.145/$3.48 to 'DeepSeek V4 Pro (0813)' at $1.32/$0.044/$3.96 — so $1.32/$0.044/$3.96 was the last per-token rate Fireworks sold this model at before it left serverless on 2026-09-25. Those figures match DeepSeek's own peak list price exactly, including the distinctive $0.044 cached rate, which is the maker's 0813 snapshot repricing propagating to its hosts rather than a Fireworks-specific discount.",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
@@ -2083,7 +2084,8 @@
       "mid-tier",
       "reasoning",
       "caching",
-      "retired"
+      "retired",
+      "open-weights"
     ],
     "last_updated": "2026-08-31",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
@@ -2741,10 +2743,10 @@
       "video"
     ],
     "released": "2026-10-13",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
-    "description": "Google's flagship reasoning model, generally available since 2026-10-13 — built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the dated launch schedule ended. 1M-token context with native image, audio and video input.",
+    "description": "Google's first Gemini 4 reasoning model, generally available since 2026-10-13 and deprecated in December 2026: from December 15 2026 Google routes every gemini-4-argon API request to Gemini 4 Carbon at Carbon's rates. Built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the dated launch schedule ended. 1M-token context with native image, audio and video input.",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
       "flagship",
@@ -2756,12 +2758,32 @@
     "promo_price": null,
     "promo_until": null,
     "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only) — the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The dated launch schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate.",
-    "availability_note": "Paid tier only: Google says Gemini 4 Argon is not available on the Gemini API Free tier or on the Google AI Pro plan. Generally available since October 13, 2026 through the Gemini API and Google AI Studio, and served on Google Cloud's Vertex AI. The 1,048,576-token window is shared by input and output; replies run up to 65,536 tokens by default, longer with Google's long-decode mode.",
+    "availability_note": "Deprecated by Google. Its Gemini API deprecations page, release notes and pricing page say that, effective December 15, 2026, Gemini 4 Argon can no longer be selected in Google AI Studio and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates, which match Argon's ($4.00 input / $20.00 output per 1M on Standard). Google notes that Carbon can spend more thinking tokens on complex tasks, which can raise output-token spend and latency per request. Read 2026-12-07. Paid tier only: Google says Gemini 4 Argon is not available on the Gemini API Free tier or on the Google AI Pro plan. Generally available since October 13, 2026 through the Gemini API and Google AI Studio, and served on Google Cloud's Vertex AI. The 1,048,576-token window is shared by input and output; replies run up to 65,536 tokens by default, longer with Google's long-decode mode.",
     "last_updated": "2026-12-01",
     "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "released_verified": "2026-10-14",
-    "status_verified": "2026-11-30",
-    "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "shutdown_date": "2026-12-15",
+    "superseded_by": "google-gemini-4-carbon",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-15T09:00:00Z",
+      "announced_on": "2026-12-07",
+      "source_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "reason": "Google's shutdown date for gemini-4-argon: from December 15 2026 API requests route to gemini-4-carbon",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-15",
+        "tags": [
+          "flagship",
+          "reasoning",
+          "multimodal",
+          "retired"
+        ],
+        "description": "Retired by Google on December 15 2026: API requests to gemini-4-argon are now served by Gemini 4 Carbon at Carbon's rates. Google's first Gemini 4 reasoning model, generally available from 2026-10-13 and built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Last priced at $4/$20 per 1M tokens, Google's rate from December 1 2026. 1M-token context with native image, audio and video input.",
+        "availability_note": "Retired 2026-12-15: superseded by Gemini 4 Carbon (google-gemini-4-carbon). Google's Gemini API deprecations page gives December 15, 2026 as the shutdown date for gemini-4-argon. From that date Gemini 4 Argon can no longer be selected in Google AI Studio and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates, which match Argon's last rates ($4.00 input / $20.00 output per 1M on Standard). Google notes that Carbon can spend more thinking tokens on complex tasks, which can raise output-token spend and latency per request."
+      }
+    }
   },
   {
     "id": "google-gemini-4-hydrogen",
@@ -4100,21 +4122,21 @@
     ],
     "released": "2026-10-06",
     "released_source": "https://mistral.ai/news/mistral-large-4/",
-    "status": "Preview",
-    "open_source": false,
+    "status": "Current",
+    "open_source": true,
     "parameters": "1.05T",
-    "description": "Mistral's new flagship, launched 2026-10-06 as a public preview open to anyone on Mistral Studio — a 1.05T-parameter MoE (52B active) with image input and a 1M-token context, unifying instruction, reasoning and agentic use in one model. Mistral has published the weights on Hugging Face under its Mistral Ecosystem Open Weight License. $0.70/$2.10 per 1M tokens.",
+    "description": "Mistral's flagship, generally available since early November 2026 after a public preview that opened on 2026-10-06 — a 1.05T-parameter MoE (52B active) with image input and a 1M-token context, unifying instruction, reasoning and agentic use in one model. Open weights: Mistral publishes them on Hugging Face under its Mistral Ecosystem Open-Weight License. $0.70/$2.10 per 1M tokens.",
     "pricing_url": "https://mistral.ai/pricing/api/",
     "tags": [
       "mid-tier",
       "multimodal",
-      "preview"
+      "open-weights"
     ],
     "featured": false,
     "last_updated": "2026-10-29",
     "source": "verified",
-    "status_verified": "2026-11-30",
-    "status_source": "https://mistral.ai/pricing/api/"
+    "status_verified": "2026-12-06",
+    "status_source": "https://docs.mistral.ai/models/mistral-large-4-0"
   },
   {
     "id": "mistral-medium-3",
@@ -4551,11 +4573,12 @@
     ],
     "released": "2026-10-23",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
-    "description": "Moonshot's flagship multimodal reasoning model, the first of the K3.1 series and a post-trained successor to Kimi K3, with a 1M-token context, built for long-horizon coding and agentic work. API only at launch; Moonshot says the weights will be published by November 4 2026. $2.00/$10.00 per 1M tokens; cached $0.20.",
+    "open_source": true,
+    "parameters": "2.8T (104B active)",
+    "description": "Moonshot's flagship multimodal reasoning model, the first of the K3.1 series and a post-trained successor to Kimi K3, with a 1M-token context, built for long-horizon coding and agentic work. Open weights: Moonshot published them on Hugging Face in early November 2026 under its own Kimi K3.1 Pro licence. $2.00/$10.00 per 1M tokens; cached $0.20.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat",
     "tags": [
+      "open-weights",
       "flagship",
       "caching",
       "multimodal",
@@ -4583,11 +4606,12 @@
     ],
     "released": "2026-10-23",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "2.8T (104B active)",
     "description": "High-speed Kimi K3.1 Pro: the same model served two to three times faster, per Moonshot. $4.00/$20.00 per 1M tokens; cached $0.20.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat",
     "tags": [
+      "open-weights",
       "flagship",
       "caching",
       "multimodal",
@@ -6115,15 +6139,16 @@
     ],
     "released": "2026-04-24",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "1.6T (49B active)",
     "description": "DeepSeek V4 Pro hosted on Together. $1.32/$3.96 per 1M tokens; cached input $0.13.",
     "price_note": "Together has moved this endpoint to the dated API string deepseek-ai/DeepSeek-V4-Pro-0813 and restated its price. Both of Together's own pages were read on 2026-09-06 and agree to the cent: the serverless models card lists deepseek-ai/DeepSeek-V4-Pro-0813 at $1.32 input / $0.13 cached input / $3.96 output per 1M tokens, a 1,048,576-token context window and NVFP4 quantization, and the together.ai/pricing table — the page this row cites — prints the same three prices. Until late August, Together sold two DeepSeek V4 Pro endpoints side by side: this dated one and an undated deepseek-ai/DeepSeek-V4-Pro at $1.74/$0.20/$3.48 with a 512,000-token window in FP4, which is the price this row previously carried. The undated endpoint has since left both pages — the pricing table on 2026-08-31 and the model card by 2026-09-02, still absent on 2026-09-06 — leaving exactly one DeepSeek V4 Pro at Together, so this row now quotes the endpoint you can actually buy. The two were genuinely different products while both were sold, which is why the change is dated to the day only one was left rather than to the day the dated string first appeared. The context window shown is the one Together serves on this endpoint, not DeepSeek's own figure.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
       "reasoning",
       "caching",
-      "mid-tier"
+      "mid-tier",
+      "open-weights"
     ],
     "featured": false,
     "last_updated": "2026-09-06",
@@ -8381,14 +8406,15 @@
     ],
     "released": "2026-04-24",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
-    "description": "DeepSeek V4 Pro served on DeepInfra at $1.30/$2.60 per 1M tokens, with cached input at $0.10 and a 1M-token context. Undercuts the other tracked third-party hosts of this model (Fireworks and Together, both $1.74/$3.48) on both input and output.",
+    "open_source": true,
+    "parameters": "1.6T (49B active)",
+    "description": "DeepSeek V4 Pro served on DeepInfra at $1.30/$2.60 per 1M tokens, with cached input at $0.10 and a 1M-token context. Undercuts Together's listing of the same model ($1.32/$3.96) on both input and output.",
     "pricing_url": "https://deepinfra.com/pricing",
     "tags": [
       "reasoning",
       "caching",
-      "mid-tier"
+      "mid-tier",
+      "open-weights"
     ],
     "featured": false,
     "released_source": "https://api-docs.deepseek.com/news/news260424",
