@@ -2143,21 +2143,24 @@
       "text"
     ],
     "released": "2026-04-07",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Z.AI's GLM-5.1 on Fireworks. $1.40/$4.40 per 1M; cached $0.26.",
+    "description": "GLM-5.1 on Fireworks. Withdrawn from serverless; last published rate $1.40/$4.40 per 1M tokens (cached $0.26).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "mid-tier",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing",
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://app.fireworks.ai/models/fireworks/glm-5p1",
     "released_source": "https://docs.z.ai/release-notes/new-released",
-    "released_verified": "2026-12-07"
+    "released_verified": "2026-12-07",
+    "retired_on": "2026-12-07",
+    "availability_note": "Retired as a per-token row: Fireworks no longer sells GLM-5.1 serverless. Its model page (app.fireworks.ai/models/fireworks/glm-5p1) reads \"Serverless: Not supported\" (the same day GLM 5.3's page read \"Serverless: Supported\"), and the serverless pricing page no longer lists it. Fireworks published no dated notice for this model, so the retirement date is the day we confirmed it, not a vendor date. $1.40/$4.40 per 1M tokens (cached $0.26) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-glm-5-2",
@@ -2172,21 +2175,25 @@
       "text"
     ],
     "released": "2026-06-13",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Z.AI's GLM-5.2 on Fireworks. $1.40/$4.40 per 1M; cached $0.14.",
+    "description": "GLM-5.2 on Fireworks, retired from serverless on 2026-09-25. Last listed at $1.40/$4.40 per 1M tokens (cached $0.14).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "mid-tier",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-07-19",
+    "last_updated": "2026-12-07",
     "released_source": "https://www.marktechpost.com/2026/06/14/z-ai-launches-glm-5-2-with-a-usable-1m-token-context-two-thinking-effort-levels-and-no-benchmarks-at-launch/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "retired_on": "2026-09-25",
+    "availability_note": "Fireworks took GLM-5.2 off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3. The serverless pricing page no longer lists GLM-5.2, so $1.40/$4.40 per 1M tokens (cached $0.14) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07.",
+    "superseded_by": "fireworks-glm-5-3"
   },
   {
     "id": "fireworks-glm-5-3",
@@ -2231,23 +2238,25 @@
       "text"
     ],
     "released": "2026-08-09",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "30B",
-    "description": "Meta's open-weights Muse Glimmer 30B on Fireworks. $0.35/$1.50 per 1M; cached input $0.04.",
+    "description": "Muse Glimmer 30B on Fireworks, retired from serverless on 2026-09-25. Last listed at $0.35/$1.50 per 1M tokens (cached $0.04).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "budget",
-      "caching"
+      "caching",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-08-28",
+    "last_updated": "2026-12-07",
     "released_source": "https://openrouter.ai/meta/muse-glimmer-30b",
     "released_verified": "2026-08-28",
-    "status_verified": "2026-08-31",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing",
-    "availability_note": "This is Fireworks' price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Glimmer per token at all — its own Model API rate card (ai.developer.meta.com/docs/pricing-rate-limits, read 2026-08-28) prices only muse-spark-1.1/1.2 and muse-spark-1.2-contributor, and ships Glimmer as open weights under Apache 2.0. Together publishes the same $0.35/$1.50 for it. Fireworks' card carries no context column, so the 131,072-token window is the one Together's own card publishes for the same weights and the one Fireworks' OpenRouter endpoint reports."
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "availability_note": "Fireworks took Muse Glimmer 30B off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to NVIDIA Nemotron 3.5 Lightning 30B A3B. The serverless pricing page no longer lists Muse Glimmer 30B, so $0.35/$1.50 per 1M tokens (cached $0.04) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07.",
+    "retired_on": "2026-09-25"
   },
   {
     "id": "fireworks-muse-spark-open",
@@ -2295,19 +2304,22 @@
       "text"
     ],
     "released": "2026-01-01",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "120B",
-    "description": "OpenAI's GPT-OSS 120B on Fireworks. $0.15/$0.60 per 1M; cached $0.015.",
+    "description": "OpenAI's GPT-OSS 120B on Fireworks, retired from serverless on 2026-11-07. Last listed at $0.15/$0.60 per 1M tokens (cached $0.015).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "budget",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "retired_on": "2026-11-07",
+    "availability_note": "Fireworks' changelog of 2026-10-19 decommissioned GPT OSS 120B from serverless on 2026-11-07 and tells users to move to a dedicated deployment, which Fireworks bills by GPU time rather than per token. Its model page now reads \"Serverless: Not supported\" and the serverless pricing page no longer lists it, so $0.15/$0.60 per 1M tokens (cached $0.015) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-gpt-oss-20b",
@@ -2322,19 +2334,22 @@
       "text"
     ],
     "released": "2026-01-01",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "20B",
-    "description": "OpenAI's GPT-OSS 20B on Fireworks. $0.07/$0.30 per 1M; cached $0.035.",
+    "description": "GPT-OSS 20B on Fireworks, retired from serverless on 2026-08-27. Last listed at $0.07/$0.30 per 1M tokens (cached $0.035).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "budget",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "retired_on": "2026-08-27",
+    "availability_note": "Fireworks' changelog of 2026-08-27 deprecated GPT-OSS 20B from serverless \"effective August 27, 2026\" and points users to GPT OSS 120B (itself withdrawn on 2026-11-07) or Qwen3 8B. Dedicated deployments, billed by GPU time rather than per token, can still run it. The serverless pricing page no longer lists it, so $0.07/$0.30 per 1M tokens (cached $0.035) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-kimi-k2-5",
@@ -2384,22 +2399,25 @@
       "video"
     ],
     "released": "2026-04-20",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Kimi K2.6 on Fireworks. $0.95/$4.00 per 1M; cached $0.16.",
+    "description": "Kimi K2.6 on Fireworks, retired from serverless on 2026-09-25. Last listed at $0.95/$4.00 per 1M tokens (cached $0.16).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "mid-tier",
       "caching",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing",
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
     "released_source": "https://www.kimi.ai/blog/kimi-k2-6",
-    "released_verified": "2026-12-07"
+    "released_verified": "2026-12-07",
+    "retired_on": "2026-09-25",
+    "availability_note": "Fireworks took Kimi K2.6 off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.6, so $0.95/$4.00 per 1M tokens (cached $0.16) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-kimi-k2-7-code",
@@ -2416,22 +2434,25 @@
       "video"
     ],
     "released": "2026-06-12",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Kimi K2.7 Code on Fireworks. $0.95/$4.00 per 1M; cached $0.19.",
+    "description": "Kimi K2.7 Code on Fireworks, retired from serverless on 2026-09-25. Last listed at $0.95/$4.00 per 1M tokens (cached $0.19).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "coding",
       "caching",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
+    "last_updated": "2026-12-07",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "retired_on": "2026-09-25",
+    "availability_note": "Fireworks took Kimi K2.7 Code off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.7 Code, so $0.95/$4.00 per 1M tokens (cached $0.19) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-minimax-2-5",
@@ -2476,19 +2497,23 @@
       "text"
     ],
     "released": "2025-10-01",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "MiniMax-M2.7 on Fireworks. $0.30/$1.20 per 1M; cached $0.06.",
+    "description": "MiniMax-M2.7 on Fireworks, retired from serverless on 2026-08-27. Last listed at $0.30/$1.20 per 1M tokens (cached $0.06).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "budget",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "retired_on": "2026-08-27",
+    "availability_note": "Fireworks' changelog of 2026-08-27 deprecated MiniMax-M2.7 from serverless \"effective August 27, 2026\" and points users to MiniMax M3. Dedicated deployments, billed by GPU time rather than per token, can still run it. The serverless pricing page no longer lists it, so $0.30/$1.20 per 1M tokens (cached $0.06) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07.",
+    "superseded_by": "fireworks-minimax-m3"
   },
   {
     "id": "fireworks-minimax-m3",
@@ -2591,19 +2616,22 @@
       "text"
     ],
     "released": "2026-01-01",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Qwen3.7-Plus on Fireworks. $0.40/$1.60 per 1M; cached $0.08.",
+    "description": "Qwen3.7-Plus on Fireworks. Withdrawn from serverless; last published rate $0.40/$1.60 per 1M tokens (cached $0.08).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
       "budget",
-      "caching"
+      "caching",
+      "retired"
     ],
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://app.fireworks.ai/models/fireworks/qwen3p7-plus",
+    "retired_on": "2026-12-07",
+    "availability_note": "Retired as a per-token row: Fireworks no longer sells Qwen3.7-Plus serverless. Its model page (app.fireworks.ai/models/fireworks/qwen3p7-plus) reads \"Serverless: Not supported\" (the same day GLM 5.3's page read \"Serverless: Supported\"), and the serverless pricing page no longer lists it. Fireworks published no dated notice for this model, so the retirement date is the day we confirmed it, not a vendor date. $0.40/$1.60 per 1M tokens (cached $0.08) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
   },
   {
     "id": "fireworks-ember-1",
@@ -6282,7 +6310,7 @@
       "text"
     ],
     "released": "2026-04-24",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "1.6T (49B active)",
     "description": "DeepSeek V4 Pro hosted on Together. $1.32/$3.96 per 1M tokens; cached input $0.13.",
@@ -6298,8 +6326,10 @@
     "last_updated": "2026-09-06",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-09-06",
-    "status_source": "https://docs.together.ai/docs/serverless-models.md"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "shutdown_date": "2026-12-09",
+    "availability_note": "Together's deprecations page schedules deepseek-ai/DeepSeek-V4-Pro-0813 for removal from its serverless API on 2026-12-09. Together recommends DeepSeek V4.1 Flash 1017 instead, and its on-demand dedicated endpoints will still run the model, billed by GPU time. Until then the pricing page still prints $1.32/$3.96 per 1M tokens (cached $0.13). Checked against Together's deprecations page and pricing page on 2026-12-07."
   },
   {
     "id": "together-glm-5-2",
@@ -6530,12 +6560,12 @@
       "text"
     ],
     "released": null,
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": "4B",
     "description": "Together AI's own decision model, fine-tuned from Qwen3.5 4B. You give it a piece of state, a question and 2 to 24 labeled options, and it answers with exactly one option letter, which your code maps back to a key. Together pitches it at routing tickets, applying policy rules, rating sentiment and sorting documents. $0.042 per 1M input tokens, and output is free.",
     "price_note": "Together makes this model as well as hosting it, so its price is the maker's price. Together's serverless models list prints $0.042 per 1M input tokens and Free output for together/Tev1-4B-experimental. Its pricing page rounds the same rate to $0.04. Output tokens are free, so the $0 output here is Together's published rate, not a missing number.",
-    "availability_note": "Sold by Together AI on its serverless API as together/Tev1-4B-experimental, with a 32,768-token context. Together labels it experimental. The weights are on Hugging Face as togethercomputer/Tev1-4B-experimental with no license stated, and Together publishes its training recipe.",
+    "availability_note": "Together's deprecations page schedules together/Tev1-4B-experimental for removal from its serverless API on 2026-12-09. Together names no replacement, and its dedicated endpoints do not support this model. Until then the pricing page still prints $0.042 per 1M input tokens, with output free. Checked against Together's deprecations page and pricing page on 2026-12-07. Sold by Together AI on its serverless API as together/Tev1-4B-experimental, with a 32,768-token context. Together labels it experimental. The weights are on Hugging Face as togethercomputer/Tev1-4B-experimental with no license stated, and Together publishes its training recipe.",
     "pricing_url": "https://docs.together.ai/docs/serverless-models",
     "tags": [
       "budget"
@@ -6544,8 +6574,9 @@
     "last_updated": "2026-10-19",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-10-20",
-    "status_source": "https://docs.together.ai/docs/serverless-models"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "shutdown_date": "2026-12-09"
   },
   {
     "id": "together-kimi-k2-7-code",
@@ -6659,18 +6690,21 @@
       "text"
     ],
     "released": "2024-12-06",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "70B",
-    "description": "Llama 3.3 70B on Together. $1.04/$1.04 per 1M tokens. (Cheaper on Groq at $0.59/$0.79.)",
+    "description": "Llama 3.3 70B on Together, removed from serverless on 2026-10-22. Last listed at $1.04/$1.04 per 1M tokens.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
-      "open-weights"
+      "open-weights",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://www.together.ai/pricing"
+    "last_updated": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "retired_on": "2026-10-22",
+    "availability_note": "Together removed meta-llama/Llama-3.3-70B-Instruct-Turbo from its serverless API on 2026-10-22 (its deprecations page, \"Deprecation history\"). Together's on-demand dedicated endpoints still support it, billed by GPU time rather than per token. $1.04/$1.04 per 1M tokens is what it last cost per token on Together, not a rate you can buy today. Checked against Together's deprecations page and pricing page on 2026-12-07."
   },
   {
     "id": "together-minimax-m2-5",
@@ -6715,23 +6749,26 @@
       "image"
     ],
     "released": "2026-06-01",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "MiniMax-M3 on Together. $0.30/$1.20 per 1M; cached input $0.06. Together serves a 524K context window; MiniMax's native window is 1M.",
+    "description": "MiniMax-M3 on Together, removed from serverless on 2026-11-07. Last listed at $0.30/$1.20 per 1M tokens (cached $0.06).",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
       "caching",
       "multimodal",
       "open-weights",
-      "budget"
+      "budget",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-06-25",
+    "last_updated": "2026-12-07",
     "released_source": "https://www.marktechpost.com/2026/06/01/minimax-releases-minimax-m3-with-msa-architecture-supporting-1m-token-context-native-multimodality-and-agentic-coding/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-08-09",
-    "status_source": "https://www.together.ai/pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "retired_on": "2026-11-07",
+    "availability_note": "Together removed MiniMaxAI/MiniMax-M3 from its serverless API on 2026-11-07 (its deprecations page, \"Deprecation history\"). Together's on-demand dedicated endpoints still support it, billed by GPU time rather than per token. $0.30/$1.20 per 1M tokens (cached $0.06) is what it last cost per token on Together, not a rate you can buy today. Checked against Together's deprecations page and pricing page on 2026-12-07."
   },
   {
     "id": "together-nvidia-nemotron-3-ultra",
@@ -6903,7 +6940,7 @@
       "text"
     ],
     "released": "2026-01-01",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "120B",
     "description": "OpenAI's open-source 120B model on Together. $0.15/$0.60 per 1M tokens.",
@@ -6914,8 +6951,10 @@
     ],
     "featured": false,
     "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://www.together.ai/pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "shutdown_date": "2026-12-09",
+    "availability_note": "Together's deprecations page schedules openai/gpt-oss-120b for removal from its serverless API on 2026-12-09. Together recommends GLM-5.3-Flash instead, and its on-demand dedicated endpoints will still run the model, billed by GPU time. Until then the pricing page still prints $0.15/$0.60 per 1M tokens. Checked against Together's deprecations page and pricing page on 2026-12-07."
   },
   {
     "id": "voyage-rerank-2-5",

@@ -3,7 +3,7 @@
     "id": "openai",
     "name": "OpenAI",
     "type": "commercial",
-    "description": "Maker of GPT and the OpenAI API. Offers frontier models (GPT-5.5, GPT-5.4), reasoning (o4-mini), and the open-source gpt-oss family.",
+    "description": "Maker of GPT and the OpenAI API. Its current frontier family is GPT-6 (Luna, Terra, Sol and Astra tiers, newest GPT-6.2), sold alongside GPT-5.5 and GPT-5.4; it also publishes the open-weight gpt-oss family.",
     "url": "https://openai.com/",
     "pricing_url": "https://openai.com/api/pricing/",
     "affiliate_url": "https://platform.openai.com/signup",
@@ -14,7 +14,7 @@
     "id": "anthropic",
     "name": "Anthropic",
     "type": "commercial",
-    "description": "Maker of the Claude model family. Flagship Fable 5.1 and Opus 5.5, plus Sonnet and Haiku tiers. Known for safety research.",
+    "description": "Maker of the Claude model family. Flagship Fable 5.2 and Opus 5.5, plus Sonnet 5.5 and Haiku 5.5 tiers. Known for safety research.",
     "url": "https://www.anthropic.com/",
     "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
     "affiliate_url": "https://console.anthropic.com/",
@@ -91,9 +91,9 @@
     "id": "meta",
     "name": "Meta",
     "type": "open",
-    "description": "Maker of the open-weight Llama family. Llama 4 Scout (17B, 16 experts, 10M context) and Llama 3.3 70B are widely hosted.",
+    "description": "Maker of the Muse models. Muse Spark 1.3 and the lower-cost Muse Ember are sold per token on Meta's Model API; Muse Glimmer 30B and Muse Spark Open ship as open weights and are served by hosts such as Together.",
     "url": "https://ai.meta.com/",
-    "pricing_url": "https://ai.meta.com/llama/",
+    "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "affiliate_url": null,
     "logo_color": "#0668e1",
     "founded": 2004
@@ -206,7 +206,7 @@
     "affiliate_url": "https://www.alibabacloud.com/",
     "logo_color": "#ff6a00",
     "founded": 2009,
-    "description": "Alibaba's Qwen models — Qwen3-Max, Qwen-Plus, and Qwen-Turbo (from $0.05/$0.20 per 1M) with context windows up to 1M tokens."
+    "description": "Alibaba's Qwen models on Model Studio, from Qwen3.7-Flash at $0.03/$0.13 per 1M tokens up to the Qwen4-Max flagship, with context windows up to 1M tokens."
   },
   {
     "id": "zhipu",
@@ -228,7 +228,7 @@
     "affiliate_url": "https://platform.moonshot.cn/",
     "logo_color": "#222222",
     "founded": 2023,
-    "description": "Chinese AI lab behind the Kimi models. Kimi K2.5 through K2.7 Code offer a 256K-token context from $0.60/1M input tokens."
+    "description": "Chinese AI lab behind the Kimi models. Kimi K3 and Kimi K3.1 Pro offer a 1M-token context from $2.00/1M input tokens; the older Kimi K2.6 and K2.7 Code are closed to new users."
   },
   {
     "id": "minimax",
@@ -239,7 +239,7 @@
     "affiliate_url": "https://www.minimaxi.com/",
     "logo_color": "#ff3366",
     "founded": 2021,
-    "description": "Chinese AI lab. The MiniMax-M2 series (M2 through M2.7, plus M3 at 1M context) starts at $0.30/$1.20 per 1M tokens."
+    "description": "Chinese AI lab. Its current models are MiniMax-M4 ($0.80/$3.10 per 1M tokens), MiniMax-M3 and the low-cost MiniMax-M3.1-Flash from $0.15/$0.60, all with a 1M-token context."
   },
   {
     "id": "01ai",
@@ -282,7 +282,7 @@
     "affiliate_url": "https://platform.stepfun.ai/",
     "logo_color": "#0b5cff",
     "founded": 2023,
-    "description": "Shanghai AI lab behind the Step models. Its global Open Platform sells the Step 5 Preview flagship and the open-weight Step 3.7 Flash and Step 3.5 Flash reasoning models in USD, pay-as-you-go."
+    "description": "Shanghai AI lab behind the Step models. Its global Open Platform sells the Step 5 flagship and the open-weight Step 3.7 Flash and Step 3.5 Flash reasoning models in USD, pay-as-you-go."
   },
   {
     "id": "deepinfra",
@@ -299,9 +299,9 @@
     "id": "meituan",
     "name": "Meituan",
     "type": "commercial",
-    "description": "Chinese technology company whose LongCat model family is served via the LongCat API Platform. LongCat-2.0 is offered pay-as-you-go from $0.75/1M input and $2.95/1M output tokens, with cached-input pricing at $0.015/1M.",
+    "description": "Chinese technology company whose LongCat model family is served via the LongCat API Platform. LongCat-2.5 is offered pay-as-you-go at $0.30/1M input and $1.20/1M output tokens, with a 1M-token context.",
     "url": "https://longcat.chat/",
-    "pricing_url": "https://longcat.chat/platform/docs/Pricing/LongCat-2.0.html",
+    "pricing_url": "https://longcat.ai/platform/docs/pricing/longcat-2.5",
     "logo_color": "#ffd100",
     "founded": 2010
   },
@@ -309,7 +309,7 @@
     "id": "thinking-machines",
     "name": "Thinking Machines",
     "type": "commercial",
-    "description": "AI research lab founded by former OpenAI CTO Mira Murati. Its Inkling family ships as open weights on Hugging Face and is also sold as a first-party token-billed service through Tinker, the lab's fine-tuning and serverless-inference platform, from $0.30/1M input and $1.20/1M output.",
+    "description": "AI research lab founded by former OpenAI CTO Mira Murati. Its Inkling family ships as open weights on Hugging Face and is also sold as a first-party token-billed service through Tinker, the lab's fine-tuning and serverless-inference platform, from $0.15/1M input and $0.50/1M output (Inkling 2 Mini).",
     "url": "https://thinkingmachines.ai/",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "logo_color": "#1f3fd1",
@@ -329,7 +329,7 @@
     "id": "upstage",
     "name": "Upstage",
     "type": "commercial",
-    "description": "Korean AI company behind the Solar model family and a document-intelligence suite (Document Parse, Information Extract). Solar Pro 3, its current flagship LLM, is sold first-party from $0.15/1M input and $0.60/1M output tokens with cached input at $0.015/1M. All listed prices exclude 10% VAT.",
+    "description": "Korean AI company behind the Solar model family and a document-intelligence suite (Document Parse, Information Extract). Solar Pro 4, its current flagship LLM, is sold first-party at $0.30/1M input and $1.20/1M output tokens; the small Solar Mini 4.5 starts at $0.01/$0.04.",
     "url": "https://www.upstage.ai/",
     "pricing_url": "https://www.upstage.ai/pricing",
     "logo_color": "#4d65ff",
@@ -339,7 +339,7 @@
     "id": "relace",
     "name": "Relace",
     "type": "commercial",
-    "description": "San Francisco lab building small, code-specific models for coding agents rather than general-purpose chat — retrieval, fast merge and context compaction. Relace Search is sold first-party from $1.00/1M input and $3.00/1M output tokens, and Relace Apply 3 from $0.80/1M input and $1.20/1M output.",
+    "description": "San Francisco lab building small, code-specific models for coding agents rather than general-purpose chat — retrieval, fast merge and context compaction. Relace Search is sold first-party from $1.00/1M input and $3.00/1M output tokens, and Relace Apply 3 from $0.85/1M input and $1.25/1M output.",
     "url": "https://www.relace.ai/",
     "pricing_url": "https://www.relace.ai/pricing",
     "logo_color": "#fcaa2d",
@@ -359,7 +359,7 @@
     "id": "inception",
     "name": "Inception",
     "type": "commercial",
-    "description": "Palo Alto lab building diffusion large language models (dLLMs), founded in 2024 by the Stanford, UCLA and Cornell researchers behind the diffusion-model line of work. Its Mercury family generates and refines many tokens in parallel by iterative denoising rather than decoding left to right, which Inception sells on latency. Mercury 2 is sold first-party at $0.25/1M input and $0.75/1M output; Mercury 2.5 lists at $0.20/1M input and $0.75/1M output and is currently on an undated 80%-off promotion.",
+    "description": "Palo Alto lab building diffusion large language models (dLLMs), founded in 2024 by the Stanford, UCLA and Cornell researchers behind the diffusion-model line of work. Its Mercury family generates and refines many tokens in parallel by iterative denoising rather than decoding left to right, which Inception sells on latency. Mercury 3, released 2026-10-19, lists at $0.20/1M input and $0.70/1M output; Mercury 2.5 is $0.20/$0.75 and Mercury 2 $0.25/$0.75.",
     "url": "https://www.inceptionlabs.ai/",
     "pricing_url": "https://docs.inceptionlabs.ai/get-started/models",
     "logo_color": "#2c9af2",
