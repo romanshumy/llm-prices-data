@@ -123145,7 +123145,7 @@
           "input_per_mtok": 2.0,
           "output_per_mtok": 6.0
         },
-        "note": "Published $2.00/$6.00 was grok-4.5's price, not grok-4.20's. xAI's official per-model table (docs.x.ai/docs/pricing, receipt sha 8cea267d7b) lists Grok 4.20 at $1.25 in / $2.50 out (cached $0.20); grok-4.5 is the $2.00/$6.00 SKU. Our prior receipt anchored on developers/models, which renders only grok-4.5's hero price, so a sibling model's number was published on this row. Data correction, not a market move: xAI did not cut Grok 4.20's price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Corroborated by the docs/models embedded JSON (grok-4.20 12500/25000 per-token = $1.25/$2.50) and OpenRouter x-ai/grok-4.20 ($1.25/$2.50)."
+        "note": "Published $2.00/$6.00 was Grok 4.20's launch price, not its price when this row was first recorded. xAI's docs listed grok-4.20-beta-0309 at $2.00/$6.00 on 2026-03-11 and grok-4.20-0309 at $1.25/$2.50 on 2026-04-30 (web.archive.org copies), so the $2.00/$6.00 baselined on 2026-06-25 was already stale. xAI's official per-model table (docs.x.ai/docs/pricing, receipt sha 8cea267d7b) lists Grok 4.20 at $1.25 in / $2.50 out (cached $0.20). Data correction, not a market move: xAI did not cut Grok 4.20's price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Corroborated by the docs/models embedded JSON (grok-4.20 12500/25000 per-token = $1.25/$2.50) and OpenRouter x-ai/grok-4.20 ($1.25/$2.50). Note corrected 2026-12-07: it previously said the $2.00/$6.00 was Grok 4.5's price, but Grok 4.5 launched on 2026-07-08, after this row's baseline."
       },
       {
         "date": "2026-07-29",
@@ -138609,15 +138609,6 @@
       },
       {
         "date": "2026-12-01",
-        "input_per_mtok": 4.0,
-        "output_per_mtok": 20.0,
-        "cached_input_per_mtok": 0.4,
-        "context_window": 1050000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-02",
         "input_per_mtok": 5.0,
         "output_per_mtok": 30.0,
         "cached_input_per_mtok": 0.5,
@@ -138652,6 +138643,15 @@
         "captured_at": "2026-12-01T23:12:11Z",
         "snapshot": "data/evidence/openai-gpt-5-6-sol/2026-12-01.txt",
         "sha": "0c3c3f2d4c"
+      },
+      {
+        "date": "2026-12-02",
+        "input_per_mtok": 5.0,
+        "output_per_mtok": 30.0,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1050000,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-12-03",
