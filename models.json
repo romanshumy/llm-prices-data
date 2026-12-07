@@ -2325,7 +2325,7 @@
       "image",
       "video"
     ],
-    "released": "2025-10-01",
+    "released": "2026-04-20",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -2339,7 +2339,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "status_source": "https://docs.fireworks.ai/serverless/pricing",
+    "released_source": "https://www.kimi.ai/blog/kimi-k2-6",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "fireworks-kimi-k2-7-code",
@@ -3790,6 +3792,7 @@
     "superseded_by": "minimax-m2-7",
     "status_verified": "2026-10-19",
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "status_basis": "delisted",
     "availability_note": "MiniMax still sells MiniMax-M2.1 but no longer prices it on its Pay-as-You-Go page. Until October 2026 that page listed it under \"Legacy Models\" at $0.3 input / $1.2 output / $0.03 cache read per 1M tokens, the price shown. MiniMax's API still accepts the model, and its own endpoint on OpenRouter still charges that price. MiniMax has published no shutdown date. From 2026-07-28 to 2026-10-19 this row was marked Retired, which wrongly said MiniMax had stopped selling it. Read 2026-10-26."
   },
   {
@@ -3819,6 +3822,7 @@
     "superseded_by": "minimax-m2-7",
     "status_verified": "2026-10-19",
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "status_basis": "delisted",
     "availability_note": "MiniMax still sells MiniMax-M2.5 but no longer prices it on its Pay-as-You-Go page. Until October 2026 that page listed it under \"Legacy Models\" at $0.3 input / $1.2 output / $0.03 cache read per 1M tokens, the price shown. MiniMax's API still accepts the model, and its own endpoint on OpenRouter still charges that price. MiniMax has published no shutdown date. From 2026-07-28 to 2026-10-19 this row was marked Retired, which wrongly said MiniMax had stopped selling it. Read 2026-10-26."
   },
   {
@@ -3847,6 +3851,7 @@
     "last_updated": "2026-08-22",
     "status_verified": "2026-10-19",
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "status_basis": "delisted",
     "superseded_by": "minimax-m3",
     "availability_note": "MiniMax no longer lists MiniMax-M2.7 on its Pay-as-You-Go pricing page or among its current models, which are now MiniMax-M3 and MiniMax-M3.1-Flash. Its API still accepts the model, and MiniMax's own endpoint on OpenRouter still charges $0.3 input / $1.2 output per 1M tokens, the price shown. MiniMax has published no shutdown date. Read 2026-10-26."
   },
@@ -4466,21 +4471,28 @@
       "text",
       "image"
     ],
-    "released": "2025-07-01",
-    "status": "Current",
+    "released": "2026-01-27",
+    "status": "Retired",
     "open_source": true,
     "parameters": null,
-    "description": "Earlier Kimi model. $0.60/$3.00 per 1M; cached $0.10.",
+    "description": "Retired by Moonshot on August 31 2026. Earlier Kimi multimodal model. Last priced at $0.60/$3.00 per 1M; cached $0.10.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat",
     "tags": [
       "open-weights",
       "budget",
       "caching",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://platform.kimi.ai/docs/pricing/chat"
+    "status_verified": "2026-12-07",
+    "status_source": "https://platform.kimi.ai/docs/platform-changelog",
+    "retired_on": "2026-08-31",
+    "superseded_by": "moonshot-kimi-k3-1-pro",
+    "released_source": "https://www.kimi.ai/blog/kimi-k2-5",
+    "released_verified": "2026-12-07",
+    "featured": false,
+    "availability_note": "Moonshot retired kimi-k2.5 across all platforms on 2026-08-31 (its platform changelog, August 2026: calls now return a 404 \"model not found\" error); it had stopped offering the model to newly registered users in July 2026. Moonshot points users to Kimi K3.1 Pro. The price above is what the model last cost, not a rate Moonshot will sell you today. Checked against Moonshot's changelog and model list on 2026-12-07."
   },
   {
     "id": "moonshot-kimi-k2-6",
@@ -4496,11 +4508,11 @@
       "image",
       "video"
     ],
-    "released": "2025-10-01",
-    "status": "Current",
+    "released": "2026-04-20",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": null,
-    "description": "Kimi's latest multimodal model. $0.95/$4.00 per 1M; cached $0.16.",
+    "description": "Kimi K2.6, the multimodal model Moonshot released in April 2026; deprecated, with retirement expected in late December 2026. $0.95/$4.00 per 1M; cached $0.16.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat",
     "tags": [
       "open-weights",
@@ -4509,8 +4521,11 @@
       "multimodal"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://platform.kimi.ai/docs/pricing/chat"
+    "status_verified": "2026-12-07",
+    "status_source": "https://platform.kimi.ai/docs/models",
+    "availability_note": "Moonshot closed kimi-k2.6 to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07.",
+    "released_source": "https://www.kimi.ai/blog/kimi-k2-6",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "moonshot-kimi-k2-7-code",
@@ -4527,7 +4542,7 @@
       "video"
     ],
     "released": "2026-06-12",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": null,
     "description": "Moonshot's coding-focused 1T-parameter MoE model with a 256K context and forced 'thinking' mode, tuned for agentic coding with ~30% lower reasoning-token use than K2.6. OpenAI-compatible API, Modified-MIT weights. $0.95/$4.00 per 1M tokens.",
@@ -4541,8 +4556,9 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-08-09",
-    "status_source": "https://platform.kimi.ai/docs/pricing/chat"
+    "status_verified": "2026-12-07",
+    "status_source": "https://platform.kimi.ai/docs/models",
+    "availability_note": "Moonshot closed kimi-k2.7-code to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07."
   },
   {
     "id": "moonshot-kimi-k2-7-code-highspeed",
@@ -4559,7 +4575,7 @@
       "video"
     ],
     "released": "2026-06-12",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": null,
     "description": "High-speed Kimi K2.7 Code. $1.90/$8.00 per 1M; cached $0.38. ~180 TPS.",
@@ -4574,8 +4590,9 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": null,
-    "status_source": null
+    "status_verified": "2026-12-07",
+    "status_source": "https://platform.kimi.ai/docs/models",
+    "availability_note": "Moonshot closed kimi-k2.7-code-highspeed to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07."
   },
   {
     "id": "moonshot-kimi-k3",
@@ -4593,8 +4610,8 @@
     "released": "2026-07-16",
     "status": "Current",
     "open_source": true,
-    "parameters": null,
-    "description": "Moonshot's flagship 2.8T-parameter open-weight (MoE) multimodal reasoning model with a 1M-token context, built for complex coding, knowledge work, and long-horizon agentic workflows. OpenAI-compatible API. $3.00/$15.00 per 1M tokens; cached $0.30.",
+    "parameters": "2.8T",
+    "description": "Moonshot's previous-generation flagship (succeeded by Kimi K3.1 Pro), a 2.8T-parameter open-weight (MoE) multimodal reasoning model with a 1M-token context, built for complex coding, knowledge work, and long-horizon agentic workflows. OpenAI-compatible API. $3.00/$15.00 per 1M tokens; cached $0.30.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat-k3",
     "tags": [
       "open-weights",
@@ -7470,6 +7487,7 @@
     "last_updated": "2026-06-25",
     "status_verified": "2026-11-21",
     "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "status_basis": "delisted",
     "superseded_by": "zhipu-glm-5-1",
     "availability_note": "Z.AI's pricing page no longer lists GLM-5-Turbo (glm-5-turbo) and gives no price for it. It has been missing from that page since about 2026-08-31. Z.AI has not published a retirement date. Its successor on the rate card is GLM-5.1, at $1.40 input / $4.40 output per 1M tokens. OpenRouter still sells GLM-5-Turbo at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Read 2026-11-21."
   },
@@ -7692,6 +7710,7 @@
     "last_updated": "2026-06-25",
     "status_verified": "2026-11-21",
     "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "status_basis": "delisted",
     "superseded_by": "zhipu-glm-5-1",
     "availability_note": "Z.AI's pricing page no longer lists GLM-5V-Turbo (glm-5v-turbo) and gives no price for it. It has been missing from that page since about 2026-08-31. Z.AI has not published a retirement date. Its successor on the rate card is GLM-5.1, at $1.40 input / $4.40 output per 1M tokens. OpenRouter still sells GLM-5V-Turbo at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Read 2026-11-21."
   },
