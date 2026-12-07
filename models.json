@@ -122,7 +122,7 @@
       "text"
     ],
     "released": "2025-10-01",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
     "description": "Fast Qwen model. $0.05/$0.40 per 1M tokens up to 256K context; the 256K–1M tier is billed at $0.25/$2.00.",
@@ -133,8 +133,10 @@
       "fast"
     ],
     "last_updated": "2026-07-28",
-    "status_verified": "2026-08-09",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen-flash on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen-plus",
@@ -149,7 +151,7 @@
       "text"
     ],
     "released": "2025-10-01",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
     "description": "Balanced Qwen model. ~$0.40/$1.20 per 1M tokens.",
@@ -158,8 +160,10 @@
       "mid-tier"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-08-09",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen-plus on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen-turbo",
@@ -260,26 +264,30 @@
     "category": "budget",
     "input_per_mtok": 0.03,
     "output_per_mtok": 0.13,
-    "cached_input_per_mtok": null,
+    "cached_input_per_mtok": 0.003,
     "context_window": 1000000,
     "modality": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
-    "released": "2026-07-15",
+    "released": "2026-07-21",
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Alibaba's current-generation cheap tier on Model Studio. $0.03/$0.13 per 1M tokens on requests up to 32K; larger requests bill higher, up to $0.20/$0.80 in the 256K–1M tier. 1M-token context, text-only.",
+    "description": "Alibaba's Qwen3.7 cheap tier on Model Studio, now listed under older models. $0.03/$0.13 per 1M tokens on requests up to 32K; larger requests bill higher, up to $0.20/$0.80 in the 256K–1M tier. 1M-token context; takes text, image and video input and returns text.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "price_note": "Alibaba Model Studio International (Singapore) list price, 0<Token≤32K tier. Tiered above that: 32K<Token≤256K is $0.10/$0.40 and 256K<Token≤1M is $0.20/$0.80 per 1M tokens. Batch calls bill at 50% and context-cache hits discount input only; no first-party cache rate is printed, so cached input is left unset rather than assumed.",
+    "price_note": "Alibaba Model Studio International (Singapore) list price, 0<Token≤32K tier. Tiered above that: 32K<Token≤256K is $0.10/$0.40 and 256K<Token≤1M is $0.20/$0.80 per 1M tokens. Batch calls bill at 50%. Alibaba's QwenCloud model page prints, for the ≤32K tier, an explicit-cache read of $0.003 per 1M (the cached_input_per_mtok we track; a 5-minute explicit cache write costs $0.038) and an implicit-cache input of $0.006 per 1M.",
     "tags": [
       "budget",
-      "fast"
+      "fast",
+      "multimodal",
+      "caching"
     ],
     "featured": false,
-    "last_updated": "2026-08-06",
-    "released_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "released_verified": "2026-08-06",
+    "last_updated": "2026-12-07",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "released_verified": "2026-12-07",
     "status_verified": "2026-11-23",
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
@@ -299,7 +307,7 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Alibaba's current proprietary flagship — a reasoning-first agent model with a 1M-token context and native extended thinking, built for long-horizon autonomy (up to ~35 hours / 1,000+ tool calls) across coding and workflow automation. API-only (no open weights). $2.50/$7.50 per 1M tokens list; cached input $0.25 (90% off). Text-only.",
+    "description": "Alibaba's earlier proprietary flagship (Alibaba now recommends Qwen4-Max and lists Qwen3.7 under older models) — a reasoning-first agent model with a 1M-token context and native extended thinking, built for long-horizon autonomy (up to ~35 hours / 1,000+ tool calls) across coding and workflow automation. API-only (no open weights). $2.50/$7.50 per 1M tokens list; cached input $0.25 (90% off). Text-only.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "tags": [
       "flagship",
@@ -370,7 +378,7 @@
     "parameters": null,
     "description": "Alibaba's next-generation Qwen flagship, released on Model Studio on 2026-11-16. It takes text, image and video input and returns text, with deep reasoning, web search, tool calling and structured outputs, and a 1M-token context. $1.50/$4.50 per 1M tokens in a single tier across the whole 1M context, with thinking and non-thinking modes billed alike.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "price_note": "Alibaba Model Studio International (Singapore) list price, single 0<Token≤1M tier. Explicit and implicit cache reads bill at $0.075 per 1M (the cached_input_per_mtok we track); cache writes cost $1.875 (5-minute) or $3 (1-hour) per 1M.",
+    "price_note": "Alibaba Model Studio International (Singapore) list price, single 0<Token≤1M tier; Alibaba's Global deployment mode lists $1.413/$4.24 per 1M instead. Alibaba's QwenCloud model page prints explicit and implicit cache reads at $0.075 per 1M (the cached_input_per_mtok we track) and cache writes at $1.875 (5-minute) or $3 (1-hour) per 1M; the Model Studio price list no longer prints the cache rate.",
     "tags": [
       "flagship",
       "multimodal",
@@ -391,7 +399,7 @@
     "category": "flagship",
     "input_per_mtok": 2.0,
     "output_per_mtok": 6.0,
-    "cached_input_per_mtok": 0.2,
+    "cached_input_per_mtok": 0.17,
     "context_window": 1000000,
     "modality": [
       "text",
@@ -402,15 +410,15 @@
     "status": "Current",
     "open_source": false,
     "parameters": "2.4T",
-    "description": "Alibaba's current proprietary flagship — a 2.4T-parameter mixture-of-experts model with a 1M-token context that takes text, image and video input and returns text. $2.00/$6.00 per 1M tokens, a single flat tier across the whole 1M context, with thinking tokens billed at the output rate. The open weights shipped on 2026-08-08 as Qwen3.8-2.4T-A95B, which Alibaba now also sells as its own Model Studio SKU at the same $2.00/$6.00 rate; the price here is for this proprietary multimodal SKU.",
+    "description": "Alibaba's previous proprietary flagship (Alibaba now recommends Qwen4-Max and lists Qwen3.8-Max under older models) — a 2.4T-parameter mixture-of-experts model with a 1M-token context that takes text, image and video input and returns text. $2.00/$6.00 per 1M tokens, a single flat tier across the whole 1M context, with thinking tokens billed at the output rate. The open weights shipped on 2026-08-08 as Qwen3.8-2.4T-A95B, which Alibaba now also sells as its own Model Studio SKU at the same $2.00/$6.00 rate; the price here is for this proprietary multimodal SKU.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "price_note": "Alibaba Model Studio International list price, single 0<Token≤1M tier — unlike qwen3-max this SKU is not tiered by request size. Explicit context-cache hits bill at 10% of the input rate (the cached_input_per_mtok we track); implicit-cache hits bill at 20%.",
+    "price_note": "Alibaba Model Studio International list price, single 0<Token≤1M tier — unlike qwen3-max this SKU is not tiered by request size. Alibaba's QwenCloud model page prints an explicit-cache read of $0.17 per 1M (the cached_input_per_mtok we track; a 5-minute explicit cache write costs $2.50) and an implicit-cache input of $0.25 per 1M. Alibaba's context-cache document notes the cache-hit price is not a fixed 10% of input.",
     "tags": [
       "flagship",
       "caching"
     ],
     "featured": false,
-    "last_updated": "2026-08-15",
+    "last_updated": "2026-12-07",
     "released_source": "https://qwen.ai/blog?id=qwen3.8",
     "released_verified": "2026-08-03",
     "status_verified": "2026-11-30",
@@ -609,7 +617,7 @@
       "text"
     ],
     "released": "2026-02-16",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "397B (A17B)",
     "description": "Large open-weights Qwen MoE (397B total, 17B active) served by Alibaba, the model's maker, on Model Studio. $0.60/$3.60 per 1M tokens, a single 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 256K-token context, text-only.",
@@ -624,8 +632,10 @@
     "last_updated": "2026-08-07",
     "released_source": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
     "released_verified": "2026-08-07",
-    "status_verified": "2026-08-07",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-01-19",
+    "availability_note": "Alibaba is retiring qwen3.5-397b-a17b on 2027-01-19 at 10:00 (UTC+8) under its \"Selected Legacy Qwen3.5 Models Decommissioning Notice\" (notice 2217, published 2026-10-19); new purchases closed on 2026-11-18 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen3-5-plus",
@@ -640,10 +650,10 @@
       "text"
     ],
     "released": "2026-02-15",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
-    "description": "Alibaba's Qwen3.5 mid-tier hosted model on Model Studio, still sold alongside the newer 3.6/3.7 Plus generations. $0.40/$2.40 per 1M tokens on the 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 1M-token context, text-only.",
+    "description": "Alibaba's Qwen3.5 mid-tier hosted model on Model Studio; deprecated, retiring 2027-01-19. $0.40/$2.40 per 1M tokens on the 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 1M-token context, text-only.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "price_note": "Alibaba Model Studio International list price. Tiered by input size: $0.40/$2.40 per 1M tokens for 0<Token≤256K and $0.50/$3.00 for 256K<Token≤1M; the entry 0–256K tier is the headline shown here, the same basis used for every other tiered Alibaba row on this site. Thinking-mode output is billed at the same rate as non-thinking. The vendor's table prices the `qwen3.5-plus` alias and both dated snapshots (2026-02-15, which the alias currently resolves to, and 2026-04-20) at identical rates. No context-cache or batch rate is printed for this SKU, so cached input is left unset rather than assumed. Gateway resellers quote lower routed rates ($0.26/$1.56). This SKU's row carries no discount label, so the standard list rate is the one tracked here.",
     "tags": [
@@ -653,8 +663,10 @@
     "last_updated": "2026-08-17",
     "released_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "released_verified": "2026-08-17",
-    "status_verified": "2026-08-17",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-01-19",
+    "availability_note": "Alibaba is retiring qwen3.5-plus on 2027-01-19 at 10:00 (UTC+8) under its \"Selected Legacy Qwen3.5 Models Decommissioning Notice\" (notice 2217, published 2026-10-19); new purchases closed on 2026-11-18 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen3-5-flash",
@@ -669,10 +681,10 @@
       "text"
     ],
     "released": "2026-02-23",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
-    "description": "Alibaba's Qwen3.5 budget hosted model on Model Studio, still sold alongside the newer 3.6/3.7 Flash generations. $0.10/$0.40 per 1M tokens across a single 0–1M tier. 1M-token context, text-only.",
+    "description": "Alibaba's Qwen3.5 budget hosted model on Model Studio; deprecated, retiring 2027-03-01. $0.10/$0.40 per 1M tokens across a single 0–1M tier. 1M-token context, text-only.",
     "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "price_note": "Alibaba Model Studio International list price, a single 0<Token≤1M tier, so the rate does not change with input size. The vendor's table prices the `qwen3.5-flash` alias and its dated snapshot (2026-02-23, which the alias currently resolves to) at identical rates. The row is labelled as eligible for a 50% batch-inference discount and a context-caching discount; both are billing modes a buyer opts into, so the standard real-time rate is the one tracked here. No standalone cached-input rate is printed, so cached input is left unset rather than assumed. Gateway resellers quote lower routed rates ($0.065/$0.26).",
     "tags": [
@@ -683,8 +695,10 @@
     "last_updated": "2026-08-17",
     "released_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "released_verified": "2026-08-17",
-    "status_verified": "2026-08-17",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen3.5-flash on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen3-5-122b-a10b",
@@ -699,7 +713,7 @@
       "text"
     ],
     "released": "2026-02-25",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "122B (A10B)",
     "description": "Open-weights Qwen3.5 MoE (122B total, 10B active) served by Alibaba, the model's maker, on Model Studio. $0.40/$3.20 per 1M tokens, a single 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 256K-token context, text-only.",
@@ -714,8 +728,10 @@
     "last_updated": "2026-08-17",
     "released_source": "https://openrouter.ai/qwen/qwen3.5-122b-a10b",
     "released_verified": "2026-08-17",
-    "status_verified": "2026-08-17",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen3.5-122b-a10b on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen3-5-27b",
@@ -730,7 +746,7 @@
       "text"
     ],
     "released": "2026-02-25",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "27B",
     "description": "Open-weights Qwen3.5 dense model served by Alibaba, the model's maker, on Model Studio. $0.30/$2.40 per 1M tokens, a single 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 256K-token context, text-only.",
@@ -744,8 +760,10 @@
     "last_updated": "2026-08-17",
     "released_source": "https://openrouter.ai/qwen/qwen3.5-27b",
     "released_verified": "2026-08-17",
-    "status_verified": "2026-08-17",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen3.5-27b on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen3-5-35b-a3b",
@@ -760,7 +778,7 @@
       "text"
     ],
     "released": "2026-02-25",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "35B (A3B)",
     "description": "Open-weights Qwen3.5 MoE (35B total, 3B active) served by Alibaba, the model's maker, on Model Studio. $0.25/$2.00 per 1M tokens, a single 0–256K tier, with thinking-mode output billed at the same rate as non-thinking. 256K-token context, text-only.",
@@ -775,8 +793,10 @@
     "last_updated": "2026-08-17",
     "released_source": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
     "released_verified": "2026-08-17",
-    "status_verified": "2026-08-17",
-    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+    "shutdown_date": "2027-03-01",
+    "availability_note": "Alibaba is retiring qwen3.5-35b-a3b on 2027-03-01 (UTC+8) under its \"Notice on the Decommissioning of Selected Legacy Models\" (notice 2345, published 2026-11-30); new purchases close on 2026-12-30 and API calls fail after the retirement. Checked against Alibaba's model retirement page on 2026-12-07."
   },
   {
     "id": "alibaba-qwen4-35b-a3b",
@@ -1863,7 +1883,7 @@
     "status": "Current",
     "open_source": true,
     "parameters": "552B (A8B/A16B)",
-    "description": "DeepSeek's 2026-10-17 release of V4.1 Flash: new open weights (MIT, on Hugging Face and ModelScope) on the same 552B-parameter causal encoder-decoder MoE (8B parameters active for input, 16B for output), with native visual understanding, a 1M-token context and 384K max output. It took over the deepseek-flash API name from the September build, which is no longer served, at the same price. DeepSeek reports a Pareto improvement in performance and cost: Terminal-Bench 4.0 31.2 to 42.3, Humanity's Last Exam without tools 36.8 to 42.6, DeepSWE v1.1 74.2 to 77.0, with faster task completion and shorter outputs, so a task costs fewer output tokens at unchanged per-token rates; it was trained with reinforcement learning from self-feedback for end-to-end project building. $0.30/$1.20 per 1M tokens at peak (01:00-04:00 and 06:00-10:00 UTC, Monday to Friday); half that in every other hour.",
+    "description": "DeepSeek's 2026-10-17 release of V4.1 Flash: new open weights (MIT, on Hugging Face and ModelScope) on the same 552B-parameter causal encoder-decoder MoE (8B parameters active for input, 16B for output), with native visual understanding, a 1M-token context and 384K max output. It took over the deepseek-flash API name from the September build, which is no longer served, at the same price. DeepSeek reports a Pareto improvement in performance and cost: Terminal-Bench 4.0 31.2 to 42.3, Humanity's Last Exam without tools 36.8 to 42.6, DeepSWE v1.1 74.2 to 77.0, with faster task completion and shorter outputs, so a task costs fewer output tokens at unchanged per-token rates; it was trained with reinforcement learning from self-feedback for end-to-end project building. $0.30/$1.20 per 1M tokens at peak (01:00-04:00 and 06:00-10:00 UTC, Monday to Friday, except Chinese public holidays); half that in every other hour.",
     "availability_note": "Call it as deepseek-flash — the model name on DeepSeek's own rate card, whose MODEL VERSION column has read DeepSeek-V4.1-Flash-1017 since 2026-10-17. DeepSeek ships it as an update to V4.1 Flash under the same name, API and rates, but it is a new model in every way a buyer can measure: new weights (MIT, on Hugging Face and ModelScope), higher scores across reasoning, coding, agentic and vision benchmarks, and shorter outputs. The September build (DeepSeek V4.1 Flash, deepseek-v4-1-flash on this site) is no longer served. The retired names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted and are served by this build, billed at this price. On the same day DeepSeek opened its Search and Fetch tools to every API user at $0.75 per 1,000 calls, free until 2026-10-31 16:00 UTC; those are tool calls billed on top of the token rates shown here. V4 Pro keeps its own service and billing, so it does NOT route here.",
     "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
     "tags": [
@@ -1881,7 +1901,7 @@
     "released_verified": "2026-10-18",
     "status_verified": "2026-11-30",
     "status_source": "https://api-docs.deepseek.com/quick_start/pricing",
-    "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $0.30 input (cache miss) / $0.006 input (cache hit) / $1.20 output per 1M tokens. Off-peak is exactly half: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; every other hour, and all of Saturday and Sunday, is off-peak. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Third-party catalogues that quote this model at $0.15/$0.60 per 1M are printing the OFF-PEAK tier, not a different rate card."
+    "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $0.30 input (cache miss) / $0.006 input (cache hit) / $1.20 output per 1M tokens. Off-peak is exactly half: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays. Every other hour is off-peak, including all of Saturday and Sunday and Chinese public holidays in full. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Third-party catalogues that quote this model at $0.15/$0.60 per 1M are printing the OFF-PEAK tier, not a different rate card."
   },
   {
     "id": "deepseek-v4-1-flash",
@@ -1921,7 +1941,7 @@
     "released_verified": "2026-09-10",
     "status_verified": "2026-10-18",
     "status_source": "https://api-docs.deepseek.com/quick_start/pricing",
-    "price_note": "ARCHIVED first-party rate — what this build last cost. DeepSeek V4.1 Flash 1017, which replaced it behind the same deepseek-flash name on 2026-10-17, charges the identical schedule. DeepSeek billed this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $0.30 input (cache miss) / $0.006 input (cache hit) / $1.20 output per 1M tokens. Off-peak was exactly half: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; every other hour, and all of Saturday and Sunday, is off-peak."
+    "price_note": "ARCHIVED first-party rate — what this build last cost. DeepSeek V4.1 Flash 1017, which replaced it behind the same deepseek-flash name on 2026-10-17, charges the identical schedule. DeepSeek billed this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $0.30 input (cache miss) / $0.006 input (cache hit) / $1.20 output per 1M tokens. Off-peak was exactly half: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays. Every other hour is off-peak, including all of Saturday and Sunday and Chinese public holidays in full."
   },
   {
     "id": "deepseek-v4-flash",
@@ -1937,8 +1957,8 @@
     ],
     "released": "2026-04-24",
     "status": "Retired",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "284B (13B active)",
     "description": "Retired by DeepSeek on 2026-09-10, the day DeepSeek V4.1 Flash shipped. The deepseek-v4-flash model name is still accepted, but requests to it are served by DeepSeek V4.1 Flash and billed at the V4.1 Flash price, so any figure attributed to V4 Flash is what it last cost, not what you pay today. Last listed at $0.44/$1.32 per 1M tokens at peak.",
     "availability_note": "Retired 2026-09-10. DeepSeek's own rate card said it in footnote (1) on 2026-09-10 (the footnote now names the DeepSeek-V4.1-Flash-1017 build): \"The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash model and billed at the Flash price.\" The same-day change log entry repeats it. So the slug still resolves and still bills, but neither the model behind it nor the price is this row's — a call routed today costs the V4.1 Flash rate ($0.30 input / $0.006 cached input / $1.20 output per 1M at peak, half that off-peak), not the $0.44/$0.014/$1.32 archived here. Successor: DeepSeek V4.1 Flash (deepseek-v4-1-flash). Third-party hosts still serve their own copies of V4 Flash weights at their own prices; those rows are unaffected by DeepSeek's first-party retirement.",
     "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
@@ -1947,6 +1967,7 @@
       "reasoning",
       "caching",
       "budget",
+      "open-weights",
       "retired"
     ],
     "featured": false,
@@ -1982,7 +2003,7 @@
     ],
     "released": "2026-08-21",
     "status": "Retired",
-    "open_source": false,
+    "open_source": true,
     "parameters": null,
     "description": "Retired by DeepSeek on 2026-09-10, twenty days after it shipped, when V4.1 Flash absorbed its vision support. The deepseek-v4-flash-vision-exp model name is still accepted, but requests to it are served by DeepSeek V4.1 Flash and billed at the V4.1 Flash price, so any figure attributed to this SKU is what it last cost, not what you pay today. Last listed at $0.44/$1.32 per 1M tokens at peak.",
     "availability_note": "Retired 2026-09-10, after 20 days as a Preview SKU. DeepSeek's rate card footnote (1) named it directly on 2026-09-10 (it now names the DeepSeek-V4.1-Flash-1017 build): \"The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash model and billed at the Flash price.\" The same-day change log repeats it. The slug still resolves and still bills, but a call routed today costs the V4.1 Flash rate ($0.30 input / $0.006 cached input / $1.20 output per 1M at peak, half that off-peak), not the $0.44/$0.014/$1.32 archived here. Successor: DeepSeek V4.1 Flash (deepseek-v4-1-flash), which carries native visual understanding as a first-class feature rather than an experimental variant.",
@@ -1992,6 +2013,7 @@
       "multimodal",
       "caching",
       "budget",
+      "open-weights",
       "retired"
     ],
     "featured": false,
@@ -2022,8 +2044,8 @@
     "status": "Current",
     "open_source": true,
     "parameters": "1.6T (49B active)",
-    "description": "DeepSeek's open-weight (MIT) flagship — a 1.6T-parameter MoE (49B active) with a 1M-token context and thinking/non-thinking modes. Leads open models on world knowledge, math, and coding (~80.6% SWE-bench Verified, top open-weights). DeepSeek announced on 2026-09-10 that it would retire this model on 2026-09-14, then reversed that on 2026-09-11: it now says V4 Pro keeps its API service and its billing past that date. Served at $1.32/$3.96 per 1M tokens at peak (01:00-04:00 and 06:00-10:00 UTC, Monday to Friday); half that in every other hour.",
-    "availability_note": "Generally available, with no end-of-life date. DeepSeek REVERSED the retirement it had announced for this model. On 2026-09-10 footnote (2) of its rate card said V4.1 Flash had \"comprehensively surpassed\" V4 Pro and that from 12:00 Beijing Time on 2026-09-14 all deepseek-v4-pro requests would be routed to V4.1 Flash; we staged that flip. Re-read 2026-09-11T14:59Z, the SAME footnote (2) now reads: \"In response to user demand, we have decided to continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged. We will provide further notice should there be any changes.\" All retirement language for this model is gone from the page. The reversal is on three of DeepSeek's own surfaces — the rate card, quick_start/first_api_call, and the /updates change log, whose 2026-09-10 entry was itself edited to carry it. So the staged flip was withdrawn before it could fire, and this row stays Current at the rates shown, which the same read re-confirmed unchanged (MODEL VERSION still DeepSeek-V4-Pro-0813). DeepSeek promises \"further notice should there be any changes\", so a future retirement is possible but is undated and unannounced; nothing is publishable from it today.",
+    "description": "DeepSeek's open-weight (MIT) flagship — a 1.6T-parameter MoE (49B active) with a 1M-token context and thinking/non-thinking modes. At its April 2026 launch it led open models on world knowledge, math, and coding (~80.6% SWE-bench Verified, then the top open-weights score). DeepSeek announced on 2026-09-10 that it would retire this model on 2026-09-14, then reversed that on 2026-09-11: it now says V4 Pro keeps its API service and its billing past that date. Served at $1.32/$3.96 per 1M tokens at peak (01:00-04:00 and 06:00-10:00 UTC, Monday to Friday, except Chinese public holidays); half that in every other hour.",
+    "availability_note": "Generally available, with no end-of-life date. DeepSeek REVERSED the retirement it had announced for this model. On 2026-09-10 footnote (2) of its rate card said V4.1 Flash had \"comprehensively surpassed\" V4 Pro and that from 12:00 Beijing Time on 2026-09-14 all deepseek-v4-pro requests would be routed to V4.1 Flash; we staged that flip. Re-read 2026-09-11T14:59Z, the SAME footnote (2) now reads: \"In response to user demand, we have decided to continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged. We will provide further notice should there be any changes.\" All retirement language for this model is gone from the page. Today (re-read 2026-12-07) only DeepSeek's /updates change log carries the reversal, in its 2026-09-10 entry, which was edited to say so; the rate card's footnote no longer mentions V4 Pro's future, quick_start/first_api_call now returns 404, and the 2026-09-10 news post still says \"We're phasing out V4-Pro.\" So the staged flip was withdrawn before it could fire, and this row stays Current at the rates shown, which the same read re-confirmed unchanged (MODEL VERSION still DeepSeek-V4-Pro-0813). DeepSeek promises \"further notice should there be any changes\", so a future retirement is possible but is undated and unannounced; nothing is publishable from it today.",
     "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
     "tags": [
       "reasoning",
@@ -2035,9 +2057,9 @@
     "last_updated": "2026-09-11",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-11-30",
+    "status_verified": "2026-12-07",
     "status_source": "https://api-docs.deepseek.com/quick_start/pricing",
-    "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $1.32 input / $0.044 cached input / $3.96 output per 1M tokens. Off-peak is exactly half: $0.66 / $0.022 / $1.98. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; every other hour, and all of Saturday and Sunday, is off-peak. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Until 16:00 UTC on 2026-08-16 this model billed a single flat $0.435 / $0.003625 / $0.87. These rates were announced on 2026-09-10 to stop being purchasable at 2026-09-14T04:00Z; DeepSeek withdrew that on 2026-09-11, stating the billing method is unchanged past 2026-09-14, so they remain the live rates."
+    "price_note": "DeepSeek bills this model at TWO rates depending on the hour. The tracked figure is the PEAK rate: $1.32 input / $0.044 cached input / $3.96 output per 1M tokens. Off-peak is exactly half: $0.66 / $0.022 / $1.98. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays. Every other hour is off-peak, including all of Saturday and Sunday and Chinese public holidays in full. Peak is the headline here because DeepSeek defines off-peak as half of peak rather than the other way round, so peak is the list rate, and because a caller who does not schedule around the clock needs the published number to be a ceiling rather than a floor. Halve it for a workload that runs entirely outside those hours. Until 16:00 UTC on 2026-08-16 this model billed a single flat $0.435 / $0.003625 / $0.87. These rates were announced on 2026-09-10 to stop being purchasable at 2026-09-14T04:00Z; DeepSeek withdrew that on 2026-09-11, stating the billing method is unchanged past 2026-09-14, so they remain the live rates."
   },
   {
     "id": "fireworks-deepseek-v4-flash",
@@ -2053,14 +2075,15 @@
     ],
     "released": "2026-04-24",
     "status": "Retired",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "284B (13B active)",
     "description": "DeepSeek V4 Flash on Fireworks, retired from serverless on 2026-09-25. Last listed at $0.14/$0.28 per 1M; cached $0.028.",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "budget",
       "fast",
       "caching",
+      "open-weights",
       "retired"
     ],
     "last_updated": "2026-08-14",
@@ -2119,7 +2142,7 @@
     "modality": [
       "text"
     ],
-    "released": "2025-10-01",
+    "released": "2026-04-07",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -2132,7 +2155,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.fireworks.ai/serverless/pricing"
+    "status_source": "https://docs.fireworks.ai/serverless/pricing",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "fireworks-glm-5-2",
@@ -2223,6 +2248,39 @@
     "status_verified": "2026-08-31",
     "status_source": "https://docs.fireworks.ai/serverless/pricing",
     "availability_note": "This is Fireworks' price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Glimmer per token at all — its own Model API rate card (ai.developer.meta.com/docs/pricing-rate-limits, read 2026-08-28) prices only muse-spark-1.1/1.2 and muse-spark-1.2-contributor, and ships Glimmer as open weights under Apache 2.0. Together publishes the same $0.35/$1.50 for it. Fireworks' card carries no context column, so the 131,072-token window is the one Together's own card publishes for the same weights and the one Fireworks' OpenRouter endpoint reports."
+  },
+  {
+    "id": "fireworks-muse-spark-open",
+    "provider": "Fireworks",
+    "model": "Muse Spark Open",
+    "category": "mid-tier",
+    "input_per_mtok": 1.25,
+    "output_per_mtok": 4.25,
+    "cached_input_per_mtok": 0.15,
+    "context_window": 1048576,
+    "released": "2026-10-15",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "816B (42B active)",
+    "tags": [
+      "open-weights",
+      "mid-tier",
+      "caching",
+      "agentic"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-07",
+    "released_source": "https://openrouter.ai/meta/muse-spark-open",
+    "released_verified": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "modality": [
+      "text",
+      "image"
+    ],
+    "description": "Meta's open-weights Muse Spark Open (816B parameters, 42B active) on Fireworks serverless. $1.25/$4.25 per 1M; cached input $0.15.",
+    "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
+    "status_source": "https://docs.fireworks.ai/serverless/pricing",
+    "availability_note": "This is Fireworks' price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Spark Open per token: its own Model API prices only Muse Wonder, Muse Spark 1.1/1.2/1.3 and Muse Ember, and ships Spark Open as open weights under the Muse Model License for self-hosting or hosted providers. Fireworks' serverless pricing lists Muse Spark Open at $1.25 / $0.15 / $4.25 per 1M tokens and says it runs on US-only capacity with the 50% US-only premium waived (read 2026-12-07); its model page gives image input and a 1,040K-token context. Together publishes the same rates."
   },
   {
     "id": "fireworks-gpt-oss-120b",
@@ -6303,6 +6361,39 @@
     "status_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   {
+    "id": "alibaba-decision-model",
+    "provider": "Alibaba",
+    "model": "Decision Model",
+    "category": "budget",
+    "input_per_mtok": 0.042,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 268288,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-11-25",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Alibaba's decision model on Model Studio (decision-model). It reads text, images or business context and returns, for each classification, yes-or-no or scoring question, a probability distribution and a confidence score rather than generated text, for high-frequency jobs such as ticket routing, content review, agent routing and result validation. $0.042 per 1M input tokens; it is billed on input only.",
+    "price_note": "Alibaba's Model Studio price list and the model's own page print one billing item for decision-model, Input at $0.042 per 1M tokens, and no output price: the $0 output here is Alibaba's published billing, not a missing number. The page lists no context cache and no batch price. The decision-model-preview SKU is free for a limited time and retires on 2026-12-14; it is not this row.",
+    "availability_note": "Released on Model Studio on 2026-11-25 (Alibaba's release notes). Alibaba's model page gives a 268,288-token context window and 5,000 requests / 5,000,000 tokens per minute.",
+    "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-07",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "released_verified": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/decision-model-stable",
+    "promo": false
+  },
+  {
     "id": "together-glm-5-3",
     "provider": "Together",
     "model": "GLM-5.3",
@@ -6393,6 +6484,38 @@
     "status_verified": "2026-08-31",
     "status_source": "https://www.together.ai/pricing",
     "availability_note": "This is Together's price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Glimmer per token at all — its own Model API rate card (ai.developer.meta.com/docs/pricing-rate-limits, read 2026-08-28) prices only muse-spark-1.1/1.2 and muse-spark-1.2-contributor, and ships Glimmer as open weights under Apache 2.0. Fireworks publishes the same $0.35/$1.50 for it. The 131,072-token window is what Together's own serverless-models card lists for meta-models/Muse-Glimmer-30B."
+  },
+  {
+    "id": "together-muse-spark-open",
+    "provider": "Together",
+    "model": "Muse Spark Open",
+    "category": "mid-tier",
+    "input_per_mtok": 1.25,
+    "output_per_mtok": 4.25,
+    "cached_input_per_mtok": 0.15,
+    "context_window": 1048576,
+    "released": "2026-10-15",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "816B (42B active)",
+    "tags": [
+      "open-weights",
+      "mid-tier",
+      "caching",
+      "agentic"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-07",
+    "released_source": "https://openrouter.ai/meta/muse-spark-open",
+    "released_verified": "2026-12-07",
+    "status_verified": "2026-12-07",
+    "modality": [
+      "text"
+    ],
+    "description": "Meta's open-weights Muse Spark Open (816B parameters, 42B active) on Together serverless. $1.25/$4.25 per 1M tokens; cached input $0.15. Together serves it at 1,048,576 tokens in NVFP4.",
+    "pricing_url": "https://docs.together.ai/docs/serverless-models",
+    "status_source": "https://docs.together.ai/docs/serverless-models",
+    "availability_note": "This is Together's price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Spark Open per token: its own Model API prices only Muse Wonder, Muse Spark 1.1/1.2/1.3 and Muse Ember, and ships Spark Open as open weights under the Muse Model License for self-hosting or hosted providers. Together's serverless-models card lists meta-models/Muse-Spark-Open-816B-A42B at $1.25 input / $0.15 cached / $4.25 output per 1M tokens with a 1,048,576-token window (read 2026-12-07); Fireworks publishes the same rates."
   },
   {
     "id": "together-tev1-4b-experimental",
@@ -7043,7 +7166,7 @@
     "modality": [
       "text"
     ],
-    "released": "2025-01-01",
+    "released": "2025-07-28",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7056,7 +7179,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-11-10",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-5-air",
@@ -7070,7 +7195,7 @@
     "modality": [
       "text"
     ],
-    "released": "2025-01-01",
+    "released": "2025-07-28",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7083,7 +7208,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-5-x",
@@ -7195,7 +7322,7 @@
     "modality": [
       "text"
     ],
-    "released": "2025-03-01",
+    "released": "2025-09-30",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7208,7 +7335,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-6v",
@@ -7223,7 +7352,7 @@
       "text",
       "image"
     ],
-    "released": "2025-03-01",
+    "released": "2025-12-08",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7237,7 +7366,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-6v-flashx",
@@ -7350,11 +7481,11 @@
     "input_per_mtok": 0.6,
     "output_per_mtok": 2.2,
     "cached_input_per_mtok": 0.11,
-    "context_window": 128000,
+    "context_window": 200000,
     "modality": [
       "text"
     ],
-    "released": "2025-06-01",
+    "released": "2025-12-22",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7367,7 +7498,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-7-flash",
@@ -7390,7 +7523,7 @@
     "modality": [
       "text"
     ],
-    "released": "2025-06-01",
+    "released": "2026-01-19",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7403,7 +7536,9 @@
     ],
     "last_updated": "2026-07-31",
     "status_verified": "2026-11-10",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-4-7-flashx",
@@ -7441,11 +7576,11 @@
     "input_per_mtok": 1.0,
     "output_per_mtok": 3.2,
     "cached_input_per_mtok": 0.2,
-    "context_window": 128000,
+    "context_window": 200000,
     "modality": [
       "text"
     ],
-    "released": "2025-07-01",
+    "released": "2026-02-12",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7458,7 +7593,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-5-turbo",
@@ -7468,7 +7605,7 @@
     "input_per_mtok": 1.2,
     "output_per_mtok": 4.0,
     "cached_input_per_mtok": 0.24,
-    "context_window": 128000,
+    "context_window": 200000,
     "modality": [
       "text"
     ],
@@ -7485,11 +7622,10 @@
       "caching"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-11-21",
+    "status_verified": "2026-12-07",
     "status_source": "https://docs.z.ai/guides/overview/pricing",
     "status_basis": "delisted",
-    "superseded_by": "zhipu-glm-5-1",
-    "availability_note": "Z.AI's pricing page no longer lists GLM-5-Turbo (glm-5-turbo) and gives no price for it. It has been missing from that page since about 2026-08-31. Z.AI has not published a retirement date. Its successor on the rate card is GLM-5.1, at $1.40 input / $4.40 output per 1M tokens. OpenRouter still sells GLM-5-Turbo at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Read 2026-11-21."
+    "availability_note": "Delisted from Z.AI's rate card; no notice published. Z.AI's pricing page no longer lists GLM-5-Turbo (glm-5-turbo) and gives no price for it; it has been missing from that page since about 2026-08-31. Z.AI has published no deprecation notice, no retirement date and no successor. OpenRouter still sells GLM-5-Turbo from Z.AI's endpoint at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Checked against Z.AI's pricing page on 2026-12-07."
   },
   {
     "id": "zhipu-glm-5-1",
@@ -7499,11 +7635,11 @@
     "input_per_mtok": 1.4,
     "output_per_mtok": 4.4,
     "cached_input_per_mtok": 0.26,
-    "context_window": 128000,
+    "context_window": 200000,
     "modality": [
       "text"
     ],
-    "released": "2025-10-01",
+    "released": "2026-04-07",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7516,7 +7652,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-09-07",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "zhipu-glm-5-2",
@@ -7530,11 +7668,11 @@
     "modality": [
       "text"
     ],
-    "released": "2026-06-13",
+    "released": "2026-06-16",
     "status": "Current",
     "open_source": true,
     "parameters": null,
-    "description": "Z.AI's flagship open-weights model — a 744B-parameter Mixture-of-Experts (~40B active per token) with a 1M-token context and MIT-licensed weights. Tops open-weight leaderboards and rivals frontier models on long-horizon coding. ~$1.40/$4.40 per 1M tokens via hosts.",
+    "description": "Z.AI's previous open-weights flagship (GLM-5.3 followed on 2026-08-18) — a 744B-parameter Mixture-of-Experts (~40B active per token) with a 1M-token context and MIT-licensed weights. At launch it led open-weight leaderboards and rivalled frontier models on long-horizon coding. ~$1.40/$4.40 per 1M tokens via hosts.",
     "pricing_url": "https://docs.z.ai/guides/overview/pricing",
     "tags": [
       "open-weights",
@@ -7542,8 +7680,8 @@
       "caching"
     ],
     "last_updated": "2026-06-25",
-    "released_source": "https://www.marktechpost.com/2026/06/14/z-ai-launches-glm-5-2-with-a-usable-1m-token-context-two-thinking-effort-levels-and-no-benchmarks-at-launch/",
-    "released_verified": "2026-06-27",
+    "released_source": "https://docs.z.ai/release-notes/new-released",
+    "released_verified": "2026-12-07",
     "status_verified": "2026-09-28",
     "status_source": "https://docs.z.ai/guides/overview/pricing"
   },
@@ -7689,10 +7827,11 @@
     "input_per_mtok": 1.2,
     "output_per_mtok": 4.0,
     "cached_input_per_mtok": 0.24,
-    "context_window": 128000,
+    "context_window": 200000,
     "modality": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "released": "2026-04-01",
     "released_source": "https://artificialanalysis.ai/models/glm-5v-turbo",
@@ -7708,11 +7847,10 @@
       "caching"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-11-21",
+    "status_verified": "2026-12-07",
     "status_source": "https://docs.z.ai/guides/overview/pricing",
     "status_basis": "delisted",
-    "superseded_by": "zhipu-glm-5-1",
-    "availability_note": "Z.AI's pricing page no longer lists GLM-5V-Turbo (glm-5v-turbo) and gives no price for it. It has been missing from that page since about 2026-08-31. Z.AI has not published a retirement date. Its successor on the rate card is GLM-5.1, at $1.40 input / $4.40 output per 1M tokens. OpenRouter still sells GLM-5V-Turbo at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Read 2026-11-21."
+    "availability_note": "Delisted from Z.AI's rate card; no notice published. Z.AI's pricing page no longer lists GLM-5V-Turbo (glm-5v-turbo) and gives no price for it; it has been missing from that page since about 2026-08-31. Z.AI has published no deprecation notice, no retirement date and no successor. OpenRouter still sells GLM-5V-Turbo from Z.AI's endpoint at $1.20 / $4.00 (read 2026-11-21). The price above is the last rate Z.AI printed. Checked against Z.AI's pricing page on 2026-12-07."
   },
   {
     "id": "zhipu-glm-ocr",
@@ -7727,7 +7865,7 @@
       "text",
       "image"
     ],
-    "released": "2025-06-01",
+    "released": "2026-02-03",
     "status": "Current",
     "open_source": true,
     "parameters": null,
@@ -7741,7 +7879,9 @@
     ],
     "last_updated": "2026-06-25",
     "status_verified": "2026-08-09",
-    "status_source": "https://docs.z.ai/guides/overview/pricing"
+    "status_source": "https://docs.z.ai/guides/overview/pricing",
+    "released_source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "released_verified": "2026-12-07"
   },
   {
     "id": "xai-grok-4",
@@ -8226,7 +8366,7 @@
     ],
     "released": "2026-08-27",
     "released_source": "https://github.com/Tencent-Hunyuan/Hy4-preview",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "770B (A49B)",
     "description": "Tencent Hy4 preview — Tencent's new-generation flagship Mixture-of-Experts model, 770B total parameters with 49B activated per token across 78 layers (256 routed experts plus one shared, top-8 routing), using Gated DeepSeek Sparse Attention with IndexCache and identity Hyper-Connections. Tencent open-sourced the instruct and FP8 weights under Apache 2.0 on 2026-08-27 and sells the model per token on its Tencent Cloud TokenHub rate card, serving it itself as an FP8 endpoint. Tencent's own model list gives a 1M context window with a 960K maximum input and a 64K maximum output; the endpoint Tencent operates reports 1,048,576 tokens, which is the figure published here. \"preview\" is Tencent's own name for this release, not a staging label of ours.",
@@ -8249,8 +8389,29 @@
     "featured": false,
     "last_updated": "2026-08-28",
     "source": "verified",
-    "status_verified": "2026-11-30",
-    "status_source": "https://cloud.tencent.com/document/product/1823/130055"
+    "status_verified": "2026-12-07",
+    "status_source": "https://cloud.tencent.com/document/product/1823/130051",
+    "shutdown_date": "2026-12-07",
+    "availability_note": "Tencent's model list marks Hy4 preview \"（2026-12-07下线）\" — taken offline on 2026-12-07 (Beijing time). Its TokenHub rate card still printed the row at ¥6/¥18/¥0.3 on 2026-12-07. Tencent's generally available Hy4 (released 2026-11-04) is the same list price. Checked against Tencent's model list and rate card on 2026-12-07.",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-07T16:00:00Z",
+      "announced_on": "2026-12-07",
+      "source_url": "https://cloud.tencent.com/document/product/1823/130051",
+      "reason": "Tencent's model list dates Hy4 preview offline on 2026-12-07 (\"Hy4 preview（2026-12-07下线）\"); flips at the end of that day, Beijing time",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-07",
+        "tags": [
+          "mid-tier",
+          "open-weights",
+          "moe",
+          "agentic",
+          "retired"
+        ],
+        "description": "Retired by Tencent on December 7 2026. Tencent Hy4 preview, the 770B-parameter (49B active) Mixture-of-Experts model Tencent open-sourced under Apache 2.0 on 2026-08-27 and sold per token on its TokenHub rate card. Last priced at $0.834/$2.501 per 1M tokens; Tencent's generally available Hy4 lists at the same rate.",
+        "availability_note": "Retired 2026-12-07. Tencent's model list dated Hy4 preview offline on 2026-12-07 (\"Hy4 preview（2026-12-07下线）\"). The price shown is what it last cost, not a rate Tencent will sell you today; Tencent's generally available Hy4 (released 2026-11-04) lists at the same ¥6/¥18/¥0.3."
+      }
+    }
   },
   {
     "id": "tencent-hy4",
@@ -8268,8 +8429,8 @@
     "released": "2026-11-04",
     "released_source": "https://cloud.tencent.com/document/product/1823/130051",
     "status": "Current",
-    "open_source": false,
-    "description": "Tencent Hy4 — the official release of Tencent's Hy4 flagship, launched 2026-11-04 after Hy4 preview, which Tencent still sells alongside it at the same list price. Tencent's model list gives it image understanding on top of deep thinking, structured output, function calling and caching, with a 1M context window (960K maximum input, 64K maximum output); the endpoint Tencent operates reports 1,048,576 tokens, the figure published here. Priced at 50% of Tencent's list rate until December 31 2026 (Beijing time); the full ¥6/¥18 list rate ($0.834/$2.501) applies from January 1 2027.",
+    "open_source": true,
+    "description": "Tencent Hy4 — the official release of Tencent's Hy4 flagship, launched 2026-11-04 after Hy4 preview (which Tencent dated offline on 2026-12-07). Its weights are public on Hugging Face (tencent/Hy4) under Tencent's own Tencent Hy License. Tencent's model list gives it image understanding on top of deep thinking, structured output, function calling and caching, with a 1M context window (960K maximum input, 64K maximum output); the endpoint Tencent operates reports 1,048,576 tokens, the figure published here. Priced at 50% of Tencent's list rate until December 31 2026 (Beijing time); the full ¥6/¥18 list rate ($0.834/$2.501) applies from January 1 2027.",
     "pricing_url": "https://cloud.tencent.com/document/product/1823/130055",
     "native_price": {
       "currency": "CNY",
@@ -8289,6 +8450,7 @@
     },
     "tags": [
       "mid-tier",
+      "open-weights",
       "moe",
       "agentic",
       "multimodal"
@@ -8296,8 +8458,8 @@
     "featured": false,
     "last_updated": "2026-11-04",
     "source": "verified",
-    "status_verified": "2026-11-04",
-    "status_source": "https://cloud.tencent.com/document/product/1823/130055"
+    "status_verified": "2026-12-07",
+    "status_source": "https://cloud.tencent.com/document/product/1823/130051"
   },
   {
     "id": "tencent-hy4-flash",
@@ -8470,15 +8632,16 @@
     ],
     "released": "2026-04-24",
     "status": "Current",
-    "open_source": false,
-    "parameters": null,
+    "open_source": true,
+    "parameters": "284B (13B active)",
     "description": "DeepSeek V4 Flash served on DeepInfra at $0.06/$0.18 per 1M tokens — the lowest per-token rate among tracked hosts (vs Fireworks $0.14/$0.28). 1M-token context.",
     "pricing_url": "https://deepinfra.com/pricing",
     "price_note": "DeepInfra lists two entries for this model: DeepSeek-V4-Flash-0731 at $0.06 input / $0.015 cached input / $0.18 output per 1M tokens, and the undated DeepSeek-V4-Flash at $0.09 / $0.018 / $0.18. The tracked figure is the 0731 entry: DeepInfra describes it as the official release of DeepSeek-V4-Flash that supersedes the preview, DeepSeek's own API moved deepseek-v4-flash to the 0731 version on 2026-07-31, and it is the cheaper of the two. Call it as deepseek-ai/DeepSeek-V4-Flash-0731; the undated name costs 50% more on input.",
     "tags": [
       "budget",
       "cheap",
-      "fast"
+      "fast",
+      "open-weights"
     ],
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
@@ -8936,7 +9099,7 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Meta's first proprietary, paid-API model and the flagship of the new Meta Model API — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input. Built for tool calling, computer use and coding. $1.25/$4.25 per 1M tokens, with cached input at $0.15. Unlike Llama, it is API-only: there are no open weights.",
+    "description": "Meta's first proprietary, paid-API model and the first Muse Spark version on the Meta Model API (Muse Spark 1.3 is the current Spark version; Meta calls Muse Wonder its most capable model) — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input. Built for tool calling, computer use and coding. $1.25/$4.25 per 1M tokens, with cached input at $0.15. The API checkpoints have no open weights; Meta's separate open-weight release, Muse Spark Open (816B parameters, 42B active, released 2026-10-15), is derived from Muse Spark and is not served on Meta's own API.",
     "price_note": "Meta Model API list price, per 1M tokens, with no long-context premium. Search grounding is billed separately at $2.50 per 1,000 queries and is not included in the token rate. Public preview was US-only at launch.",
     "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "tags": [
@@ -8972,8 +9135,8 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "The previous Muse Spark version on the Meta Model API, superseded by Muse Spark 1.3 on 2026-09-02 but still sold at the same rate — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input, retrained for coding, whole-repository work and computer use. $1.25/$4.25 per 1M tokens, with cached input at $0.15 — the same list price as Muse Spark 1.1 and 1.3. Like 1.1 it is API-only: there are no open weights. Meta still recommends 1.2 over 1.3 for audio input, where 1.3's support is not yet complete.",
-    "price_note": "Meta Model API standard-tier list price, per 1M tokens, with no long-context premium — the tier on which Meta states prompts and completions are not used for training. A cheaper contributor tier ($0.10 input / $0.20 output per 1M) trades training rights and a far lower rate limit (100 vs 3,000 requests/min) for the discount, so it is not the tracked list price. Search grounding is billed separately per 1,000 queries and is not included in the token rate.",
+    "description": "The previous Muse Spark version on the Meta Model API, superseded by Muse Spark 1.3 on 2026-09-02 but still sold at the same rate — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input, retrained for coding, whole-repository work and computer use. $1.25/$4.25 per 1M tokens, with cached input at $0.15 — the same list price as Muse Spark 1.1 and 1.3. The API checkpoints have no open weights; Meta's separate open-weight release, Muse Spark Open (816B parameters, 42B active, released 2026-10-15), is derived from Muse Spark and is not served on Meta's own API. Meta still recommends 1.2 over 1.3 for audio input, where 1.3's support is not yet complete.",
+    "price_note": "Meta Model API standard-tier list price, per 1M tokens, with no long-context premium — the tier on which Meta states prompts and completions are not used for training. A cheaper contributor tier ($0.10 input / $0.20 output per 1M) trades training rights and a far lower rate limit (150 vs 3,000 requests/min) for the discount, so it is not the tracked list price. Search grounding is billed separately per 1,000 queries and is not included in the token rate.",
     "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "tags": [
       "flagship",
@@ -9009,8 +9172,8 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Meta's current flagship on the Meta Model API and the direct successor to Muse Spark 1.2 — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input, tuned for multi-step tool use, browser and long-horizon agentic work with improved coding over 1.2. $1.25/$4.25 per 1M tokens, with cached input at $0.15 — the same list price Meta has charged for every Muse Spark version since 1.1. Like 1.1 and 1.2 it is API-only: there are no open weights.",
-    "price_note": "Meta Model API standard-tier list price, per 1M tokens, with no long-context premium — the tier on which Meta states prompts and completions are not used for training. Meta's card prices 1.3, 1.2 and 1.1 off one shared standard-tier table. A cheaper contributor tier ($0.10 input / $0.20 output per 1M) trades training rights and a far lower rate limit (100 vs 3,000 requests/min) for the discount, so it is not the tracked list price. The \"max\" extended-reasoning effort level is a request parameter on this same model and Standard-tier rate, not a separately priced SKU. Search grounding is billed separately at $2.50 per 1,000 queries and is not included in the token rate.",
+    "description": "Meta's current Muse Spark version on the Meta Model API (Meta calls Muse Wonder its most capable model) and the direct successor to Muse Spark 1.2 — a multimodal agentic model with a 1M-token context that takes text, image, video, audio and PDF input, tuned for multi-step tool use, browser and long-horizon agentic work with improved coding over 1.2. $1.25/$4.25 per 1M tokens, with cached input at $0.15 — the same list price Meta has charged for every Muse Spark version since 1.1. The API checkpoints have no open weights; Meta's separate open-weight release, Muse Spark Open (816B parameters, 42B active, released 2026-10-15), is derived from Muse Spark and is not served on Meta's own API.",
+    "price_note": "Meta Model API standard-tier list price, per 1M tokens, with no long-context premium — the tier on which Meta states prompts and completions are not used for training. Meta's card prices 1.3, 1.2 and 1.1 off one shared standard-tier table. A cheaper contributor tier ($0.10 input / $0.20 output per 1M) trades training rights and a far lower rate limit (150 vs 3,000 requests/min) for the discount, so it is not the tracked list price. The \"max\" extended-reasoning effort level is a request parameter on this same model and Standard-tier rate, not a separately priced SKU. Search grounding is billed separately at $2.50 per 1,000 queries and is not included in the token rate.",
     "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "tags": [
       "flagship",
@@ -10331,6 +10494,38 @@
     "promo_until": null,
     "status_verified": "2026-11-18",
     "status_source": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+  },
+  {
+    "id": "cloudflare-clairic-flash",
+    "provider": "Cloudflare",
+    "model": "Clairic Flash",
+    "category": "budget",
+    "input_per_mtok": 0.1,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 65536,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": null,
+    "status": "Preview",
+    "open_source": false,
+    "parameters": null,
+    "description": "The flash version of Cloudflare's Clairic extraction model, in early research preview on Workers AI. You send an input and a schema of typed fields and it returns one value per field, extracted, computed, estimated or forecast from the input, with a confidence score and probabilities; it does not generate text. Up to four images or PDFs can go with the input. $0.10 per 1M input tokens, with no output charge.",
+    "price_note": "Cloudflare's own Workers AI pricing page lists @cf/cloudflare/clairic-flash at $0.100 per M input tokens (9,091 neurons) and prints no output rate; its model page says Clairic \"does not charge for output tokens\", so the $0 output here is Cloudflare's published billing, not a missing number. Unlike Clairic, whose launch promo ended on 2026-12-01, clairic-flash \"stays at $0.100 per M input tokens\".",
+    "availability_note": "Hosted by Cloudflare on Workers AI as @cf/cloudflare/clairic-flash, an early research preview billed against the Workers AI neuron allowance. Cloudflare has not dated its launch: it was not on Cloudflare's pricing page when we read it on 2026-10-21 and was there on 2026-11-18, so no release date is shown.",
+    "pricing_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-07",
+    "source": "verified",
+    "status_verified": "2026-12-07",
+    "status_source": "https://developers.cloudflare.com/workers-ai/models/clairic-flash/",
+    "promo": false
   },
   {
     "id": "scaledown-summarize",

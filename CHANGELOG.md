@@ -9,7 +9,12 @@ did not re-price. It is listed here for the record, not as a market move.
 
 ## 2026-12-07
 
+- **Qwen3.8-Max** price change — cached input $0.20 → $0.17 per 1M tokens
+- **Muse Spark Open** (Fireworks) launched — $1.25 in / $4.25 out per 1M tokens
+- **Decision Model** (Alibaba) launched — $0.042 in / $0.0 out per 1M tokens
+- **Muse Spark Open** (Together) launched — $1.25 in / $4.25 out per 1M tokens
 - **Solar Mini 4.5** (Upstage) launched — $0.01 in / $0.04 out per 1M tokens
+- **Clairic Flash** (Cloudflare) launched — $0.1 in / $0.0 out per 1M tokens
 
 ## 2026-12-06
 

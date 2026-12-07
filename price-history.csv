@@ -274,6 +274,7 @@ ai21-jamba-mini,Jamba Mini,AI21 Labs,2026-12-04,snapshot,,0.2,0.4,
 ai21-jamba-mini,Jamba Mini,AI21 Labs,2026-12-05,snapshot,,0.2,0.4,
 ai21-jamba-mini,Jamba Mini,AI21 Labs,2026-12-06,snapshot,,0.2,0.4,
 ai21-jamba-mini,Jamba Mini,AI21 Labs,2026-12-07,snapshot,,0.2,0.4,
+alibaba-decision-model,Decision Model,Alibaba,2026-12-07,new_model,verified,0.042,0.0,
 alibaba-glm-5-3-prime,GLM-5.3-Prime,Alibaba,2026-10-22,new_model,verified,2.8,8.8,
 alibaba-glm-5-3-prime,GLM-5.3-Prime,Alibaba,2026-10-23,snapshot,,2.8,8.8,
 alibaba-glm-5-3-prime,GLM-5.3-Prime,Alibaba,2026-10-24,snapshot,,2.8,8.8,
@@ -2145,7 +2146,7 @@ alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-03,snapshot,,2.0,6.0,0.2
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-04,snapshot,,2.0,6.0,0.2
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-05,snapshot,,2.0,6.0,0.2
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-06,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-07,snapshot,,2.0,6.0,0.2
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-07,price_drop,verified,2.0,6.0,0.17
 alibaba-qwen3-8-omni-flash,Qwen3.8-Omni-Flash,Alibaba,2026-09-20,new_model,verified,0.15,0.47,0.016
 alibaba-qwen3-8-omni-flash,Qwen3.8-Omni-Flash,Alibaba,2026-09-21,snapshot,,0.15,0.47,0.016
 alibaba-qwen3-8-omni-flash,Qwen3.8-Omni-Flash,Alibaba,2026-09-22,snapshot,,0.15,0.47,0.016
@@ -4873,6 +4874,7 @@ cloudflare-clairic,Clairic,Cloudflare,2026-12-04,snapshot,,0.24,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-12-05,snapshot,,0.24,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-12-06,snapshot,,0.24,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-12-07,snapshot,,0.24,0.0,
+cloudflare-clairic-flash,Clairic Flash,Cloudflare,2026-12-07,new_model,verified,0.1,0.0,
 cloudflare-clef,Clef,Cloudflare,2026-10-13,new_model,verified,0.24,0.0,
 cloudflare-clef,Clef,Cloudflare,2026-10-14,snapshot,,0.24,0.0,
 cloudflare-clef,Clef,Cloudflare,2026-10-15,snapshot,,0.24,0.0,
@@ -8026,6 +8028,7 @@ fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-12-04,snapshot,,0.35,
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-12-05,snapshot,,0.35,1.5,0.04
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-12-06,snapshot,,0.35,1.5,0.04
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-12-07,snapshot,,0.35,1.5,0.04
+fireworks-muse-spark-open,Muse Spark Open,Fireworks,2026-12-07,new_model,verified,1.25,4.25,0.15
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-06-25,baseline,,0.6,2.4,0.12
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-06-29,snapshot,,0.6,2.4,0.12
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-09-08,snapshot,,0.6,2.4,0.12
@@ -22500,6 +22503,7 @@ together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-12-04,snapshot,,0.35,1.
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-12-05,snapshot,,0.35,1.5,0.04
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-12-06,snapshot,,0.35,1.5,0.04
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-12-07,snapshot,,0.35,1.5,0.04
+together-muse-spark-open,Muse Spark Open,Together,2026-12-07,new_model,verified,1.25,4.25,0.15
 together-nvidia-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Together,2026-06-25,baseline,,0.6,3.6,0.2
 together-nvidia-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Together,2026-06-29,snapshot,,0.6,3.6,0.2
 together-nvidia-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Together,2026-09-08,snapshot,,0.6,3.6,0.2

@@ -153907,10 +153907,24 @@
         "date": "2026-12-07",
         "input_per_mtok": 2.0,
         "output_per_mtok": 6.0,
-        "cached_input_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.17,
         "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.2,
+            "new": 0.17,
+            "direction": "down",
+            "change_pct": -15.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.qwencloud.com/models/qwen3.8-max",
+        "captured_at": "2026-12-07T05:48:45Z",
+        "snapshot": "data/evidence/alibaba-qwen3-8-max/2026-12-07.txt",
+        "sha": "84ee402b90"
       }
     ]
   },
@@ -247716,6 +247730,90 @@
         "captured_at": "2026-12-07T00:28:44Z",
         "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-07.txt",
         "sha": "5b9a444ed6"
+      }
+    ]
+  },
+  "fireworks-muse-spark-open": {
+    "model": "Muse Spark Open",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 4.25,
+        "cached_input_per_mtok": 0.15,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-07T06:17:08Z",
+        "snapshot": "data/evidence/fireworks-muse-spark-open/2026-12-07.txt",
+        "sha": "f31d340ada"
+      }
+    ]
+  },
+  "alibaba-decision-model": {
+    "model": "Decision Model",
+    "provider": "Alibaba",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.042,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 268288,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/decision-model-stable",
+        "captured_at": "2026-12-07T06:16:50Z",
+        "snapshot": "data/evidence/alibaba-decision-model/2026-12-07.txt",
+        "sha": "60ee9fbbd4"
+      }
+    ]
+  },
+  "together-muse-spark-open": {
+    "model": "Muse Spark Open",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 4.25,
+        "cached_input_per_mtok": 0.15,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-07T06:17:04Z",
+        "snapshot": "data/evidence/together-muse-spark-open/2026-12-07.txt",
+        "sha": "15940423af"
+      }
+    ]
+  },
+  "cloudflare-clairic-flash": {
+    "model": "Clairic Flash",
+    "provider": "Cloudflare",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 65536,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "captured_at": "2026-12-07T06:17:01Z",
+        "snapshot": "data/evidence/cloudflare-clairic-flash/2026-12-07.txt",
+        "sha": "14d623888f"
       }
     ]
   }
