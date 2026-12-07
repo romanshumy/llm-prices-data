@@ -247697,5 +247697,26 @@
         "changes": []
       }
     ]
+  },
+  "upstage-solar-mini-4-5": {
+    "model": "Solar Mini 4.5",
+    "provider": "Upstage",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.01,
+        "output_per_mtok": 0.04,
+        "cached_input_per_mtok": 0.001,
+        "context_window": 524288,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.upstage.ai/pricing/api",
+        "captured_at": "2026-12-07T00:28:44Z",
+        "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-07.txt",
+        "sha": "5b9a444ed6"
+      }
+    ]
   }
 }

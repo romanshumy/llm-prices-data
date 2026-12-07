@@ -9188,19 +9188,19 @@
     ],
     "released": "2026-09-22",
     "released_source": "https://www.upstage.ai/blog/en/solar-mini-4",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": false,
     "parameters": null,
-    "description": "Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. Upstage currently charges $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price, and gives no end date for the discount.",
+    "description": "Deprecated: from Dec 3 2026 (KST) Upstage routes the solar-mini-4 and solar-mini4 aliases to Solar Mini 4.5, and the pinned version solar-mini-4-260922 stops working after Dec 30 2026 (KST). Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. Upstage charges $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price.",
     "pricing_url": "https://www.upstage.ai/pricing/api",
-    "price_note": "Discounted pricing, per 1M tokens, exclusive of 10% VAT: input $0.05, cached input $0.005, output $0.20. This is 50% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule for this card has run the 50% rate since Oct 11 2026 with no end date, and its Solar Mini 4 model page says a promotional discount is currently applied. We publish the rate Upstage charges and will move to list price when Upstage ends the offer.",
+    "price_note": "Discounted pricing, per 1M tokens, exclusive of 10% VAT: input $0.05, cached input $0.005, output $0.20. This is 50% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule for this card has run the 50% rate since Oct 11 2026 with no end date. This rate applies only to requests naming solar-mini-4-260922. A request to the solar-mini-4 alias is now served by Solar Mini 4.5 and billed at that model's price.",
     "promo": true,
     "promo_price": {
       "input_per_mtok": 0.05,
       "output_per_mtok": 0.2,
       "cached_input_per_mtok": 0.005,
       "vendor_prints": "unmarked",
-      "vendor_prints_note": "upstage.ai/pricing/api prints the discounted figures on the Solar Mini 4 card without a currency symbol of their own, beside the struck-through $0.10 / $0.01 / $0.40. The card's schedule (read 2026-11-26) runs $0.03 / $0.003 / $0.12 from 2026-09-22T05:00Z to 2026-10-11T00:00Z, then $0.05 / $0.005 / $0.20 from 2026-10-11T00:00Z with no end date. console.upstage.ai/docs/models/solar-mini-4 prints Price $0.05 input / $0.20 output / $0.005 cached."
+      "vendor_prints_note": "upstage.ai/pricing/api prints the discounted figures on the Solar Mini 4 card without a currency symbol of their own, beside the struck-through $0.10 / $0.01 / $0.40. The card's schedule (read 2026-11-26 and 2026-12-07) runs $0.03 / $0.003 / $0.12 from 2026-09-22T05:00Z to 2026-10-11T00:00Z, then $0.05 / $0.005 / $0.20 from 2026-10-11T00:00Z with no end date. console.upstage.ai/docs/models/solar-mini-4 prints Price $0.05 input / $0.20 output / $0.005 cached."
     },
     "promo_until": null,
     "tags": [
@@ -9211,8 +9211,30 @@
     "featured": false,
     "last_updated": "2026-11-26",
     "source": "verified",
-    "status_verified": "2026-11-26",
-    "status_source": "https://www.upstage.ai/pricing/api"
+    "status_verified": "2026-12-07",
+    "status_source": "https://console.upstage.ai/docs/models/history",
+    "superseded_by": "upstage-solar-mini-4-5",
+    "shutdown_date": "2026-12-30",
+    "availability_note": "Upstage is withdrawing Solar Mini 4. Since Dec 3 2026 (KST), requests naming solar-mini-4 or solar-mini4 are served by Solar Mini 4.5 (upstage-solar-mini-4-5), which Upstage names as the replacement. Solar Mini 4 itself is still reachable as solar-mini-4-260922 until Dec 30 2026 (KST), after which Upstage says requests naming it return an error; its pricing card reads 'End of service on 2026-12-30 (KST)'. OpenRouter no longer lists it. Read 2026-12-07.",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-30T00:00:00Z",
+      "announced_on": "2026-12-07",
+      "source_url": "https://console.upstage.ai/docs/models/history",
+      "reason": "Upstage ends service for solar-mini-4-260922 on 2026-12-30 (KST)",
+      "decided_in": "MOD-2024",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-30",
+        "tags": [
+          "budget",
+          "caching",
+          "long-context",
+          "retired"
+        ],
+        "description": "Retired by Upstage on Dec 30 2026 (KST). Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. The solar-mini-4 and solar-mini4 aliases have been served by Solar Mini 4.5 since Dec 3 2026. Last listed at $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price.",
+        "availability_note": "Retired 2026-12-30: superseded by Solar Mini 4.5 (upstage-solar-mini-4-5). Upstage routed the solar-mini-4 and solar-mini4 aliases to Solar Mini 4.5 from Dec 3 2026 (KST) and ended service for the pinned version solar-mini-4-260922 on Dec 30 2026 (KST), after which requests naming it return an error."
+      }
+    }
   },
   {
     "id": "upstage-solar-mini-4-5-preview",
@@ -9228,27 +9250,63 @@
     ],
     "released": "2026-11-23",
     "released_source": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
-    "status": "Current",
+    "status": "Retired",
     "open_source": false,
     "parameters": null,
-    "description": "Early-access preview of Upstage's next compact Solar model, a 35B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, with a 512K context window. Launch pricing is $0.01/$0.04 per 1M tokens (90% off) through Dec 15 2026; from Dec 16 2026 Upstage charges $0.05/$0.20, half its $0.10/$0.40 list price.",
+    "description": "Retired by Upstage on Dec 3 2026, when it released Solar Mini 4.5 as the official version of this preview. This was the early-access preview of Upstage's compact Solar model, a 35B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, with a 512K context window. Requests to solar-mini-4-5-preview are now served by Solar Mini 4.5 and billed at that model's price. Last listed at $0.01/$0.04 per 1M tokens, the 90% launch rate.",
     "pricing_url": "https://www.upstage.ai/pricing/api",
-    "price_note": "Launch pricing, per 1M tokens, exclusive of 10% VAT: input $0.01, cached input $0.001, output $0.04. That is 90% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule keeps this rate through Dec 15 2026 and charges $0.05 / $0.005 / $0.20 from Dec 16 2026 (UTC), with no end date given for that rate. Upstage says Solar Mini 4.5 is released on Dec 3 2026 and requests to solar-mini-4-5-preview are routed to it from that date; its schedule keeps the same $0.01 / $0.04 rate across that change.",
+    "price_note": "ARCHIVED first-party rate, what this preview last cost: $0.01 input / $0.001 cached input / $0.04 output per 1M tokens, exclusive of 10% VAT. Solar Mini 4.5, which replaced it on Dec 3 2026, charges the same rate through Dec 15 2026 and $0.05 / $0.005 / $0.20 from Dec 16 2026.",
+    "tags": [
+      "budget",
+      "reasoning",
+      "caching",
+      "long-context",
+      "retired"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-03",
+    "source": "verified",
+    "status_verified": "2026-12-07",
+    "status_source": "https://console.upstage.ai/docs/models/history",
+    "retired_on": "2026-12-03",
+    "superseded_by": "upstage-solar-mini-4-5",
+    "availability_note": "Retired 2026-12-03: superseded by Solar Mini 4.5 (upstage-solar-mini-4-5). Upstage's model history marks solar-mini-4-5-preview deprecated on Dec 3 2026, when Solar Mini 4.5 was officially released, and routes requests that name it to solar-mini-4-5. No version of the preview is still served under any name. Read 2026-12-07."
+  },
+  {
+    "id": "upstage-solar-mini-4-5",
+    "provider": "Upstage",
+    "model": "Solar Mini 4.5",
+    "category": "budget",
+    "input_per_mtok": 0.01,
+    "output_per_mtok": 0.04,
+    "cached_input_per_mtok": 0.001,
+    "context_window": 524288,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-12-03",
+    "released_source": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "status": "Current",
+    "open_source": false,
+    "parameters": "34B (3B active)",
+    "description": "Upstage's compact Solar model for agent work, released on Dec 3 2026 as the official version of Solar Mini 4.5 Preview. It is a 34B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, and a 512K context window. Upstage now routes both the solar-mini-4 alias and solar-mini-4-5-preview to it. Launch pricing is $0.01/$0.04 per 1M tokens (90% off) through Dec 15 2026. From Dec 16 2026 Upstage charges $0.05/$0.20, half its $0.10/$0.40 list price.",
+    "pricing_url": "https://www.upstage.ai/pricing/api",
+    "price_note": "Launch pricing, per 1M tokens, exclusive of 10% VAT: input $0.01, cached input $0.001, output $0.04. That is 90% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule keeps this rate through Dec 15 2026 and charges $0.05 / $0.005 / $0.20 from Dec 16 2026 (UTC), with no end date given for that rate. Requests to the solar-mini-4 alias have been served by this model since Dec 3 2026 (KST), so they are billed at this rate too.",
     "promo": true,
     "promo_price": {
       "input_per_mtok": 0.01,
       "output_per_mtok": 0.04,
       "cached_input_per_mtok": 0.001,
       "vendor_prints": "unmarked",
-      "vendor_prints_note": "upstage.ai/pricing/api prints the discounted figures on the Solar Mini 4.5 Preview card without a currency symbol of their own, beside the struck-through $0.10 / $0.01 / $0.40. The card's schedule (read 2026-11-26) has three phases: $0.01 / $0.001 / $0.04 from 2026-11-23T05:00Z to 2026-12-04T00:00Z, the same $0.01 / $0.001 / $0.04 from 2026-12-04T00:00Z to 2026-12-16T00:00Z, then $0.05 / $0.005 / $0.20 from 2026-12-16T00:00Z with no end date. console.upstage.ai/docs/models/solar-mini-4-5-preview prints Price $0.01 input / $0.04 output / $0.001 cached and '90% off the list price during the preview period'."
+      "vendor_prints_note": "upstage.ai/pricing/api prints the discounted figures on the Solar Mini 4.5 card without a currency symbol of their own, beside the struck-through $0.10 / $0.01 / $0.40. The card's schedule (read 2026-12-07) runs $0.01 / $0.001 / $0.04 from 2026-11-23T05:00Z to 2026-12-16T00:00Z, then $0.05 / $0.005 / $0.20 from 2026-12-16T00:00Z with no end date. console.upstage.ai/docs/models/solar-mini-4-5 prints Price $0.01 input / $0.04 output / $0.001 cached and says a 90% promotional discount is currently applied."
     },
     "promo_until": "2026-12-15",
     "scheduled_price_change": {
       "effective_at": "2026-12-16T00:00:00Z",
-      "announced_on": "2026-11-26",
+      "announced_on": "2026-12-07",
       "source_url": "https://www.upstage.ai/pricing/api",
-      "reason": "Solar Mini 4.5 Preview 90% launch rate ends; Upstage's schedule charges $0.05/$0.005/$0.20 from 2026-12-16T00:00:00Z",
-      "decided_in": "MOD-1949",
+      "reason": "Solar Mini 4.5 90% launch rate ends; Upstage's schedule charges $0.05/$0.005/$0.20 from 2026-12-16T00:00:00Z",
+      "decided_in": "MOD-2024",
       "set": {
         "input_per_mtok": 0.05,
         "cached_input_per_mtok": 0.005,
@@ -9256,7 +9314,7 @@
         "promo": false,
         "promo_until": null,
         "promo_price": null,
-        "description": "Early-access preview of Upstage's next compact Solar model, a 35B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, with a 512K context window. Priced at $0.05/$0.20 per 1M tokens since Dec 16 2026, when the 90% launch rate ended.",
+        "description": "Upstage's compact Solar model for agent work, released on Dec 3 2026 as the official version of Solar Mini 4.5 Preview. It is a 34B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, and a 512K context window. Upstage routes both the solar-mini-4 alias and solar-mini-4-5-preview to it. Priced at $0.05/$0.20 per 1M tokens since Dec 16 2026, when the 90% launch rate ended.",
         "price_note": "Per 1M tokens, exclusive of 10% VAT: input $0.05, cached input $0.005, output $0.20, the rate Upstage's pricing schedule sets for this card from Dec 16 2026 (UTC). Upstage's list price is $0.10 / $0.01 / $0.40 and its schedule gives no end date for the $0.05 rate. The launch rate of $0.01 / $0.001 / $0.04 ran from Nov 23 to Dec 15 2026."
       }
     },
@@ -9267,9 +9325,9 @@
       "long-context"
     ],
     "featured": false,
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-07",
     "source": "verified",
-    "status_verified": "2026-11-26",
+    "status_verified": "2026-12-07",
     "status_source": "https://www.upstage.ai/pricing/api"
   },
   {
