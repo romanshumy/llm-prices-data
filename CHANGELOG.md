@@ -15,6 +15,10 @@ did not re-price. It is listed here for the record, not as a market move.
 - **Muse Spark Open** (Together) launched — $1.25 in / $4.25 out per 1M tokens
 - **Solar Mini 4.5** (Upstage) launched — $0.01 in / $0.04 out per 1M tokens
 - **Clairic Flash** (Cloudflare) launched — $0.1 in / $0.0 out per 1M tokens
+- **ERNIE 5.5 Flash Preview** (Baidu) launched — $0.28 in / $1.13 out per 1M tokens
+- **ERNIE-Light-DT-1.0** (Baidu) launched — $1.13 in / $3.94 out per 1M tokens
+- **Mi:dm K 3.0 Pro** (KT) launched — $0.2 in / $0.8 out per 1M tokens
+- **Glimpse** (Elorian) launched — $0.6 in / $3.0 out per 1M tokens
 
 ## 2026-12-06
 

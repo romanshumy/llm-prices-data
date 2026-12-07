@@ -4828,6 +4828,8 @@ baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-12-04,snapshot,,0.07,0.07,
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-12-05,snapshot,,0.07,0.07,
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-12-06,snapshot,,0.07,0.07,
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-12-07,snapshot,,0.07,0.07,
+baidu-ernie-5-5-flash-preview,ERNIE 5.5 Flash Preview,Baidu,2026-12-07,new_model,verified,0.28,1.13,0.028
+baidu-ernie-light-dt-1-0,ERNIE-Light-DT-1.0,Baidu,2026-12-07,new_model,verified,1.13,3.94,0.113
 cloudflare-clairic,Clairic,Cloudflare,2026-10-21,new_model,verified,0.1,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-10-22,snapshot,,0.1,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-10-23,snapshot,,0.1,0.0,
@@ -6661,6 +6663,7 @@ deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,2026-12-04,snapshot,,1.32,3.96,0.044
 deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,2026-12-05,snapshot,,1.32,3.96,0.044
 deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,2026-12-06,snapshot,,1.32,3.96,0.044
 deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,2026-12-07,snapshot,,1.32,3.96,0.044
+elorian-glimpse,Glimpse,Elorian,2026-12-07,new_model,verified,0.6,3.0,
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-23,backfill,litellm-archive,0.14,0.28,
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-25,baseline,,0.14,0.28,0.028
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-29,snapshot,,0.14,0.28,0.028
@@ -11157,6 +11160,7 @@ inference-net-schematron-v2-turbo,Schematron V2 Turbo,Inference.net,2026-12-04,s
 inference-net-schematron-v2-turbo,Schematron V2 Turbo,Inference.net,2026-12-05,snapshot,,0.03,0.15,0.03
 inference-net-schematron-v2-turbo,Schematron V2 Turbo,Inference.net,2026-12-06,snapshot,,0.03,0.15,0.03
 inference-net-schematron-v2-turbo,Schematron V2 Turbo,Inference.net,2026-12-07,snapshot,,0.03,0.15,0.03
+kt-midm-k-3-0-pro,Mi:dm K 3.0 Pro,KT,2026-12-07,new_model,verified,0.2,0.8,
 kwaipilot-kat-coder-air-v2-5,KAT-Coder-Air V2.5,Kwaipilot,2026-08-10,new_model,verified,0.148,0.593,
 kwaipilot-kat-coder-air-v2-5,KAT-Coder-Air V2.5,Kwaipilot,2026-08-11,snapshot,,0.148,0.593,0.03
 kwaipilot-kat-coder-air-v2-5,KAT-Coder-Air V2.5,Kwaipilot,2026-09-08,snapshot,,0.148,0.593,0.03

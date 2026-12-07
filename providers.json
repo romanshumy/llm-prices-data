@@ -437,5 +437,32 @@
     "pricing_url": "https://www.liquid.ai/pricing",
     "affiliate_url": "https://console.liquid.ai/",
     "logo_color": "#0f62fe"
+  },
+  {
+    "id": "baidu",
+    "name": "Baidu",
+    "type": "commercial",
+    "description": "China's largest search company and the maker of the ERNIE models. Baidu sells ERNIE by the token on its Qianfan platform, which has a mainland edition billed in yuan and an international edition billed in US dollars, and it serves ERNIE itself on OpenRouter. The current API models are ERNIE 5.5 Flash Preview, launched 2026-11-11, and the lighter long-context ERNIE-Light-DT-1.0. Baidu has said the ERNIE 5.5 Flash weights will be released under Apache 2.0.",
+    "url": "https://ernie.baidu.com/",
+    "pricing_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en",
+    "logo_color": "#2932e1"
+  },
+  {
+    "id": "kt",
+    "name": "KT",
+    "type": "commercial",
+    "description": "South Korea's largest telecom operator, which builds the Mi:dm family of Korean-first language models. Mi:dm K 3.0 Pro, a 120B-parameter reasoning model with 12B active, launched on 2026-10-30. KT sells its models per token on KT Token Factory, a model gateway open to Korean companies that complete corporate verification and sign a contract, billed in won from US-dollar list prices. KT also serves Mi:dm itself on OpenRouter, where any account can use it.",
+    "url": "https://tokenfactory.kt.com/",
+    "pricing_url": "https://tokenfactory.kt.com/models/kt/midm-k-3.0-pro",
+    "logo_color": "#e60012"
+  },
+  {
+    "id": "elorian",
+    "name": "Elorian",
+    "type": "commercial",
+    "description": "AI lab building visual reasoning models that think about the physical world from images and video. Its first model, Glimpse, launched on 2026-10-16 as a research preview, sold per token through Elorian's own API and chat app, and on Together AI at the same rate. Elorian prints its API rate in the Glimpse launch post; its platform has no separate public price page.",
+    "url": "https://elorian.ai/",
+    "pricing_url": "https://elorian.ai/blog/introducing-glimpse",
+    "logo_color": "#3b6e5a"
   }
 ]

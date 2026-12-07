@@ -247816,5 +247816,89 @@
         "sha": "14d623888f"
       }
     ]
+  },
+  "baidu-ernie-5-5-flash-preview": {
+    "model": "ERNIE 5.5 Flash Preview",
+    "provider": "Baidu",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.28,
+        "output_per_mtok": 1.13,
+        "cached_input_per_mtok": 0.028,
+        "context_window": 1024000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en",
+        "captured_at": "2026-12-07T14:34:31Z",
+        "snapshot": "data/evidence/baidu-ernie-5-5-flash-preview/2026-12-07.txt",
+        "sha": "51efd71f92"
+      }
+    ]
+  },
+  "baidu-ernie-light-dt-1-0": {
+    "model": "ERNIE-Light-DT-1.0",
+    "provider": "Baidu",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 1.13,
+        "output_per_mtok": 3.94,
+        "cached_input_per_mtok": 0.113,
+        "context_window": 1024000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en",
+        "captured_at": "2026-12-07T14:35:03Z",
+        "snapshot": "data/evidence/baidu-ernie-light-dt-1-0/2026-12-07.txt",
+        "sha": "51efd71f92"
+      }
+    ]
+  },
+  "kt-midm-k-3-0-pro": {
+    "model": "Mi:dm K 3.0 Pro",
+    "provider": "KT",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.8,
+        "cached_input_per_mtok": null,
+        "context_window": 261795,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://tokenfactory.kt.com/notices/090976a3-e5b4-44a1-a577-218f92e7c3e3",
+        "captured_at": "2026-12-07T14:42:40Z",
+        "snapshot": "data/evidence/kt-midm-k-3-0-pro/2026-12-07.txt",
+        "sha": "a51f5d1e64"
+      }
+    ]
+  },
+  "elorian-glimpse": {
+    "model": "Glimpse",
+    "provider": "Elorian",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 3.0,
+        "cached_input_per_mtok": null,
+        "context_window": null,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://elorian.ai/blog/introducing-glimpse",
+        "captured_at": "2026-12-07T14:36:17Z",
+        "snapshot": "data/evidence/elorian-glimpse/2026-12-07.txt",
+        "sha": "a9534771cf"
+      }
+    ]
   }
 }
