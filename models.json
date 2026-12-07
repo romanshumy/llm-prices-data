@@ -10296,8 +10296,8 @@
     "open_source": true,
     "parameters": "9B (2B active)",
     "description": "Moondream's vision language model, a mixture-of-experts with 9B total and 2B active parameters. It answers questions about images, captions, reads text (OCR), points at, counts and detects objects, and has a 32K-token context window. $0.30 per 1M input tokens and $1.00 per 1M output tokens on Moondream Cloud.",
-    "price_note": "Moondream's own pricing page lists Moondream 3.1 9B A2B at $0.30 / 1M input tokens and $1.00 / 1M output tokens real-time, and half that in batch ($0.15 / $0.50). We publish the real-time rate. OpenRouter lists this model at $2.50 per 1M output tokens; that is the rate of PrimeIntellect, the third-party host serving it there, not Moondream's.",
-    "availability_note": "Sold by Moondream on Moondream Cloud (every workspace includes $5 a month of usage credits), and through OpenRouter, where PrimeIntellect is the only provider. The weights are on Hugging Face under the Moondream model license, which allows most commercial use but not offering the model as a hosted service without a separate licence.",
+    "price_note": "Moondream's own pricing page lists Moondream 3.1 9B A2B at $0.30 / 1M input tokens and $1.00 / 1M output tokens real-time, and half that in batch ($0.15 / $0.50). We publish the real-time rate.",
+    "availability_note": "Sold by Moondream on Moondream Cloud (every workspace includes $5 a month of usage credits). The weights are on Hugging Face under the Moondream model license, which allows most commercial use but not offering the model as a hosted service without a separate licence.",
     "pricing_url": "https://moondream.ai/pricing",
     "tags": [
       "open-weights",
@@ -10331,7 +10331,7 @@
     "parameters": "9B (2B active)",
     "description": "The preview release of Moondream 3, a mixture-of-experts vision language model with 9B total and 2B active parameters that raised Moondream's context window from 2K to 32K tokens. It answers questions about images, captions, points at and detects objects. $0.30 per 1M input tokens and $2.50 per 1M output tokens on Moondream Cloud.",
     "price_note": "Moondream's own pricing page lists Moondream 3 Preview at $0.30 / 1M input tokens and $2.50 / 1M output tokens real-time, and half that in batch ($0.15 / $1.25). We publish the real-time rate. Its successor, Moondream 3.1, costs less per output token ($1.00 / 1M).",
-    "availability_note": "Sold by Moondream on Moondream Cloud (every workspace includes $5 a month of usage credits), and through OpenRouter, where PrimeIntellect is the only provider. The weights are on Hugging Face under the Business Source License 1.1, which allows most commercial use but not offering the model as a hosted service without a separate licence.",
+    "availability_note": "Sold by Moondream on Moondream Cloud (every workspace includes $5 a month of usage credits). The weights are on Hugging Face under the Business Source License 1.1, which allows most commercial use but not offering the model as a hosted service without a separate licence.",
     "pricing_url": "https://moondream.ai/pricing",
     "tags": [
       "open-weights",
