@@ -8408,10 +8408,10 @@
     ],
     "released": "2026-08-27",
     "released_source": "https://github.com/Tencent-Hunyuan/Hy4-preview",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": true,
     "parameters": "770B (A49B)",
-    "description": "Tencent Hy4 preview — Tencent's new-generation flagship Mixture-of-Experts model, 770B total parameters with 49B activated per token across 78 layers (256 routed experts plus one shared, top-8 routing), using Gated DeepSeek Sparse Attention with IndexCache and identity Hyper-Connections. Tencent open-sourced the instruct and FP8 weights under Apache 2.0 on 2026-08-27 and sells the model per token on its Tencent Cloud TokenHub rate card, serving it itself as an FP8 endpoint. Tencent's own model list gives a 1M context window with a 960K maximum input and a 64K maximum output; the endpoint Tencent operates reports 1,048,576 tokens, which is the figure published here. \"preview\" is Tencent's own name for this release, not a staging label of ours.",
+    "description": "Retired by Tencent on December 7 2026. Tencent Hy4 preview, the 770B-parameter (49B active) Mixture-of-Experts model Tencent open-sourced under Apache 2.0 on 2026-08-27 and sold per token on its TokenHub rate card. Last priced at $0.834/$2.501 per 1M tokens; Tencent's generally available Hy4 lists at the same rate.",
     "pricing_url": "https://cloud.tencent.com/document/product/1823/130055",
     "native_price": {
       "currency": "CNY",
@@ -8426,34 +8426,17 @@
       "mid-tier",
       "open-weights",
       "moe",
-      "agentic"
+      "agentic",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-08-28",
+    "last_updated": "2026-12-07",
     "source": "verified",
     "status_verified": "2026-12-07",
     "status_source": "https://cloud.tencent.com/document/product/1823/130051",
     "shutdown_date": "2026-12-07",
-    "availability_note": "Tencent's model list marks Hy4 preview \"（2026-12-07下线）\" — taken offline on 2026-12-07 (Beijing time). Its TokenHub rate card still printed the row at ¥6/¥18/¥0.3 on 2026-12-07. Tencent's generally available Hy4 (released 2026-11-04) is the same list price. Checked against Tencent's model list and rate card on 2026-12-07.",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-07T16:00:00Z",
-      "announced_on": "2026-12-07",
-      "source_url": "https://cloud.tencent.com/document/product/1823/130051",
-      "reason": "Tencent's model list dates Hy4 preview offline on 2026-12-07 (\"Hy4 preview（2026-12-07下线）\"); flips at the end of that day, Beijing time",
-      "set": {
-        "status": "Retired",
-        "retired_on": "2026-12-07",
-        "tags": [
-          "mid-tier",
-          "open-weights",
-          "moe",
-          "agentic",
-          "retired"
-        ],
-        "description": "Retired by Tencent on December 7 2026. Tencent Hy4 preview, the 770B-parameter (49B active) Mixture-of-Experts model Tencent open-sourced under Apache 2.0 on 2026-08-27 and sold per token on its TokenHub rate card. Last priced at $0.834/$2.501 per 1M tokens; Tencent's generally available Hy4 lists at the same rate.",
-        "availability_note": "Retired 2026-12-07. Tencent's model list dated Hy4 preview offline on 2026-12-07 (\"Hy4 preview（2026-12-07下线）\"). The price shown is what it last cost, not a rate Tencent will sell you today; Tencent's generally available Hy4 (released 2026-11-04) lists at the same ¥6/¥18/¥0.3."
-      }
-    }
+    "availability_note": "Retired 2026-12-07. Tencent's model list dated Hy4 preview offline on 2026-12-07 (\"Hy4 preview（2026-12-07下线）\"). The price shown is what it last cost, not a rate Tencent will sell you today; Tencent's generally available Hy4 (released 2026-11-04) lists at the same ¥6/¥18/¥0.3.",
+    "retired_on": "2026-12-07"
   },
   {
     "id": "tencent-hy4",
