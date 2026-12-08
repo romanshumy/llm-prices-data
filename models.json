@@ -10085,7 +10085,26 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-2-sol"
+    "superseded_by": "openai-gpt-6-2-sol",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for gpt-5 (gpt-5-2025-08-07): December 11 2026, replacement gpt-6.2-sol",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "reasoning",
+          "multimodal",
+          "flagship",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: gpt-5 and its gpt-5-2025-08-07 snapshot no longer accept API requests, and OpenAI names GPT-6.2 Sol as the replacement. OpenAI's August 2025 flagship for coding and agentic tasks, with configurable reasoning effort. 400K context window, 272K max input tokens, 128K max output tokens, text + image input, text output, September 2024 knowledge cutoff.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6.2 Sol (gpt-6.2-sol). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for gpt-5 and its gpt-5-2025-08-07 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "openai-gpt-5-mini",
@@ -10119,7 +10138,25 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-1-terra"
+    "superseded_by": "openai-gpt-6-1-terra",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for gpt-5-mini (gpt-5-mini-2025-08-07): December 11 2026, replacement gpt-6.1-terra",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "mid-tier",
+          "multimodal",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: gpt-5-mini and its gpt-5-mini-2025-08-07 snapshot no longer accept API requests, and OpenAI names GPT-6.1 Terra as the replacement. Near-frontier GPT-5 variant for cost-sensitive, low-latency, high-volume workloads. 400K context window, 272K max input tokens, 128K max output tokens, text + image input, text output, May 2024 knowledge cutoff.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6.1 Terra (gpt-6.1-terra). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for gpt-5-mini and its gpt-5-mini-2025-08-07 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "openai-gpt-5-nano",
@@ -10153,7 +10190,25 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-luna"
+    "superseded_by": "openai-gpt-6-luna",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for gpt-5-nano (gpt-5-nano-2025-08-07): December 11 2026, replacement gpt-6-luna",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "budget",
+          "multimodal",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: gpt-5-nano and its gpt-5-nano-2025-08-07 snapshot no longer accept API requests, and OpenAI names GPT-6 Luna as the replacement. The fastest and most cost-efficient member of the GPT-5 line. 400K context window, 272K max input tokens, 128K max output tokens, text + image input, text output, May 2024 knowledge cutoff.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6 Luna (gpt-6-luna). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for gpt-5-nano and its gpt-5-nano-2025-08-07 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "openai-gpt-5-pro",
@@ -10188,7 +10243,26 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-2-sol"
+    "superseded_by": "openai-gpt-6-2-sol",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for gpt-5-pro (gpt-5-pro-2025-10-06): December 11 2026, replacement gpt-6.2-sol",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "reasoning",
+          "multimodal",
+          "flagship",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: gpt-5-pro and its gpt-5-pro-2025-10-06 snapshot no longer accept API requests, and OpenAI names GPT-6.2 Sol with reasoning mode pro in the Responses API as the replacement. The extended-compute version of GPT-5, which OpenAI described as producing smarter and more precise responses. 400K context window, 272K max output tokens, text + image input, text output, September 2024 knowledge cutoff. OpenAI listed no cached-input rate for this SKU.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6.2 Sol (gpt-6.2-sol, reasoning mode pro in the Responses API). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for gpt-5-pro and its gpt-5-pro-2025-10-06 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "openai-o3",
@@ -10222,7 +10296,25 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-2-sol"
+    "superseded_by": "openai-gpt-6-2-sol",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for o3 (o3-2025-04-16): December 11 2026, replacement gpt-6.2-sol",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "reasoning",
+          "multimodal",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: o3 and its o3-2025-04-16 snapshot no longer accept API requests, and OpenAI names GPT-6.2 Sol as the replacement. OpenAI's April 2025 reasoning model for complex tasks. 200K context window, 100K max output tokens, text + image input, text output, June 2024 knowledge cutoff.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6.2 Sol (gpt-6.2-sol). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for o3 and its o3-2025-04-16 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "openai-o3-pro",
@@ -10256,7 +10348,25 @@
     "status_verified": "2026-12-07",
     "status_source": "https://developers.openai.com/api/docs/deprecations",
     "shutdown_date": "2026-12-11",
-    "superseded_by": "openai-gpt-6-2-sol"
+    "superseded_by": "openai-gpt-6-2-sol",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-11T09:00:00Z",
+      "announced_on": "2026-12-08",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "reason": "OpenAI's shutdown date for o3-pro (o3-pro-2025-06-10): December 11 2026, replacement gpt-6.2-sol",
+      "decided_in": "MOD-2048",
+      "set": {
+        "status": "Retired",
+        "retired_on": "2026-12-11",
+        "tags": [
+          "reasoning",
+          "multimodal",
+          "retired"
+        ],
+        "description": "Retired by OpenAI on December 11 2026: o3-pro and its o3-pro-2025-06-10 snapshot no longer accept API requests, and OpenAI names GPT-6.2 Sol with reasoning mode pro in the Responses API as the replacement. The extended-compute version of o3, given more compute for better responses. 200K context window, 100K max output tokens, text + image input, text output, June 2024 knowledge cutoff. OpenAI listed no cached-input rate for this SKU.",
+        "availability_note": "Retired 2026-12-11: superseded by GPT-6.2 Sol (gpt-6.2-sol, reasoning mode pro in the Responses API). OpenAI's deprecations page gives December 11, 2026 as the shutdown date for o3-pro and its o3-pro-2025-06-10 snapshot, announced on June 11, 2026. The rate shown is the last public price; you can no longer buy this model from OpenAI. Checked against OpenAI's deprecations page on 2026-12-08."
+      }
+    }
   },
   {
     "id": "typesafe-jev-1-13",
