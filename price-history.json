@@ -249523,5 +249523,26 @@
         "sha": "70d75f0cc0"
       }
     ]
+  },
+  "meta-muse-ember-1-1": {
+    "model": "Muse Ember 1.1",
+    "provider": "Meta",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "input_per_mtok": 0.0,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": 0.0,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://dev.meta.ai/docs/pricing-rate-limits",
+        "captured_at": "2026-12-09T14:43:29Z",
+        "snapshot": "data/evidence/meta-muse-ember-1-1/2026-12-09.txt",
+        "sha": "bfb689557a"
+      }
+    ]
   }
 }

@@ -10,6 +10,7 @@ did not re-price. It is listed here for the record, not as a market move.
 ## 2026-12-09
 
 - **Gemini Nano Banana 3** (Google) launched — $1.5 in / $30.0 out per 1M tokens
+- **Muse Ember 1.1** (Meta) launched — $0.0 in / $0.0 out per 1M tokens
 
 ## 2026-12-07
 

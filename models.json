@@ -9304,7 +9304,7 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Meta's smallest and cheapest Muse model, built to do the repeated work inside agents: sub-agent coding tasks, tool calls, routing, extraction, and batch jobs over thousands of images, files or records, while Muse Wonder or Muse Spark plans. It takes text, image, video, audio and PDF input over a 1M-token context, writes up to 524K tokens, and runs reasoning effort from \"minimal\" to \"max\". $0.10/$0.50 per 1M tokens with cached input at $0.004, which is 1/12 of Muse Spark 1.3 on input. It is API-only, with no open weights.",
+    "description": "The original version of Meta's smallest Muse model, built to do the repeated work inside agents: sub-agent coding tasks, tool calls, routing, extraction, and batch jobs over thousands of images, files or records, while Muse Wonder or Muse Spark plans. It takes text, image, video, audio and PDF input over a 1M-token context, writes up to 524K tokens, and runs reasoning effort from \"minimal\" to \"max\". $0.10/$0.50 per 1M tokens with cached input at $0.004, which is 1/12 of Muse Spark 1.3 on input. Its successor, Muse Ember 1.1 (released December 8 2026), costs less and is the version Meta recommends for new work. It is API-only, with no open weights.",
     "price_note": "Meta Model API Standard-mode price for requests with up to 200K input tokens, per 1M tokens: input $0.10, output $0.50, cached input $0.004. Meta bills a request with more than 200K input tokens (cached tokens and a continued conversation's history count) at its long-context rates in full, not only for the tokens past 200K: input $0.30, output $1.50, cached input $0.012. Muse Ember has no discounted Contributor mode. Search grounding is billed separately at $2.50 per 1,000 queries.",
     "availability_note": "Generally available since November 9, 2026 on Meta Model API pay-as-you-go (model ID muse-ember-1.0) and in every Muse Code subscription. Standard mode only. Rate limit 3,000 requests and 4M tokens per minute.",
     "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
@@ -9319,6 +9319,71 @@
     "last_updated": "2026-11-13",
     "source": "verified",
     "status_verified": "2026-11-13",
+    "status_source": "https://dev.meta.ai/docs/muse-ember"
+  },
+  {
+    "id": "meta-muse-ember-1-1",
+    "provider": "Meta",
+    "model": "Muse Ember 1.1",
+    "vendor_sku": "muse-ember-1.1",
+    "category": "budget",
+    "input_per_mtok": 0.0,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": 0.0,
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "released": "2026-12-08",
+    "released_source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "The second version of Meta's smallest and cheapest Muse model, released December 8 2026 and the version Meta recommends for new work. Meta says it improves agentic task completion, coding subtasks and document and image understanding over Muse Ember 1.0. It takes text, image, video, audio and PDF input over a 1M-token context, writes up to 524K tokens, and runs reasoning effort from \"minimal\" to \"max\". Free on Meta Model API through December 15 2026; from December 16 it costs $0.07/$0.35 per 1M tokens with cached input at $0.002 at any context length, 30% below Muse Ember 1.0 on input and output. It is API-only, with no open weights.",
+    "price_note": "Meta makes muse-ember-1.1 free on Model API from December 8 until 11:59pm Pacific Time on December 15, 2026 (07:59 UTC on December 16), rate limited to 150 requests and 3M tokens per minute while it is free. After that Meta bills it at $0.07 input, $0.35 output and $0.002 cached input per 1M tokens in Standard mode, the same rate at any context length; Muse Ember 1.0 charges more for requests over 200K input tokens. We show $0 until the free window ends and the paid rate from then. Muse Ember has no discounted Contributor mode. Search grounding is billed separately at $2.50 per 1,000 queries.",
+    "promo": true,
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0,
+      "cached_input_per_mtok": 0.0,
+      "vendor_prints": "word_free",
+      "vendor_prints_note": "dev.meta.ai/docs/pricing-rate-limits states the free window in words above the Muse Ember 1.1 rate table ('Muse Ember 1.1 (muse-ember-1.1) is free on Model API from December 8 until 11:59pm Pacific Time on December 15, 2026. After that, the rates below apply.'); the table itself prints only the later rates, $0.002 cached / $0.07 input / $0.35 output. The page prints no $0 amount (read 2026-12-09)."
+    },
+    "promo_until": "2026-12-15",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-16T08:00:00Z",
+      "announced_on": "2026-12-09",
+      "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "reason": "Meta's free window for muse-ember-1.1 ends at 11:59pm Pacific Time on December 15 2026 (07:59Z December 16); the card's $0.07/$0.35/$0.002 rates apply from then",
+      "decided_in": "MOD-2056",
+      "set": {
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.35,
+        "cached_input_per_mtok": 0.002,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "The second version of Meta's smallest and cheapest Muse model, released December 8 2026 and the version Meta recommends for new work. Meta says it improves agentic task completion, coding subtasks and document and image understanding over Muse Ember 1.0. It takes text, image, video, audio and PDF input over a 1M-token context, writes up to 524K tokens, and runs reasoning effort from \"minimal\" to \"max\". $0.07/$0.35 per 1M tokens with cached input at $0.002 at any context length, 30% below Muse Ember 1.0 on input and output. Meta offered it free from December 8 to December 15 2026. It is API-only, with no open weights.",
+        "price_note": "Meta Model API Standard-mode price, per 1M tokens: input $0.07, output $0.35, cached input $0.002. It is the same rate at any context length; Muse Ember 1.0 charges more for requests over 200K input tokens. Meta made muse-ember-1.1 free from December 8 until 11:59pm Pacific Time on December 15, 2026, and these rates apply from then. Muse Ember has no discounted Contributor mode. Search grounding is billed separately at $2.50 per 1,000 queries."
+      }
+    },
+    "availability_note": "Generally available since December 8, 2026 on Meta Model API pay-as-you-go (model ID muse-ember-1.1) and in every Muse Code subscription. Standard mode only.",
+    "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "tags": [
+      "budget",
+      "multimodal",
+      "agentic",
+      "reasoning",
+      "coding",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-09",
+    "source": "verified",
+    "status_verified": "2026-12-09",
     "status_source": "https://dev.meta.ai/docs/muse-ember"
   },
   {
