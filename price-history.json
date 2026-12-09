@@ -249502,5 +249502,26 @@
         "changes": []
       }
     ]
+  },
+  "google-gemini-nano-banana-3": {
+    "model": "Gemini Nano Banana 3",
+    "provider": "Google",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 30.0,
+        "cached_input_per_mtok": null,
+        "context_window": null,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://ai.google.dev/gemini-api/docs/pricing",
+        "captured_at": "2026-12-09T14:20:05Z",
+        "snapshot": "data/evidence/google-gemini-nano-banana-3/2026-12-09.txt",
+        "sha": "70d75f0cc0"
+      }
+    ]
   }
 }
