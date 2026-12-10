@@ -6313,26 +6313,28 @@
       "text"
     ],
     "released": "2026-04-24",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": true,
     "parameters": "1.6T (49B active)",
-    "description": "DeepSeek V4 Pro hosted on Together. $1.32/$3.96 per 1M tokens; cached input $0.13.",
-    "price_note": "Together has moved this endpoint to the dated API string deepseek-ai/DeepSeek-V4-Pro-0813 and restated its price. Both of Together's own pages were read on 2026-09-06 and agree to the cent: the serverless models card lists deepseek-ai/DeepSeek-V4-Pro-0813 at $1.32 input / $0.13 cached input / $3.96 output per 1M tokens, a 1,048,576-token context window and NVFP4 quantization, and the together.ai/pricing table — the page this row cites — prints the same three prices. Until late August, Together sold two DeepSeek V4 Pro endpoints side by side: this dated one and an undated deepseek-ai/DeepSeek-V4-Pro at $1.74/$0.20/$3.48 with a 512,000-token window in FP4, which is the price this row previously carried. The undated endpoint has since left both pages — the pricing table on 2026-08-31 and the model card by 2026-09-02, still absent on 2026-09-06 — leaving exactly one DeepSeek V4 Pro at Together, so this row now quotes the endpoint you can actually buy. The two were genuinely different products while both were sold, which is why the change is dated to the day only one was left rather than to the day the dated string first appeared. The context window shown is the one Together serves on this endpoint, not DeepSeek's own figure.",
+    "description": "DeepSeek V4 Pro (deepseek-ai/DeepSeek-V4-Pro-0813) on Together, removed from serverless on 2026-12-09. Last listed at $1.32/$3.96 per 1M tokens (cached $0.13).",
+    "price_note": "Together has moved this endpoint to the dated API string deepseek-ai/DeepSeek-V4-Pro-0813 and restated its price. Both of Together's own pages were read on 2026-09-06 and agree to the cent: the serverless models card lists deepseek-ai/DeepSeek-V4-Pro-0813 at $1.32 input / $0.13 cached input / $3.96 output per 1M tokens, a 1,048,576-token context window and NVFP4 quantization, and the together.ai/pricing table — the page this row cites — prints the same three prices. Until late August, Together sold two DeepSeek V4 Pro endpoints side by side: this dated one and an undated deepseek-ai/DeepSeek-V4-Pro at $1.74/$0.20/$3.48 with a 512,000-token window in FP4, which is the price this row previously carried. The undated endpoint has since left both pages — the pricing table on 2026-08-31 and the model card by 2026-09-02, still absent on 2026-09-06 — leaving exactly one DeepSeek V4 Pro at Together, so this row quoted the endpoint you could actually buy until its own removal on 2026-12-09. The two were genuinely different products while both were sold, which is why the change is dated to the day only one was left rather than to the day the dated string first appeared. The context window shown is the one Together serves on this endpoint, not DeepSeek's own figure.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
       "reasoning",
       "caching",
       "mid-tier",
-      "open-weights"
+      "open-weights",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-09-06",
+    "last_updated": "2026-12-10",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-10",
     "status_source": "https://docs.together.ai/docs/deprecations",
     "shutdown_date": "2026-12-09",
-    "availability_note": "Together's deprecations page schedules deepseek-ai/DeepSeek-V4-Pro-0813 for removal from its serverless API on 2026-12-09. Together recommends DeepSeek V4.1 Flash 1017 instead, and its on-demand dedicated endpoints will still run the model, billed by GPU time. Until then the pricing page still prints $1.32/$3.96 per 1M tokens (cached $0.13). Checked against Together's deprecations page and pricing page on 2026-12-07."
+    "availability_note": "Together removed deepseek-ai/DeepSeek-V4-Pro-0813 from its serverless API on 2026-12-09 (its deprecations page, \"Deprecation history\"), and the pricing page's serverless table no longer lists it at $1.32/$3.96. Together recommends DeepSeek V4.1 Flash 1017 instead. Its on-demand dedicated endpoints still support the model, billed by GPU time rather than per token. $1.32/$3.96 per 1M tokens (cached $0.13) is what it last cost per token on Together, not a rate you can buy today. Checked against Together's deprecations page and pricing page on 2026-12-10.",
+    "retired_on": "2026-12-09"
   },
   {
     "id": "together-glm-5-2",
@@ -6563,23 +6565,25 @@
       "text"
     ],
     "released": null,
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": false,
     "parameters": "4B",
-    "description": "Together AI's own decision model, fine-tuned from Qwen3.5 4B. You give it a piece of state, a question and 2 to 24 labeled options, and it answers with exactly one option letter, which your code maps back to a key. Together pitches it at routing tickets, applying policy rules, rating sentiment and sorting documents. $0.042 per 1M input tokens, and output is free.",
-    "price_note": "Together makes this model as well as hosting it, so its price is the maker's price. Together's serverless models list prints $0.042 per 1M input tokens and Free output for together/Tev1-4B-experimental. Its pricing page rounds the same rate to $0.04. Output tokens are free, so the $0 output here is Together's published rate, not a missing number.",
-    "availability_note": "Together's deprecations page schedules together/Tev1-4B-experimental for removal from its serverless API on 2026-12-09. Together names no replacement, and its dedicated endpoints do not support this model. Until then the pricing page still prints $0.042 per 1M input tokens, with output free. Checked against Together's deprecations page and pricing page on 2026-12-07. Sold by Together AI on its serverless API as together/Tev1-4B-experimental, with a 32,768-token context. Together labels it experimental. The weights are on Hugging Face as togethercomputer/Tev1-4B-experimental with no license stated, and Together publishes its training recipe.",
+    "description": "Together AI's own decision model, fine-tuned from Qwen3.5 4B, removed from Together's serverless API on 2026-12-09. You gave it a piece of state, a question and 2 to 24 labeled options, and it answered with exactly one option letter. Last listed at $0.042 per 1M input tokens, with output free.",
+    "price_note": "Together makes this model as well as hosting it, so its price is the maker's price. Together's serverless models list printed $0.042 per 1M input tokens and Free output for together/Tev1-4B-experimental. Its pricing page rounded the same rate to $0.04. Output tokens are free, so the $0 output here is Together's published rate, not a missing number.",
+    "availability_note": "Together removed together/Tev1-4B-experimental from its serverless API on 2026-12-09 (its deprecations page, \"Deprecation history\"), named no replacement, and its dedicated endpoints do not support this model, so Together no longer sells it at all. The pricing page no longer lists it. $0.042 per 1M input tokens with free output is what it last cost on Together, not a rate you can buy today. Checked against Together's deprecations page and pricing page on 2026-12-10. The weights are on Hugging Face as togethercomputer/Tev1-4B-experimental with no license stated.",
     "pricing_url": "https://docs.together.ai/docs/serverless-models",
     "tags": [
-      "budget"
+      "budget",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-10-19",
+    "last_updated": "2026-12-10",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-10",
     "status_source": "https://docs.together.ai/docs/deprecations",
-    "shutdown_date": "2026-12-09"
+    "shutdown_date": "2026-12-09",
+    "retired_on": "2026-12-09"
   },
   {
     "id": "together-kimi-k2-7-code",
@@ -6943,21 +6947,23 @@
       "text"
     ],
     "released": "2026-01-01",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": true,
     "parameters": "120B",
-    "description": "OpenAI's open-source 120B model on Together. $0.15/$0.60 per 1M tokens.",
+    "description": "OpenAI's open-source 120B model on Together, removed from serverless on 2026-12-09. Last listed at $0.15/$0.60 per 1M tokens.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
       "open-weights",
-      "budget"
+      "budget",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-06-25",
-    "status_verified": "2026-12-07",
+    "last_updated": "2026-12-10",
+    "status_verified": "2026-12-10",
     "status_source": "https://docs.together.ai/docs/deprecations",
     "shutdown_date": "2026-12-09",
-    "availability_note": "Together's deprecations page schedules openai/gpt-oss-120b for removal from its serverless API on 2026-12-09. Together recommends GLM-5.3-Flash instead, and its on-demand dedicated endpoints will still run the model, billed by GPU time. Until then the pricing page still prints $0.15/$0.60 per 1M tokens. Checked against Together's deprecations page and pricing page on 2026-12-07."
+    "availability_note": "Together removed openai/gpt-oss-120b from its serverless API on 2026-12-09 (its deprecations page, \"Deprecation history\"), and the pricing page now lists gpt-oss-120B only under fine-tuning, not serverless inference. Together recommends GLM-5.3-Flash instead. Its on-demand dedicated endpoints still support the model, billed by GPU time rather than per token. $0.15/$0.60 per 1M tokens is what it last cost per token on Together, not a rate you can buy today. Checked against Together's deprecations page and pricing page on 2026-12-10.",
+    "retired_on": "2026-12-09"
   },
   {
     "id": "voyage-rerank-2-5",
