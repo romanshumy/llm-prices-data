@@ -7,6 +7,10 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-12
+
+- **GPT-6.3 Astra** (OpenAI) launched — $8.0 in / $40.0 out per 1M tokens
+
 ## 2026-12-09
 
 - **Gemini Nano Banana 3** (Google) launched — $1.5 in / $30.0 out per 1M tokens
