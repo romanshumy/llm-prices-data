@@ -9054,10 +9054,10 @@
     ],
     "released": "2026-07-15",
     "released_source": "https://thinkingmachines.ai/news/introducing-inkling/",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "975B total / 41B active",
-    "description": "Thinking Machines' first frontier model: a 975B-total / 41B-active Mixture-of-Experts transformer that reasons natively over text, images and audio, with controllable thinking effort. The weights are open on Hugging Face, and the lab also sells it directly through Tinker's serverless inference at $1.00/$4.05 per 1M tokens, with cached input at $0.17.",
+    "description": "Thinking Machines' first frontier model: a 975B-total / 41B-active Mixture-of-Experts transformer that reasons natively over text, images and audio, with controllable thinking effort. The weights are open on Hugging Face, and the lab sold it directly through Tinker's serverless inference at $1.00/$4.05 per 1M tokens, with cached input at $0.17, until Tinker retired it on 2026-12-14.",
     "price_note": "Tinker Serverless Inference (Beta) list price for the 256K-context nvfp4 sampling endpoint, the only per-token inference rate Thinking Machines publishes. Tinker's separate training/fine-tuning tiers are priced per 1M tokens as well but bill prefill, sample and train legs individually and are not a hosted-inference list price.",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "tags": [
@@ -9072,7 +9072,9 @@
     "last_updated": "2026-08-01",
     "source": "verified",
     "status_verified": "2026-12-14",
-    "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
+    "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/model-deprecations/",
+    "retired_on": "2026-12-14",
+    "availability_note": "Thinking Machines retired the first-generation Inkling on Tinker on 2026-12-14, as its Model Deprecations page announced, and named no direct replacement. Tinker's Serving table no longer lists it, so $1.00/$4.05 per 1M tokens (cached $0.17) is what it last cost on Tinker, not a rate you can buy there today. Its newer Inkling 2 Small and Inkling 2 Mini are the Thinking Machines models Tinker serves now."
   },
   {
     "id": "thinking-machines-inkling-small",
@@ -9090,11 +9092,11 @@
     ],
     "released": "2026-07-30",
     "released_source": "https://thinkingmachines.ai/news/inkling-small/",
-    "status": "Current",
+    "status": "Deprecated",
     "open_source": true,
     "parameters": "276B total / 12B active",
-    "description": "The lighter Inkling: a 276B-total / 12B-active MoE that matches its larger sibling on many benchmarks at a quarter of the size, with the same native text/image/audio reasoning and variable thinking effort. Open weights on Hugging Face, sold through Tinker serverless inference at $0.30/$1.20 per 1M tokens.",
-    "price_note": "Tinker Serverless Inference (Beta) list price for the 256K-context nvfp4 sampling endpoint. OpenRouter lists this model's input at $0.50/1M — 67% over the vendor's own published rate — so the first-party figure is the one published here.",
+    "description": "The lighter Inkling: a 276B-total / 12B-active MoE that matches its larger sibling on many benchmarks at a quarter of the size, with the same native text/image/audio reasoning and variable thinking effort. Open weights on Hugging Face, sold through Tinker serverless inference at $0.30/$1.20 per 1M tokens until Tinker dropped it from that table in December 2026.",
+    "price_note": "Tinker Serverless Inference (Beta) list price for the 256K-context nvfp4 sampling endpoint, as Tinker last listed it on 2026-12-07.",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "tags": [
       "open-weights",
@@ -9108,7 +9110,9 @@
     "last_updated": "2026-08-01",
     "source": "verified",
     "status_verified": "2026-12-14",
-    "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
+    "status_source": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
+    "status_basis": "delisted",
+    "availability_note": "Tinker's Serving (Beta) table listed Inkling-Small on 2026-12-07 but no longer did on 2026-12-14; Tinker relaunched Serving as a public beta on 2026-12-09 with Inkling 2 Small and Inkling 2 Mini instead. Thinking Machines gave no date for the change, named no replacement, and does not list Inkling-Small among its upcoming retirements. $0.30/$1.20 per 1M tokens (cached $0.06) is therefore its last Tinker serving price, not one you can buy today. Tinker still offers Inkling-Small for fine-tuning, where sampling through the training client bills $0.58 prefill, $0.116 cached prefill and $1.44 sample per 1M tokens."
   },
   {
     "id": "thinking-machines-inkling-2-small",
@@ -9129,7 +9133,7 @@
     "open_source": true,
     "parameters": "594B total / 17B active",
     "description": "Thinking Machines' second model generation: a 594B-total / 17B-active Mixture-of-Experts with image input and variable thinking effort, trained with a large unified RL run on long-horizon agentic coding. Unlike earlier Inkling models it does not take audio. It launched on Tinker with closed weights; the Apache 2.0 weights are now public on Hugging Face (thinkingmachines/Inkling-2-Small). Sampled on Tinker at $0.30/$1.00 per 1M tokens, with cached input at $0.03.",
-    "price_note": "Tinker Models & Pricing table sampling rate (prefill / cached prefill / sample) for thinkingmachines/Inkling-2-Small, called through the Tinker sampling client. The 64K and 256K training variants print the same inference rates and a 1M sampling context; only the training rate differs. This is not a Tinker Serverless Inference (Beta) price: that table lists only Inkling and Inkling-Small.",
+    "price_note": "Tinker Models & Pricing table sampling rate (prefill / cached prefill / sample) for thinkingmachines/Inkling-2-Small, called through the Tinker sampling client. The 64K and 256K training variants print the same inference rates and a 1M sampling context; only the training rate differs. Tinker's Serving (Beta) table lists the same prefill / cached / sample rates for the thinkingmachines/Inkling-2-Small:peft:262144:serving endpoint.",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "tags": [
       "budget",
@@ -9164,7 +9168,7 @@
     "open_source": true,
     "parameters": "26.4B total / 3.4B active",
     "description": "The smallest and cheapest Inkling: a 26.4B-total / 3.4B-active Mixture-of-Experts looped transformer that runs its middle layers three times per token (5.4B weight activations per token), with image input. Thinking Machines pruned and healed it from a larger model, then trained it with the same SFT mix and on-policy distillation as Inkling 2 Small, and says it is small enough to run on a laptop. Open weights under Apache 2.0 on Hugging Face. Sampled on Tinker at $0.15/$0.50 per 1M tokens, with cached input at $0.015 — half the Inkling 2 Small rate.",
-    "price_note": "Tinker Models & Pricing table sampling rate (prefill / cached prefill / sample) for thinkingmachines/Inkling-2-Mini, called through the Tinker sampling client. The 64K and 256K training variants print the same inference rates and a 1M sampling context; only the training rate differs ($0.75 vs $1.50 per 1M). Third-party hosts on OpenRouter charge a different rate (PrimeIntellect fp4: $0.10/$0.40); that is not this price.",
+    "price_note": "Tinker Models & Pricing table sampling rate (prefill / cached prefill / sample) for thinkingmachines/Inkling-2-Mini, called through the Tinker sampling client. The 64K and 256K training variants print the same inference rates and a 1M sampling context; only the training rate differs ($0.75 vs $1.50 per 1M). Tinker's Serving (Beta) table lists the same prefill / cached / sample rates for the thinkingmachines/Inkling-2-Mini:peft:262144:serving endpoint. Third-party hosts on OpenRouter charge a different rate (PrimeIntellect fp4: $0.10/$0.40); that is not this price.",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "tags": [
       "budget",
@@ -10902,8 +10906,8 @@
     "provider": "Particle AI",
     "model": "Particle-1",
     "category": "budget",
-    "input_per_mtok": 0.25,
-    "output_per_mtok": 1.0,
+    "input_per_mtok": 0.07,
+    "output_per_mtok": 0.5,
     "cached_input_per_mtok": 0.03,
     "context_window": 1048576,
     "modality": [
@@ -10915,9 +10919,9 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Particle AI's first model, an agentic coding model post-trained from DeepSeek V4.1 Flash with reinforcement learning to finish tasks in fewer tokens. Particle reports 28-52% fewer output tokens and 34-52% lower cost per task than DeepSeek V4.1 Flash on Terminal-Bench 2.1, ReactBench, ADE Bench and DeepSWE 1.1, at pass rates within the base model's confidence intervals. It takes text and images, has a 1,048,576-token context window and up to 131,072 output tokens, with reasoning effort levels and tool calling. $0.25 input / $1.00 output per 1M tokens at peak.",
-    "price_note": "These are Particle AI's peak (standard) prices per 1M tokens: $0.25 input / $0.03 cached input / $1.00 output. Particle charges 50% of these from 20:30 to 04:00 America/New_York, and requests on its Flex service tier get a further 50% off.",
-    "pricing_url": "https://docs.particle.ai/usage-billing",
+    "description": "Particle AI's first model, an agentic coding model post-trained from DeepSeek V4.1 Flash with reinforcement learning to finish tasks in fewer tokens. Particle reports 28-52% fewer output tokens and 34-52% lower cost per task than DeepSeek V4.1 Flash on Terminal-Bench 2.1, ReactBench, ADE Bench and DeepSWE 1.1, at pass rates within the base model's confidence intervals. It takes text and images, has a 1,048,576-token context window and up to 131,072 output tokens, with reasoning effort levels and tool calling. $0.07 input / $0.50 output per 1M tokens at peak.",
+    "price_note": "These are Particle AI's peak (standard) prices per 1M tokens as listed on particle.ai/pricing on 2026-12-14: $0.07 input / $0.03 cached input / $0.50 output, down from $0.25 / $0.03 / $1.00. Particle says its token prices adjust with live market rates rather than fixed tiers, so this rate can move without notice. Particle charges 50% of these from 20:30 to 04:00 America/New_York, and requests on its Flex service tier get a further 50% off.",
+    "pricing_url": "https://particle.ai/pricing",
     "tags": [
       "budget",
       "coding",
@@ -10927,10 +10931,10 @@
       "caching",
       "long-context"
     ],
-    "last_updated": "2026-10-29",
+    "last_updated": "2026-12-14",
     "source": "verified",
     "status_verified": "2026-12-14",
-    "status_source": "https://docs.particle.ai/usage-billing"
+    "status_source": "https://particle.ai/pricing"
   },
   {
     "id": "lfm3-1-7b",

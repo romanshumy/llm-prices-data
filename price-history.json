@@ -245589,7 +245589,7 @@
         "event": "new_model",
         "changes": [],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://docs.particle.ai/usage-billing",
         "captured_at": "2026-10-29T14:36:28Z",
         "snapshot": "data/evidence/particle-1/2026-10-29.txt",
@@ -245984,12 +245984,33 @@
       },
       {
         "date": "2026-12-14",
-        "input_per_mtok": 0.25,
-        "output_per_mtok": 1.0,
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.5,
         "cached_input_per_mtok": 0.03,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.25,
+            "new": 0.07,
+            "direction": "down",
+            "change_pct": -72.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 1.0,
+            "new": 0.5,
+            "direction": "down",
+            "change_pct": -50.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://particle.ai/pricing",
+        "captured_at": "2026-12-14T09:00:36Z",
+        "snapshot": "data/evidence/particle-1/2026-12-14.txt",
+        "sha": "85828c0383"
       }
     ]
   },

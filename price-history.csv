@@ -19378,7 +19378,7 @@ particle-1,Particle-1,Particle AI,2026-12-10,snapshot,,0.25,1.0,0.03
 particle-1,Particle-1,Particle AI,2026-12-11,snapshot,,0.25,1.0,0.03
 particle-1,Particle-1,Particle AI,2026-12-12,snapshot,,0.25,1.0,0.03
 particle-1,Particle-1,Particle AI,2026-12-13,snapshot,,0.25,1.0,0.03
-particle-1,Particle-1,Particle AI,2026-12-14,snapshot,,0.25,1.0,0.03
+particle-1,Particle-1,Particle AI,2026-12-14,price_drop,verified,0.07,0.5,0.03
 perplexity-agent-sonar,Sonar (Agent API),Perplexity,2026-10-05,new_model,verified,0.25,2.5,0.0625
 perplexity-agent-sonar,Sonar (Agent API),Perplexity,2026-10-06,snapshot,,0.25,2.5,0.0625
 perplexity-agent-sonar,Sonar (Agent API),Perplexity,2026-10-07,snapshot,,0.25,2.5,0.0625
