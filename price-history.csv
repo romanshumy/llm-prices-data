@@ -12948,6 +12948,7 @@ minimax-m4,MiniMax-M4,MiniMax,2026-12-11,snapshot,,0.8,3.1,0.05
 minimax-m4,MiniMax-M4,MiniMax,2026-12-12,snapshot,,0.8,3.1,0.05
 minimax-m4,MiniMax-M4,MiniMax,2026-12-13,snapshot,,0.8,3.1,0.05
 minimax-m4,MiniMax-M4,MiniMax,2026-12-14,snapshot,,0.8,3.1,0.05
+minimax-m4-highspeed,MiniMax-M4-Highspeed,MiniMax,2026-12-14,new_model,verified,1.6,6.2,0.1
 mistral-codestral,Codestral,Mistral,2026-06-25,baseline,,0.3,0.9,
 mistral-codestral,Codestral,Mistral,2026-06-29,snapshot,,0.3,0.9,
 mistral-codestral,Codestral,Mistral,2026-09-15,snapshot,,0.3,0.9,

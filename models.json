@@ -4045,6 +4045,43 @@
     "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
   },
   {
+    "id": "minimax-m4-highspeed",
+    "provider": "MiniMax",
+    "model": "MiniMax-M4-Highspeed",
+    "category": "flagship",
+    "input_per_mtok": 1.6,
+    "output_per_mtok": 6.2,
+    "cached_input_per_mtok": 0.1,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-12-14",
+    "released_source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "released_verified": "2026-12-14",
+    "status": "Current",
+    "open_source": false,
+    "parameters": "2.74T (66B active)",
+    "description": "The high-speed tier of MiniMax-M4. MiniMax describes it as the same model with the same performance at about 2-3x the output speed, sold pay-as-you-go only. $1.60 / $6.20 per 1M tokens with prompt-cache reads at $0.10, double the standard MiniMax-M4 rate. MiniMax added it to its pay-as-you-go price list between 2026-12-07 and 2026-12-14 without a dated announcement; the release date shown is the day it was first listed.",
+    "pricing_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "price_note": "MiniMax pay-as-you-go list price for MiniMax-M4-Highspeed: $1.60 per 1M input tokens, $6.20 per 1M output tokens and $0.10 per 1M prompt-cache read tokens. The page prints a single rate with no context-length tier.",
+    "tags": [
+      "flagship",
+      "caching",
+      "multimodal",
+      "long-context",
+      "coding",
+      "fast"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-14",
+    "source": "verified",
+    "status_verified": "2026-12-14",
+    "status_source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+  },
+  {
     "id": "mistral-codestral",
     "provider": "Mistral",
     "model": "Codestral",

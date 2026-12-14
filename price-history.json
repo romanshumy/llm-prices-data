@@ -253429,5 +253429,26 @@
         "changes": []
       }
     ]
+  },
+  "minimax-m4-highspeed": {
+    "model": "MiniMax-M4-Highspeed",
+    "provider": "MiniMax",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "input_per_mtok": 1.6,
+        "output_per_mtok": 6.2,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+        "captured_at": "2026-12-14T14:16:39Z",
+        "snapshot": "data/evidence/minimax-m4-highspeed/2026-12-14.txt",
+        "sha": "62777be191"
+      }
+    ]
   }
 }

@@ -10,6 +10,7 @@ did not re-price. It is listed here for the record, not as a market move.
 ## 2026-12-14
 
 - **Particle-1** price change — input $0.25 → $0.07, output $1.00 → $0.50 per 1M tokens
+- **MiniMax-M4-Highspeed** (MiniMax) launched — $1.6 in / $6.2 out per 1M tokens
 
 ## 2026-12-12
 
