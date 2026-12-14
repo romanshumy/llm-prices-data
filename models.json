@@ -2307,7 +2307,7 @@
     "status": "Retired",
     "open_source": true,
     "parameters": "120B",
-    "description": "OpenAI's GPT-OSS 120B on Fireworks, retired from serverless on 2026-11-07. Last listed at $0.15/$0.60 per 1M tokens (cached $0.015).",
+    "description": "OpenAI's GPT-OSS 120B on Fireworks, retired from serverless on 2026-11-20. Last listed at $0.15/$0.60 per 1M tokens (cached $0.015).",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
       "open-weights",
@@ -2316,10 +2316,10 @@
       "retired"
     ],
     "last_updated": "2026-12-07",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-14",
     "status_source": "https://docs.fireworks.ai/updates/changelog",
-    "retired_on": "2026-11-07",
-    "availability_note": "Fireworks' changelog of 2026-10-19 decommissioned GPT OSS 120B from serverless on 2026-11-07 and tells users to move to a dedicated deployment, which Fireworks bills by GPU time rather than per token. Its model page now reads \"Serverless: Not supported\" and the serverless pricing page no longer lists it, so $0.15/$0.60 per 1M tokens (cached $0.015) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
+    "retired_on": "2026-11-20",
+    "availability_note": "Fireworks' changelog of 2026-10-19 decommissioned GPT OSS 120B from serverless; an update dated 2026-12-07 moved the decommission date from 2026-11-07 to 2026-11-20 and tells users to move to a dedicated deployment, which Fireworks bills by GPU time rather than per token. Its model page now reads \"Serverless: Not supported\" and the serverless pricing page no longer lists it, so $0.15/$0.60 per 1M tokens (cached $0.015) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-14."
   },
   {
     "id": "fireworks-gpt-oss-20b",
@@ -2377,12 +2377,12 @@
       "multimodal"
     ],
     "last_updated": "2026-09-14",
-    "retired_on": "2026-09-14",
+    "retired_on": "2026-06-26",
     "superseded_by": "fireworks-kimi-k2-6",
     "released_source": "https://fireworks.ai/models/fireworks/kimi-k2p5",
-    "status_verified": "2026-09-14",
-    "status_source": "https://fireworks.ai/models/fireworks/kimi-k2p5",
-    "availability_note": "Retired as a per-token row: Fireworks no longer sells this model serverless. Its model page (fireworks.ai/models/fireworks/kimi-k2p5, read 2026-09-14) shows 'Serverless: Not supported', and the only way to buy it there is an On-demand Deployment on dedicated GPUs, billed per GPU-hour, so no per-token rate applies. Fireworks' size-tier fallback prices serverless calls only, so it does not apply either. Fireworks' rate card has not listed this model since at least 2026-08-09; it lists Kimi K2.6, K2.6 Fast, K2.7 Code, K2.7 Code Fast, K3, K3 Fast and K3 US instead. Fireworks publishes no delisting date, so the retirement date is the day we confirmed it, not a vendor notice. The $0.60/$3.00 per 1M (cached $0.10) shown is the last rate we published, and we never found it on a Fireworks page. The model page's meta description still quotes $0.60 uncached / $0.30 cached / $2.50 output, but that figure appears nowhere in the visible page, so we treat it as stale marketing copy rather than a price you can buy at. The release date is the one the model page gives for K2.5, 2026-01-27."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "availability_note": "Retired as a per-token row: Fireworks no longer sells this model serverless. Its model page (fireworks.ai/models/fireworks/kimi-k2p5, read 2026-09-14) shows 'Serverless: Not supported', and the only way to buy it there is an On-demand Deployment on dedicated GPUs, billed per GPU-hour, so no per-token rate applies. Fireworks' size-tier fallback prices serverless calls only, so it does not apply either. Fireworks' rate card has not listed this model since at least 2026-08-09; it lists Kimi K2.6, K2.6 Fast, K2.7 Code, K2.7 Code Fast, K3, K3 Fast and K3 US instead. Fireworks' changelog entry of 2026-06-26 announced that Kimi K2.5 is deprecated from serverless, so that is the retirement date (checked 2026-12-14). The $0.60/$3.00 per 1M (cached $0.10) shown is the last rate we published, and we never found it on a Fireworks page. The model page's meta description still quotes $0.60 uncached / $0.30 cached / $2.50 output, but that figure appears nowhere in the visible page, so we treat it as stale marketing copy rather than a price you can buy at. The release date is the one the model page gives for K2.5, 2026-01-27."
   },
   {
     "id": "fireworks-kimi-k2-6",
@@ -2412,12 +2412,13 @@
       "retired"
     ],
     "last_updated": "2026-12-07",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-14",
     "status_source": "https://docs.fireworks.ai/updates/changelog",
     "released_source": "https://www.kimi.ai/blog/kimi-k2-6",
     "released_verified": "2026-12-07",
     "retired_on": "2026-09-25",
-    "availability_note": "Fireworks took Kimi K2.6 off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.6, so $0.95/$4.00 per 1M tokens (cached $0.16) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
+    "availability_note": "Fireworks took Kimi K2.6 off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.6, so $0.95/$4.00 per 1M tokens (cached $0.16) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-14.",
+    "superseded_by": "fireworks-glm-5-3"
   },
   {
     "id": "fireworks-kimi-k2-7-code",
@@ -2449,10 +2450,11 @@
     "last_updated": "2026-12-07",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-14",
     "status_source": "https://docs.fireworks.ai/updates/changelog",
     "retired_on": "2026-09-25",
-    "availability_note": "Fireworks took Kimi K2.7 Code off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.7 Code, so $0.95/$4.00 per 1M tokens (cached $0.19) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07."
+    "availability_note": "Fireworks took Kimi K2.7 Code off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to GLM 5.3 or Kimi K3. The serverless pricing page no longer lists Kimi K2.7 Code, so $0.95/$4.00 per 1M tokens (cached $0.19) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-14.",
+    "superseded_by": "fireworks-glm-5-3"
   },
   {
     "id": "fireworks-minimax-2-5",
@@ -2478,11 +2480,11 @@
       "caching"
     ],
     "last_updated": "2026-08-14",
-    "retired_on": "2026-08-14",
+    "retired_on": "2026-06-17",
     "superseded_by": "fireworks-minimax-2-7",
-    "status_verified": "2026-08-14",
-    "status_source": "https://app.fireworks.ai/models/fireworks/minimax-m2p5",
-    "availability_note": "Retired as a per-token row: Fireworks no longer sells this model serverless. Its model page (app.fireworks.ai/models/fireworks/minimax-m2p5, read 2026-08-14) shows 'Serverless: Not supported' and offers only a dedicated GPU deployment, billed per GPU-hour, so no per-token rate applies; the same day, the sibling MiniMax M2.7 page read 'Serverless: Supported'. Fireworks' rate card has not listed this model since at least 2026-08-09: on 08-09 and 08-14 it listed only MiniMax M3 and MiniMax M2.7. Fireworks' size-tier fallback ('Other base models', >16B $0.90 / MoE 56.1-176B $1.20) prices serverless calls only, so it does not apply. Fireworks publishes no delisting date, so the retirement date is the day we confirmed it, not a vendor notice. The $0.30/$1.20 shown is the last rate we published and matches Fireworks' MiniMax tier; the cached $0.03 never matched either sibling (both $0.06), and we never found it on a Fireworks page. MiniMax itself lists M2.5 under Legacy Models, and MiniMax's and Together's own M2.5 listings are retired here too (Together's on 2026-05-01)."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "availability_note": "Retired as a per-token row: Fireworks no longer sells this model serverless. Its model page (app.fireworks.ai/models/fireworks/minimax-m2p5, read 2026-08-14) shows 'Serverless: Not supported' and offers only a dedicated GPU deployment, billed per GPU-hour, so no per-token rate applies; the same day, the sibling MiniMax M2.7 page read 'Serverless: Supported'. Fireworks' rate card has not listed this model since at least 2026-08-09: on 08-09 and 08-14 it listed only MiniMax M3 and MiniMax M2.7. Fireworks' size-tier fallback ('Other base models', >16B $0.90 / MoE 56.1-176B $1.20) prices serverless calls only, so it does not apply. Fireworks' changelog entry of 2026-06-17 announced that MiniMax M2.5 is deprecated from serverless, so that is the retirement date (checked 2026-12-14). The $0.30/$1.20 shown is the last rate we published and matches Fireworks' MiniMax tier; the cached $0.03 never matched either sibling (both $0.06), and we never found it on a Fireworks page. MiniMax itself lists M2.5 under Legacy Models, and MiniMax's and Together's own M2.5 listings are retired here too (Together's on 2026-05-01)."
   },
   {
     "id": "fireworks-minimax-2-7",
@@ -2597,11 +2599,11 @@
       "caching"
     ],
     "last_updated": "2026-08-14",
-    "retired_on": "2026-08-14",
+    "retired_on": "2026-06-26",
     "superseded_by": "fireworks-qwen3-7-plus",
-    "status_verified": "2026-08-14",
-    "status_source": "https://app.fireworks.ai/models/fireworks/qwen3p6-plus",
-    "availability_note": "Retired as a per-token row: Fireworks no longer sells this SKU serverless. app.fireworks.ai/models/fireworks/qwen3p6-plus (read rendered 2026-08-14) shows State Ready but 'Serverless: Not supported', no Serverless badge, and says in prose 'Please contact Fireworks AI to get dedicated instances for Qwen 3.6 Plus' — while the sibling qwen3p7-plus on the same day reads 'Serverless: Supported' and prints its serverless tier ($0.40 / $0.08 / $1.60), matching the rate card. Dedicated deployments are billed per GPU-hour, so no per-token rate applies, and the size-tier fallback does not either (it prices serverless calls). Fireworks' rate card has omitted this SKU since at least 2026-08-09; the only Qwen row on it is Qwen 3.7 Plus. Fireworks publishes no delisting date; retired_on is the date we proved it, not a vendor notice. The $0.50/$3.00 shown is the last rate we published and was never corroborated on a Fireworks page; it sits about 54% above Alibaba's own $0.325 for the same model, so treat it as an uncorroborated historical figure rather than a Fireworks rate. Also corrected here: open_source was true, but Fireworks describes Qwen 3.6 Plus as Alibaba's flagship CLOSED model available exclusively through Fireworks, so the row no longer claims open weights. Its model page additionally carries a Vision badge and 'Image Input: Supported', which our modality ['text'] does not reflect; left as-is on a retired row and tracked for the Current sibling instead."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.fireworks.ai/updates/changelog",
+    "availability_note": "Retired as a per-token row: Fireworks no longer sells this SKU serverless. app.fireworks.ai/models/fireworks/qwen3p6-plus (read rendered 2026-08-14) shows State Ready but 'Serverless: Not supported', no Serverless badge, and says in prose 'Please contact Fireworks AI to get dedicated instances for Qwen 3.6 Plus' — while the sibling qwen3p7-plus on the same day reads 'Serverless: Supported' and prints its serverless tier ($0.40 / $0.08 / $1.60), matching the rate card. Dedicated deployments are billed per GPU-hour, so no per-token rate applies, and the size-tier fallback does not either (it prices serverless calls). Fireworks' rate card has omitted this SKU since at least 2026-08-09; the only Qwen row on it is Qwen 3.7 Plus. Fireworks' changelog entry of 2026-06-26 announced that Qwen 3.6 Plus is deprecated from serverless, so that is the retirement date (checked 2026-12-14). The $0.50/$3.00 shown is the last rate we published and was never corroborated on a Fireworks page; it sits about 54% above Alibaba's own $0.325 for the same model, so treat it as an uncorroborated historical figure rather than a Fireworks rate. Also corrected here: open_source was true, but Fireworks describes Qwen 3.6 Plus as Alibaba's flagship CLOSED model available exclusively through Fireworks, so the row no longer claims open weights. Its model page additionally carries a Vision badge and 'Image Input: Supported', which our modality ['text'] does not reflect; left as-is on a retired row and tracked for the Current sibling instead."
   },
   {
     "id": "fireworks-qwen3-7-plus",
@@ -4574,14 +4576,14 @@
       "retired"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-14",
     "status_source": "https://platform.kimi.ai/docs/platform-changelog",
     "retired_on": "2026-08-31",
-    "superseded_by": "moonshot-kimi-k3-1-pro",
+    "superseded_by": "moonshot-kimi-k3",
     "released_source": "https://www.kimi.ai/blog/kimi-k2-5",
     "released_verified": "2026-12-07",
     "featured": false,
-    "availability_note": "Moonshot retired kimi-k2.5 across all platforms on 2026-08-31 (its platform changelog, August 2026: calls now return a 404 \"model not found\" error); it had stopped offering the model to newly registered users in July 2026. Moonshot points users to Kimi K3.1 Pro. The price above is what the model last cost, not a rate Moonshot will sell you today. Checked against Moonshot's changelog and model list on 2026-12-07."
+    "availability_note": "Moonshot retired kimi-k2.5 across all platforms on 2026-08-31 (its platform changelog, August 2026: calls now return a 404 \"model not found\" error); it had stopped offering the model to newly registered users in July 2026. Moonshot points users to Kimi K3. The price above is what the model last cost, not a rate Moonshot will sell you today. Checked against Moonshot's changelog and model list on 2026-12-14."
   },
   {
     "id": "moonshot-kimi-k2-6",
@@ -6508,7 +6510,7 @@
     ],
     "released": "2026-01-01",
     "status": "Retired",
-    "retired_on": "2026-09-06",
+    "retired_on": "2026-08-27",
     "open_source": true,
     "parameters": "31B",
     "description": "Google's Gemma 4 31B on Together (Pearl variant). $0.28/$0.86 per 1M tokens. Together no longer serves the Pearl variant; the price shown is what it last cost, not a rate you can buy today.",
@@ -6520,9 +6522,9 @@
     ],
     "featured": false,
     "last_updated": "2026-09-06",
-    "status_verified": "2026-09-06",
-    "status_source": "https://www.together.ai/pricing",
-    "availability_note": "Together no longer serves pearl-ai/gemma-4-31b-it. This row was held on watch rather than retired for four weeks because Together's two first-party surfaces disagreed: the serverless-models card dropped the SKU on 2026-09-02 while www.together.ai/pricing still listed a 'Gemma 4 31B' at $0.39/$0.97. That listing is a different model, not this one: our stored 2026-08-17 capture of the same pricing table carries both lines at once, 'Gemma 4 31B $0.39 $0.97' and 'Gemma-4-31B-it-Pearl $0.28 $0.86'. On 2026-09-06 the Pearl listing is gone from the pricing table as well, so both first-party surfaces now agree, on three time-separated card reads (2026-09-02, 2026-09-04, 2026-09-06). The unattributed Gemma 4 31B at $0.39/$0.97 is still sold by Together and is not tracked here. Together published no retirement date, so the date above is the day we confirmed it was gone."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "availability_note": "Together no longer serves pearl-ai/gemma-4-31b-it. This row was held on watch rather than retired for four weeks because Together's two first-party surfaces disagreed: the serverless-models card dropped the SKU on 2026-09-02 while www.together.ai/pricing still listed a 'Gemma 4 31B' at $0.39/$0.97. That listing is a different model, not this one: our stored 2026-08-17 capture of the same pricing table carries both lines at once, 'Gemma 4 31B $0.39 $0.97' and 'Gemma-4-31B-it-Pearl $0.28 $0.86'. On 2026-09-06 the Pearl listing is gone from the pricing table as well, so both first-party surfaces now agree, on three time-separated card reads (2026-09-02, 2026-09-04, 2026-09-06). The unattributed Gemma 4 31B at $0.39/$0.97 is still sold by Together and is not tracked here. Together's deprecations page dates the removal of pearl-ai/gemma-4-31b-it from serverless to 2026-08-27 and says its on-demand dedicated endpoints do not support it. Checked against Together's deprecations page on 2026-12-14."
   },
   {
     "id": "together-muse-glimmer-30b",
@@ -6636,7 +6638,7 @@
     ],
     "released": "2026-06-12",
     "status": "Retired",
-    "retired_on": "2026-09-06",
+    "retired_on": "2026-08-27",
     "open_source": true,
     "parameters": null,
     "description": "Moonshot's Kimi K2.7 coding model on Together. $0.95/$4.00 per 1M tokens. Together no longer serves it; the price shown is what it last cost, not a rate you can buy today.",
@@ -6652,9 +6654,9 @@
     "last_updated": "2026-09-06",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-09-06",
-    "status_source": "https://docs.together.ai/docs/serverless-models.md",
-    "availability_note": "Together stopped serving moonshotai/Kimi-K2.7-Code. Absent from the serverless-models card on three time-separated reads (2026-09-02, 2026-09-04, 2026-09-06) and from www.together.ai/pricing on 2026-09-06, where our 2026-08-17 capture of the same table still listed it at $0.95/$4.00. Moonshot's successor on Together is moonshotai/Kimi-K3 at $3.00/$15.00 per 1M with a 1,048,576-token window — a successor, not a rename, and we do not yet track it. Together published no retirement date, so the date above is the day we confirmed it was gone."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "availability_note": "Together stopped serving moonshotai/Kimi-K2.7-Code. Absent from the serverless-models card on three time-separated reads (2026-09-02, 2026-09-04, 2026-09-06) and from www.together.ai/pricing on 2026-09-06, where our 2026-08-17 capture of the same table still listed it at $0.95/$4.00. Moonshot's successor on Together is moonshotai/Kimi-K3 at $3.00/$15.00 per 1M with a 1,048,576-token window — a successor, not a rename, and we do not yet track it. Together's deprecations page dates the removal of moonshotai/Kimi-K2.7-Code from serverless to 2026-08-27 and says its on-demand dedicated endpoints do not support it. Checked against Together's deprecations page on 2026-12-14."
   },
   {
     "id": "together-lfm2-24b-a2b",
@@ -6826,7 +6828,7 @@
     ],
     "released": "2026-01-01",
     "status": "Retired",
-    "retired_on": "2026-09-06",
+    "retired_on": "2026-08-27",
     "open_source": true,
     "parameters": null,
     "description": "NVIDIA Nemotron 3 Ultra on Together. $0.60/$3.60 per 1M; cached $0.20. Together no longer serves it; the price shown is what it last cost, not a rate you can buy today.",
@@ -6840,9 +6842,9 @@
     ],
     "featured": false,
     "last_updated": "2026-09-06",
-    "status_verified": "2026-09-06",
-    "status_source": "https://docs.together.ai/docs/serverless-models.md",
-    "availability_note": "Together stopped serving nvidia/nemotron-3-ultra-550b-a55b. Absent from the serverless-models card on three time-separated reads (2026-09-02, 2026-09-04, 2026-09-06) and from www.together.ai/pricing on 2026-09-06, where our 2026-08-17 capture of the same table still listed it at $0.60/$3.60. The only NVIDIA models Together still serves are Nemotron ASR speech endpoints, priced per audio minute; no NVIDIA chat model remains. Together published no retirement date, so the date above is the day we confirmed it was gone."
+    "status_verified": "2026-12-14",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "availability_note": "Together stopped serving nvidia/nemotron-3-ultra-550b-a55b. Absent from the serverless-models card on three time-separated reads (2026-09-02, 2026-09-04, 2026-09-06) and from www.together.ai/pricing on 2026-09-06, where our 2026-08-17 capture of the same table still listed it at $0.60/$3.60. The only NVIDIA models Together still serves are Nemotron ASR speech endpoints, priced per audio minute; no NVIDIA chat model remains. Together's deprecations page dates the removal of nvidia/Nemotron-3-ultra-550b-a55b from serverless to 2026-08-27 and says its on-demand dedicated endpoints do not support it. Checked against Together's deprecations page on 2026-12-14."
   },
   {
     "id": "together-qwen3-5-397b-a17b",
@@ -8432,8 +8434,9 @@
     ],
     "featured": false,
     "last_updated": "2026-07-08",
-    "status_verified": "2026-08-09",
-    "status_source": "https://ai.google.dev/gemini-api/docs/pricing"
+    "status_verified": "2026-12-14",
+    "status_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "superseded_by": "google-gemini-3-6-flash"
   },
   {
     "id": "tencent-hy4-preview",
@@ -8923,7 +8926,7 @@
     "status": "Deprecated",
     "open_source": false,
     "parameters": null,
-    "description": "Deprecated: Google recommends Nano Banana 2.1 instead and has not announced a shutdown date, so it is still sold at the rates below. Google's fast native image generation and editing model, sold as Nano Banana 2 and used as the default image engine across Google's own products. Generated images are billed as output tokens at $60 per 1M — about $0.067 for a 1K image.",
+    "description": "Deprecated: Google recommends Nano Banana 3 instead and has not announced a shutdown date, so it is still sold at the rates below. Google's fast native image generation and editing model, sold as Nano Banana 2 and used as the default image engine across Google's own products. Generated images are billed as output tokens at $60 per 1M — about $0.067 for a 1K image.",
     "price_note": "This model publishes two per-token output rates: $3.00 per 1M for text and thinking tokens, and $60.00 per 1M for generated image tokens. The tracked output price is the image rate, because image generation is what the model is bought for — cost a text-only turn at $3.00 instead. Google's own equivalents: 747 output tokens for a 0.5K image ($0.045), 1120 for 1K ($0.067), 1680 for 2K ($0.101) and 2520 for 4K ($0.151).",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
@@ -8933,11 +8936,11 @@
     "featured": false,
     "last_updated": "2026-10-12",
     "source": "verified",
-    "status_verified": "2026-10-12",
+    "status_verified": "2026-12-14",
     "status_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "shutdown_date": null,
-    "superseded_by": "google-gemini-nano-banana-2-1",
-    "availability_note": "Google deprecated Gemini 3.1 Flash Image (gemini-3.1-flash-image) on 2026-10-06 and has not announced a shutdown date. It stays available, billed at the listed rate; Google's recommended replacement is Nano Banana 2.1 (gemini-nano-banana-2.1)."
+    "superseded_by": "google-gemini-nano-banana-3",
+    "availability_note": "Google's deprecations page lists Gemini 3.1 Flash Image (gemini-3.1-flash-image) with Nano Banana 3 (gemini-nano-banana-3) as its recommended replacement and no shutdown date. It stays available, billed at the listed rate. Checked against Google's deprecations page on 2026-12-14."
   },
   {
     "id": "google-gemini-3-1-flash-lite-image",
