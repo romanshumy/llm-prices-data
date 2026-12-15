@@ -10,6 +10,7 @@ did not re-price. It is listed here for the record, not as a market move.
 ## 2026-12-15
 
 - **DeepSeek V4.1 Flash 1214** (DeepSeek) launched — $0.3 in / $1.2 out per 1M tokens
+- **Fugu Max v2.0** (Sakana AI) launched — $1.0 in / $4.5 out per 1M tokens
 
 ## 2026-12-14
 
@@ -305,7 +306,7 @@ did not re-price. It is listed here for the record, not as a market move.
 - **Qwen3.7-Max** price change — input $1.25 → $2.00, output $3.75 → $6.00, cached input $0.13 → $0.25 per 1M tokens
 - **Solar Pro 4** price change — input $0.03 → $0.09, output $0.12 → $0.36, cached input $0.006 → $0.018 per 1M tokens
 - **Mercury Edit 2** (Inception) launched — $0.25 in / $0.75 out per 1M tokens
-- **Fugu Max** (Sakana AI) launched — $2.0 in / $6.0 out per 1M tokens
+- **Fugu Max v1.0** (Sakana AI) launched — $2.0 in / $6.0 out per 1M tokens
 
 ## 2026-09-10
 

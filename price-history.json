@@ -214138,7 +214138,7 @@
     ]
   },
   "sakana-fugu-max": {
-    "model": "Fugu Max",
+    "model": "Fugu Max v1.0",
     "provider": "Sakana AI",
     "history": [
       {
@@ -254198,6 +254198,27 @@
         "captured_at": "2026-12-15T14:20:08Z",
         "snapshot": "data/evidence/deepseek-v4-1-flash-1214/2026-12-15.txt",
         "sha": "e81f4db0bb"
+      }
+    ]
+  },
+  "sakana-fugu-max-v2-0": {
+    "model": "Fugu Max v2.0",
+    "provider": "Sakana AI",
+    "history": [
+      {
+        "date": "2026-12-15",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.1,
+        "context_window": null,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://sakana.ai/fugu/",
+        "captured_at": "2026-12-15T14:24:33Z",
+        "snapshot": "data/evidence/sakana-fugu-max-v2-0/2026-12-15.txt",
+        "sha": "965c6e179f"
       }
     ]
   }
