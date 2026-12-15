@@ -7,6 +7,10 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-15
+
+- **DeepSeek V4.1 Flash 1214** (DeepSeek) launched — $0.3 in / $1.2 out per 1M tokens
+
 ## 2026-12-14
 
 - **Particle-1** price change — input $0.25 → $0.07, output $1.00 → $0.50 per 1M tokens

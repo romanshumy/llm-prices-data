@@ -254179,5 +254179,26 @@
         "changes": []
       }
     ]
+  },
+  "deepseek-v4-1-flash-1214": {
+    "model": "DeepSeek V4.1 Flash 1214",
+    "provider": "DeepSeek",
+    "history": [
+      {
+        "date": "2026-12-15",
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cached_input_per_mtok": 0.006,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "captured_at": "2026-12-15T14:20:08Z",
+        "snapshot": "data/evidence/deepseek-v4-1-flash-1214/2026-12-15.txt",
+        "sha": "e81f4db0bb"
+      }
+    ]
   }
 }
