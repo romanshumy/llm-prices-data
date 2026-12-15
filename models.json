@@ -2845,47 +2845,31 @@
       "video"
     ],
     "released": "2026-10-13",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": false,
     "parameters": null,
-    "description": "Google's first Gemini 4 reasoning model, generally available since 2026-10-13 and deprecated in December 2026: from December 15 2026 Google routes every gemini-4-argon API request to Gemini 4 Carbon at Carbon's rates. Built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Priced at Google's rate of $4/$20 per 1M tokens since December 1 2026, when the dated launch schedule ended. 1M-token context with native image, audio and video input.",
+    "description": "Retired by Google on December 15 2026: API requests to gemini-4-argon are now served by Gemini 4 Carbon at Carbon's rates. Google's first Gemini 4 reasoning model, generally available from 2026-10-13 and built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Last priced at $4/$20 per 1M tokens, Google's rate from December 1 2026. 1M-token context with native image, audio and video input.",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
       "flagship",
       "reasoning",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
     "featured": true,
     "promo": false,
     "promo_price": null,
     "promo_until": null,
     "price_note": "Standard pricing, per 1M tokens: input $4.00, output $20.00 (including thinking tokens), context caching $0.20 (implicit caching only) — the figures Google's Gemini API pricing page carries for this model from December 1, 2026. The dated launch schedule that ran through November 30, 2026 priced it at $2.00 input, $10.00 output and $0.10 caching. Batch and Flex requests cost half the Standard rate; Google's Priority tier costs $7.20 input and $36.00 output. We publish the Standard rate.",
-    "availability_note": "Deprecated by Google. Its Gemini API deprecations page, release notes and pricing page say that, effective December 15, 2026, Gemini 4 Argon can no longer be selected in Google AI Studio and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates, which match Argon's ($4.00 input / $20.00 output per 1M on Standard). Google notes that Carbon can spend more thinking tokens on complex tasks, which can raise output-token spend and latency per request. Read 2026-12-07. Paid tier only: Google says Gemini 4 Argon is not available on the Gemini API Free tier or on the Google AI Pro plan. Generally available since October 13, 2026 through the Gemini API and Google AI Studio, and served on Google Cloud's Vertex AI. The 1,048,576-token window is shared by input and output; replies run up to 65,536 tokens by default, longer with Google's long-decode mode.",
-    "last_updated": "2026-12-01",
+    "availability_note": "Retired 2026-12-15: superseded by Gemini 4 Carbon (google-gemini-4-carbon). Google's Gemini API deprecations page gives December 15, 2026 as the shutdown date for gemini-4-argon. From that date Gemini 4 Argon can no longer be selected in Google AI Studio and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates, which match Argon's last rates ($4.00 input / $20.00 output per 1M on Standard). Google notes that Carbon can spend more thinking tokens on complex tasks, which can raise output-token spend and latency per request.",
+    "last_updated": "2026-12-15",
     "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "released_verified": "2026-10-14",
     "status_verified": "2026-12-07",
     "status_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "shutdown_date": "2026-12-15",
     "superseded_by": "google-gemini-4-carbon",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-15T09:00:00Z",
-      "announced_on": "2026-12-07",
-      "source_url": "https://ai.google.dev/gemini-api/docs/deprecations",
-      "reason": "Google's shutdown date for gemini-4-argon: from December 15 2026 API requests route to gemini-4-carbon",
-      "set": {
-        "status": "Retired",
-        "retired_on": "2026-12-15",
-        "tags": [
-          "flagship",
-          "reasoning",
-          "multimodal",
-          "retired"
-        ],
-        "description": "Retired by Google on December 15 2026: API requests to gemini-4-argon are now served by Gemini 4 Carbon at Carbon's rates. Google's first Gemini 4 reasoning model, generally available from 2026-10-13 and built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents and long-decode generation. Last priced at $4/$20 per 1M tokens, Google's rate from December 1 2026. 1M-token context with native image, audio and video input.",
-        "availability_note": "Retired 2026-12-15: superseded by Gemini 4 Carbon (google-gemini-4-carbon). Google's Gemini API deprecations page gives December 15, 2026 as the shutdown date for gemini-4-argon. From that date Gemini 4 Argon can no longer be selected in Google AI Studio and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates, which match Argon's last rates ($4.00 input / $20.00 output per 1M on Standard). Google notes that Carbon can spend more thinking tokens on complex tasks, which can raise output-token spend and latency per request."
-      }
-    }
+    "retired_on": "2026-12-15"
   },
   {
     "id": "google-gemini-4-hydrogen",
