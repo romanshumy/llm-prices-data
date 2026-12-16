@@ -9,6 +9,7 @@ did not re-price. It is listed here for the record, not as a market move.
 
 ## 2026-12-16
 
+- **Muse Ember 1.1** price change — input $0.00 → $0.07, output $0.00 → $0.35, cached input $0.00 → $0.002 per 1M tokens
 - **Solar Mini 4.5** price change — input $0.01 → $0.05, output $0.04 → $0.20, cached input $0.001 → $0.005 per 1M tokens
 
 ## 2026-12-15

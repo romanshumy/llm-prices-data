@@ -254832,12 +254832,40 @@
       },
       {
         "date": "2026-12-16",
-        "input_per_mtok": 0.0,
-        "output_per_mtok": 0.0,
-        "cached_input_per_mtok": 0.0,
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.35,
+        "cached_input_per_mtok": 0.002,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.0,
+            "new": 0.07,
+            "direction": "up",
+            "change_pct": null
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.0,
+            "new": 0.35,
+            "direction": "up",
+            "change_pct": null
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.0,
+            "new": 0.002,
+            "direction": "up",
+            "change_pct": null
+          }
+        ],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://dev.meta.ai/docs/pricing-rate-limits",
+        "captured_at": "2026-12-16T08:05:26Z",
+        "snapshot": "data/evidence/meta-muse-ember-1-1/2026-12-16.txt",
+        "sha": "f9f3cac697"
       }
     ]
   },
