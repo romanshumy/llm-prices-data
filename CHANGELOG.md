@@ -7,6 +7,11 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-18
+
+- **Mistral 5 Flash** (Mistral) launched — $0.21 in / $0.6 out per 1M tokens
+- **Mistral 5 Nano** (Mistral) launched — $0.105 in / $0.3 out per 1M tokens
+
 ## 2026-12-16
 
 - **Muse Ember 1.1** price change — input $0.00 → $0.07, output $0.00 → $0.35, cached input $0.00 → $0.002 per 1M tokens

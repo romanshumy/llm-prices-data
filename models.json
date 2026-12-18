@@ -4342,6 +4342,68 @@
     "status_source": "https://mistral.ai/pricing/api/"
   },
   {
+    "id": "mistral-5-flash",
+    "provider": "Mistral",
+    "model": "Mistral 5 Flash",
+    "category": "budget",
+    "input_per_mtok": 0.21,
+    "output_per_mtok": 0.6,
+    "cached_input_per_mtok": 0.025,
+    "price_note": "Preview pricing from Mistral's launch post and API price list on 17 December 2026: $0.21 input / $0.025 cached input / $0.6 output per 1M tokens.",
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-17",
+    "released_source": "https://mistral.ai/news/mistral-5",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "422B",
+    "description": "The larger of Mistral's two Mistral 5 models (nicknamed NemoChonk, built with NVIDIA) — a 422B-parameter MoE (24B active) for reasoning, coding and agentic work. Released in preview on 2026-12-17 with image input and a 1M-token context; open weights under Mistral's Ecosystem Open-Weight 5 license. $0.21/$0.6 per 1M tokens.",
+    "pricing_url": "https://mistral.ai/pricing/api/",
+    "tags": [
+      "budget",
+      "multimodal",
+      "open-weights",
+      "long-context"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-17",
+    "source": "verified"
+  },
+  {
+    "id": "mistral-5-nano",
+    "provider": "Mistral",
+    "model": "Mistral 5 Nano",
+    "category": "budget",
+    "input_per_mtok": 0.105,
+    "output_per_mtok": 0.3,
+    "cached_input_per_mtok": 0.0125,
+    "price_note": "Preview pricing from Mistral's launch post and API price list on 17 December 2026: $0.105 input / $0.0125 cached input / $0.3 output per 1M tokens.",
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-17",
+    "released_source": "https://mistral.ai/news/mistral-5",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "95B",
+    "description": "The smaller of Mistral's two Mistral 5 models (built with NVIDIA) — a 95B-parameter MoE (7B active) that runs on a single NVIDIA Hopper GPU, aimed at latency-sensitive workloads. Released in preview on 2026-12-17 with image input and a 1M-token context; open weights under Mistral's Ecosystem Open-Weight 5 license. $0.105/$0.3 per 1M tokens.",
+    "pricing_url": "https://mistral.ai/pricing/api/",
+    "tags": [
+      "budget",
+      "multimodal",
+      "open-weights",
+      "long-context"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-17",
+    "source": "verified"
+  },
+  {
     "id": "mistral-medium-3",
     "provider": "Mistral",
     "model": "Mistral Medium 3",
