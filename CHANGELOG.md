@@ -9,6 +9,7 @@ did not re-price. It is listed here for the record, not as a market move.
 
 ## 2026-12-18
 
+- **Gemini Helium** (Google) launched — $1.5 in / $7.5 out per 1M tokens
 - **Mistral 5 Flash** (Mistral) launched — $0.21 in / $0.6 out per 1M tokens
 - **Mistral 5 Nano** (Mistral) launched — $0.105 in / $0.3 out per 1M tokens
 
