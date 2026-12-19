@@ -11317,9 +11317,9 @@
     "provider": "Upstage",
     "model": "Solar Mini 4.5",
     "category": "budget",
-    "input_per_mtok": 0.05,
-    "output_per_mtok": 0.2,
-    "cached_input_per_mtok": 0.005,
+    "input_per_mtok": 0.03,
+    "output_per_mtok": 0.12,
+    "cached_input_per_mtok": 0.003,
     "context_window": 524288,
     "modality": [
       "text"
@@ -11329,12 +11329,35 @@
     "status": "Current",
     "open_source": false,
     "parameters": "34B (3B active)",
-    "description": "Upstage's compact Solar model for agent work, released on Dec 3 2026 as the official version of Solar Mini 4.5 Preview. It is a 34B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, and a 512K context window. Upstage routes both the solar-mini-4 alias and solar-mini-4-5-preview to it. Priced at $0.05/$0.20 per 1M tokens since Dec 16 2026, when the 90% launch rate ended.",
+    "description": "Upstage's compact Solar model for agent work, released on Dec 3 2026 as the official version of Solar Mini 4.5 Preview. It is a 34B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, and a 512K context window. Upstage routes both the solar-mini-4 alias and solar-mini-4-5-preview to it. Priced at $0.03/$0.12 per 1M tokens (70% off) from Dec 16 2026 through Jan 6 2027. From Jan 7 2027 Upstage charges $0.08/$0.32, against its $0.10/$0.40 list price.",
     "pricing_url": "https://www.upstage.ai/pricing/api",
-    "price_note": "Per 1M tokens, exclusive of 10% VAT: input $0.05, cached input $0.005, output $0.20, the rate Upstage's pricing schedule sets for this card from Dec 16 2026 (UTC). Upstage's list price is $0.10 / $0.01 / $0.40 and its schedule gives no end date for the $0.05 rate. The launch rate of $0.01 / $0.001 / $0.04 ran from Nov 23 to Dec 15 2026.",
-    "promo": false,
-    "promo_price": null,
-    "promo_until": null,
+    "price_note": "Per 1M tokens, exclusive of 10% VAT: input $0.03, cached input $0.003, output $0.12. That is 70% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule charges this rate from Dec 16 2026 through Jan 6 2027 (UTC), then $0.08 / $0.008 / $0.32 from Jan 7 2027 with no end date given. The launch rate of $0.01 / $0.001 / $0.04 ran from Nov 23 to Dec 15 2026.",
+    "promo": true,
+    "promo_price": {
+      "input_per_mtok": 0.03,
+      "output_per_mtok": 0.12,
+      "cached_input_per_mtok": 0.003,
+      "vendor_prints": "unmarked",
+      "vendor_prints_note": "upstage.ai/pricing/api prints the discounted figures on the Solar Mini 4.5 card without a currency symbol of their own, beside the struck-through $0.10 / $0.01 / $0.40, under the banner 'Solar Mini 4.5 is now live. Get 70% off through Jan 6 (UTC).' The card's schedule (read 2026-12-19) runs $0.01 / $0.001 / $0.04 from 2026-11-23T05:00Z to 2026-12-16T00:00Z, $0.03 / $0.003 / $0.12 from 2026-12-16T00:00Z to 2027-01-07T00:00Z, then $0.08 / $0.008 / $0.32 from 2027-01-07T00:00Z with no end date."
+    },
+    "promo_until": "2027-01-06",
+    "scheduled_price_change": {
+      "effective_at": "2027-01-07T00:00:00Z",
+      "announced_on": "2026-12-19",
+      "source_url": "https://www.upstage.ai/pricing/api",
+      "reason": "Solar Mini 4.5 70% discount ends; Upstage's schedule charges $0.08/$0.008/$0.32 from 2027-01-07T00:00:00Z",
+      "decided_in": "MOD-2153",
+      "set": {
+        "input_per_mtok": 0.08,
+        "cached_input_per_mtok": 0.008,
+        "output_per_mtok": 0.32,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "Upstage's compact Solar model for agent work, released on Dec 3 2026 as the official version of Solar Mini 4.5 Preview. It is a 34B mixture-of-experts with 3B active parameters, tool calling and switchable reasoning, and a 512K context window. Upstage routes both the solar-mini-4 alias and solar-mini-4-5-preview to it. Priced at $0.08/$0.32 per 1M tokens since Jan 7 2027, when the 70% discount ended.",
+        "price_note": "Per 1M tokens, exclusive of 10% VAT: input $0.08, cached input $0.008, output $0.32, the rate Upstage's pricing schedule sets for this card from Jan 7 2027 (UTC). Upstage's list price is $0.10 / $0.01 / $0.40 and its schedule gives no end date for the $0.08 rate. Earlier rates: $0.01 / $0.001 / $0.04 from Nov 23 to Dec 15 2026, and $0.03 / $0.003 / $0.12 from Dec 16 2026 to Jan 6 2027."
+      }
+    },
     "tags": [
       "budget",
       "reasoning",
@@ -11342,9 +11365,9 @@
       "long-context"
     ],
     "featured": false,
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-19",
     "source": "verified",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-19",
     "status_source": "https://www.upstage.ai/pricing/api"
   },
   {

@@ -255568,7 +255568,7 @@
         "event": "new_model",
         "changes": [],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://www.upstage.ai/pricing/api",
         "captured_at": "2026-12-07T00:28:44Z",
         "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-07.txt",
@@ -255677,7 +255677,7 @@
           }
         ],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://www.upstage.ai/pricing/api",
         "captured_at": "2026-12-07T00:28:44Z",
         "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-16.txt",
@@ -255703,12 +255703,40 @@
       },
       {
         "date": "2026-12-19",
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.005,
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.12,
+        "cached_input_per_mtok": 0.003,
         "context_window": 524288,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.05,
+            "new": 0.03,
+            "direction": "down",
+            "change_pct": -40.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.2,
+            "new": 0.12,
+            "direction": "down",
+            "change_pct": -40.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.005,
+            "new": 0.003,
+            "direction": "down",
+            "change_pct": -40.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.upstage.ai/pricing/api",
+        "captured_at": "2026-12-19T18:54:33Z",
+        "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-19.txt",
+        "sha": "ac9ad77c8b"
       }
     ]
   },

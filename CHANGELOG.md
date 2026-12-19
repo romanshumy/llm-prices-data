@@ -10,6 +10,7 @@ did not re-price. It is listed here for the record, not as a market move.
 ## 2026-12-19
 
 - **GLM-5.3** price change — input $1.40 → $1.26, output $4.40 → $3.96, cached input $0.26 → $0.234 per 1M tokens
+- **Solar Mini 4.5** price change — input $0.05 → $0.03, output $0.20 → $0.12, cached input $0.005 → $0.003 per 1M tokens
 - **Inkling 2 Small** (Fireworks) launched — $0.3 in / $1.0 out per 1M tokens
 - **Inkling 2 Mini** (Fireworks) launched — $0.15 in / $0.5 out per 1M tokens
 - **Kimi K3.1 Pro** (Fireworks) launched — $2.0 in / $10.0 out per 1M tokens
