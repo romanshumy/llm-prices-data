@@ -7,6 +7,10 @@ A **data correction** is our own published figure being fixed — the provider
 did not re-price. It is listed here for the record, not as a market move.
 
 
+## 2026-12-19
+
+- **GLM-5.3** price change — input $1.40 → $1.26, output $4.40 → $3.96, cached input $0.26 → $0.234 per 1M tokens
+
 ## 2026-12-18
 
 - **Gemini Helium** (Google) launched — $1.5 in / $7.5 out per 1M tokens

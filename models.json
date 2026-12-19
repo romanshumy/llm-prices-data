@@ -6630,9 +6630,9 @@
     "provider": "Together",
     "model": "GLM-5.3",
     "category": "mid-tier",
-    "input_per_mtok": 1.4,
-    "output_per_mtok": 4.4,
-    "cached_input_per_mtok": 0.26,
+    "input_per_mtok": 1.26,
+    "output_per_mtok": 3.96,
+    "cached_input_per_mtok": 0.234,
     "context_window": 1048575,
     "modality": [
       "text"
@@ -6641,8 +6641,8 @@
     "status": "Current",
     "open_source": true,
     "parameters": null,
-    "description": "Z.AI's GLM-5.3 on Together. $1.40/$4.40 per 1M; cached input $0.26. Together serves it at 1,048,575 tokens in FP4.",
-    "price_note": "Read 2026-09-05 from Together's own serverless-models card (docs.together.ai/docs/serverless-models, the markdown surface the context gate also reads): zai-org/GLM-5.3 at input $1.40 / cached input $0.26 / output $4.40, context 1048575, quantization FP4. The triple is identical to Z.AI's first-party rate and to Fireworks' Standard rate for the same SKU. The 1,048,575-token window is what Together's card lists for THIS endpoint (docs/CONTEXT_WINDOW_CONVENTION.md) — it is Together's served window, not a claim read off the maker.",
+    "description": "Z.AI's GLM-5.3 on Together. $1.26/$3.96 per 1M; cached input $0.234. Together serves it at 1,048,575 tokens in FP4.",
+    "price_note": "Read 2026-12-19 from Together's own serverless-models card (docs.together.ai/docs/serverless/models): zai-org/GLM-5.3 at input $1.26 / cached input $0.234 / output $3.96, context 1048575, quantization FP4. Together cut it 10% below Z.AI's first-party $1.40 / $0.26 / $4.40 (was identical when first read 2026-09-05); www.together.ai/pricing prints the same $1.26 / $0.234 / $3.96. The US-only endpoint (us-api.together.ai) costs 25% more, $1.575 / $0.2925 / $4.95; this row carries the standard rate. The 1,048,575-token window is what Together's card lists for THIS endpoint (docs/CONTEXT_WINDOW_CONVENTION.md) — Together's served window, not a claim read off the maker.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
       "caching",
@@ -6650,10 +6650,10 @@
       "open-weights"
     ],
     "featured": false,
-    "last_updated": "2026-09-05",
+    "last_updated": "2026-12-19",
     "released_source": "https://z.ai/blog/glm-5.3",
     "released_verified": "2026-09-05",
-    "status_verified": "2026-09-16",
+    "status_verified": "2026-12-19",
     "status_source": "https://www.together.ai/pricing"
   },
   {

@@ -22635,7 +22635,7 @@ together-glm-5-3,GLM-5.3,Together,2026-12-15,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-16,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-17,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-18,snapshot,,1.4,4.4,0.26
-together-glm-5-3,GLM-5.3,Together,2026-12-19,snapshot,,1.4,4.4,0.26
+together-glm-5-3,GLM-5.3,Together,2026-12-19,price_drop,verified,1.26,3.96,0.234
 together-gpt-oss-120b,GPT-OSS 120B,Together,2025-08-25,backfill,litellm-archive,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-06-23,backfill,litellm-archive,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-06-25,baseline,,0.15,0.6,

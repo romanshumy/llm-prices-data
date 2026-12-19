@@ -204793,7 +204793,7 @@
         "event": "new_model",
         "changes": [],
         "source": "verified",
-        "confidence": "verified",
+        "confidence": "unproven",
         "evidence_url": "https://docs.together.ai/docs/serverless-models.md",
         "captured_at": "2026-09-05T18:17:33Z",
         "snapshot": "data/evidence/together-glm-5-3/2026-09-05.txt",
@@ -205602,12 +205602,40 @@
       },
       {
         "date": "2026-12-19",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
         "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 1.4,
+            "new": 1.26,
+            "direction": "down",
+            "change_pct": -10.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 4.4,
+            "new": 3.96,
+            "direction": "down",
+            "change_pct": -10.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.26,
+            "new": 0.234,
+            "direction": "down",
+            "change_pct": -10.0
+          }
+        ],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.together.ai/pricing",
+        "captured_at": "2026-12-19T17:42:48Z",
+        "snapshot": "data/evidence/together-glm-5-3/2026-12-19.txt",
+        "sha": "2d2261f3f0"
       }
     ]
   },
