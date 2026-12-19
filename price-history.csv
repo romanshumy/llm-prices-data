@@ -2081,84 +2081,84 @@ alibaba-qwen3-8-flash,Qwen3.8-Flash,Alibaba,2026-12-17,snapshot,,0.15,0.47,
 alibaba-qwen3-8-flash,Qwen3.8-Flash,Alibaba,2026-12-18,snapshot,,0.15,0.47,
 alibaba-qwen3-8-flash,Qwen3.8-Flash,Alibaba,2026-12-19,snapshot,,0.15,0.47,
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-08-03,new_model,verified,2.0,6.0,
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-08-04,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-20,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-21,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-22,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-23,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-24,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-25,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-26,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-27,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-28,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-29,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-30,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-01,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-02,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-03,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-04,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-05,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-06,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-07,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-08,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-09,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-10,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-11,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-12,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-13,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-14,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-15,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-16,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-17,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-18,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-19,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-20,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-21,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-22,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-23,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-24,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-25,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-26,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-27,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-28,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-29,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-30,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-31,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-01,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-02,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-03,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-04,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-05,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-06,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-07,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-08,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-09,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-10,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-13,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-14,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-15,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-16,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-17,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-18,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-19,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-20,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-21,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-22,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-23,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-24,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-25,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-26,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-27,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-28,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-29,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-30,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-01,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-02,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-03,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-04,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-05,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-06,snapshot,,2.0,6.0,0.2
-alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-07,price_drop,verified,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-08-04,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-20,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-21,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-22,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-23,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-24,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-25,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-26,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-27,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-28,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-29,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-09-30,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-01,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-02,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-03,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-04,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-05,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-06,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-07,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-08,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-09,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-10,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-11,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-12,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-13,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-14,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-15,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-16,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-17,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-18,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-19,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-20,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-21,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-22,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-23,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-24,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-25,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-26,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-27,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-28,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-29,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-30,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-10-31,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-01,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-02,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-03,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-04,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-05,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-06,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-07,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-08,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-09,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-10,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-13,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-14,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-15,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-16,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-17,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-18,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-19,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-20,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-21,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-22,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-23,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-24,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-25,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-26,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-27,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-28,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-29,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-11-30,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-01,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-02,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-03,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-04,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-05,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-06,snapshot,,2.0,6.0,0.17
+alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-07,reverify,verified,2.0,6.0,0.17
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-08,snapshot,,2.0,6.0,0.17
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-09,snapshot,,2.0,6.0,0.17
 alibaba-qwen3-8-max,Qwen3.8-Max,Alibaba,2026-12-10,snapshot,,2.0,6.0,0.17
@@ -5836,85 +5836,179 @@ deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-26,snapshot,,0.0
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-27,snapshot,,0.09,0.18,0.018
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-28,snapshot,,0.09,0.18,0.018
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-29,snapshot,,0.09,0.18,0.018
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-30,price_drop,verified,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-01,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-02,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-03,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-04,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-05,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-06,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-07,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-08,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-09,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-10,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-11,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-12,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-13,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-14,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-15,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-16,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-17,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-18,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-19,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-20,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-21,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-22,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-23,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-24,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-25,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-26,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-27,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-28,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-29,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-30,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-31,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-01,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-02,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-03,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-04,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-05,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-06,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-07,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-08,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-09,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-10,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-13,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-14,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-15,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-16,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-17,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-18,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-19,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-20,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-21,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-22,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-23,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-24,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-25,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-26,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-27,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-28,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-29,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-30,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-01,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-02,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-03,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-04,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-05,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-06,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-07,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-08,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-09,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-10,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-11,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-12,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-13,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-14,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-15,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-16,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-17,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-18,snapshot,,0.06,0.18,0.015
-deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-19,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-09-30,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-01,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-02,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-03,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-04,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-05,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-06,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-07,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-08,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-09,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-10,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-11,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-12,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-13,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-14,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-15,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-16,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-17,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-18,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-19,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-20,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-21,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-22,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-23,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-24,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-25,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-26,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-27,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-28,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-29,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-30,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-10-31,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-01,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-02,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-03,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-04,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-05,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-06,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-07,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-08,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-09,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-10,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-13,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-14,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-15,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-16,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-17,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-18,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-19,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-20,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-21,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-22,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-23,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-24,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-25,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-26,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-27,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-28,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-29,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-11-30,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-01,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-02,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-03,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-04,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-05,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-06,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-07,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-08,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-09,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-10,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-11,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-12,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-13,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-14,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-15,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-16,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-17,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-18,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-12-19,snapshot,,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-08-01,new_model,verified,0.09,0.18,0.018
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-08-12,price_drop,verified,0.08,0.18,0.016
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-08-14,reverify,verified,0.08,0.18,0.016
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-08-15,snapshot,,0.08,0.18,0.016
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-12,price_drop,verified,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-20,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-21,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-22,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-23,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-24,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-25,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-26,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-27,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-28,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-29,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-09-30,reverify,verified,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-01,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-02,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-03,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-04,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-05,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-06,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-07,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-08,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-09,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-10,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-11,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-12,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-13,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-14,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-15,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-16,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-17,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-18,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-19,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-20,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-21,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-22,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-23,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-24,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-25,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-26,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-27,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-28,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-29,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-30,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-10-31,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-01,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-02,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-03,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-04,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-05,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-06,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-07,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-08,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-09,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-10,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-13,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-14,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-15,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-16,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-17,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-18,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-19,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-20,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-21,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-22,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-23,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-24,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-25,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-26,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-27,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-28,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-29,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-11-30,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-01,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-02,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-03,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-04,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-05,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-06,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-07,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-08,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-09,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-10,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-11,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-12,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-13,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-14,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-15,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-16,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-17,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-18,snapshot,,0.06,0.18,0.015
+deepinfra-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepInfra,2026-12-19,snapshot,verified,0.06,0.18,0.015
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-08-14,new_model,verified,1.3,2.6,
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-08-15,snapshot,,1.3,2.6,0.1
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-09-20,snapshot,,1.3,2.6,0.1
@@ -22311,99 +22405,190 @@ thinking-machines-inkling-small,Inkling Small,Thinking Machines,2026-12-19,snaps
 together-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,Together,2026-12-19,new_model,verified,0.24,0.96,0.0048
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-06-25,baseline,,1.74,3.48,0.2
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-06-29,snapshot,,1.74,3.48,0.2
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-08-17,price_change,verified,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-05,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-06,reverify,verified,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-07,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-20,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-21,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-22,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-23,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-24,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-25,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-26,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-27,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-28,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-29,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-30,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-01,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-02,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-03,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-04,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-05,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-06,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-07,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-08,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-09,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-10,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-11,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-12,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-13,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-14,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-15,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-16,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-17,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-18,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-19,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-20,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-21,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-22,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-23,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-24,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-25,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-26,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-27,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-28,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-29,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-30,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-31,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-01,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-02,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-03,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-04,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-05,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-06,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-07,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-08,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-09,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-10,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-13,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-14,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-15,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-16,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-17,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-18,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-19,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-20,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-21,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-22,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-23,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-24,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-25,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-26,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-27,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-28,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-29,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-30,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-01,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-02,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-03,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-04,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-05,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-06,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-07,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-08,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-09,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-10,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-11,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-12,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-13,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-14,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-15,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-16,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-17,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-18,snapshot,,1.32,3.96,0.13
-together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-19,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-08-17,reverify,verified,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-05,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-20,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-21,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-22,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-23,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-24,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-25,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-26,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-27,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-28,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-29,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-30,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-01,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-02,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-03,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-04,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-05,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-06,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-07,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-08,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-09,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-10,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-11,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-12,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-13,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-14,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-15,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-16,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-17,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-18,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-19,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-20,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-21,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-22,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-23,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-24,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-25,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-26,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-27,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-28,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-29,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-30,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-10-31,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-01,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-02,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-03,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-04,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-05,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-06,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-07,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-08,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-09,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-10,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-13,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-14,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-15,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-16,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-17,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-18,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-19,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-20,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-21,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-22,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-23,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-24,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-25,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-26,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-27,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-28,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-29,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-11-30,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-01,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-02,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-03,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-04,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-05,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-06,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-07,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-08,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-09,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-10,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-11,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-12,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-13,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-14,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-15,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-16,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-17,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-18,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-19,snapshot,,1.74,3.48,0.2
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-08-17,new_model,verified,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-05,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-06,reverify,verified,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-07,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-20,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-21,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-22,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-23,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-24,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-25,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-26,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-27,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-28,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-29,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-09-30,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-01,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-02,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-03,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-04,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-05,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-06,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-07,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-08,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-09,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-10,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-11,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-12,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-13,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-14,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-15,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-16,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-17,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-18,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-19,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-20,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-21,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-22,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-23,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-24,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-25,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-26,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-27,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-28,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-29,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-30,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-10-31,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-01,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-02,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-03,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-04,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-05,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-06,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-07,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-08,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-09,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-10,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-13,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-14,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-15,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-16,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-17,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-18,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-19,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-20,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-21,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-22,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-23,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-24,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-25,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-26,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-27,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-28,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-29,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-11-30,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-01,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-02,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-03,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-04,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-05,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-06,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-07,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-08,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-09,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-10,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-11,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-12,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-13,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-14,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-15,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-16,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-17,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-18,snapshot,,1.32,3.96,0.13
+together-deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,Together,2026-12-19,snapshot,,1.32,3.96,0.13
 together-elorian-glimpse,Glimpse,Together,2026-12-19,new_model,verified,0.6,3.0,0.06
 together-gemma-4-31b-pearl,Gemma-4-31B-it-Pearl,Together,2026-06-25,baseline,,0.28,0.86,
 together-gemma-4-31b-pearl,Gemma-4-31B-it-Pearl,Together,2026-06-29,snapshot,,0.28,0.86,
@@ -24162,14 +24347,14 @@ upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-01,snapshot,,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-02,snapshot,,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-03,snapshot,,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-04,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-05,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-06,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-07,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-08,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-09,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-10,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-11,snapshot,,0.05,0.2,0.005
-upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-12,snapshot,,0.05,0.2,0.005
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-05,price_drop,verified,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-06,snapshot,,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-07,snapshot,,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-08,snapshot,,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-09,snapshot,,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-10,snapshot,,0.03,0.12,0.003
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-11,price_increase,verified,0.05,0.2,0.005
+upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-12,reverify,verified,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-13,snapshot,,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-14,snapshot,,0.05,0.2,0.005
 upstage-solar-mini4,Solar Mini 4,Upstage,2026-10-15,snapshot,,0.05,0.2,0.005
@@ -24327,32 +24512,32 @@ upstage-solar-pro-3,Solar Pro 3,Upstage,2026-12-16,snapshot,,0.15,0.6,0.015
 upstage-solar-pro-3,Solar Pro 3,Upstage,2026-12-17,snapshot,,0.15,0.6,0.015
 upstage-solar-pro-3,Solar Pro 3,Upstage,2026-12-18,snapshot,,0.15,0.6,0.015
 upstage-solar-pro-3,Solar Pro 3,Upstage,2026-12-19,snapshot,,0.15,0.6,0.015
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-08-11,new_model,verified,0.03,0.12,
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-08-12,snapshot,,0.03,0.12,0.006
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-10,snapshot,,0.03,0.12,0.006
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-11,price_increase,verified,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-12,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-20,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-21,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-22,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-23,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-24,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-25,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-26,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-27,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-28,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-29,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-30,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-01,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-02,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-03,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-04,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-05,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-06,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-07,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-08,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-09,snapshot,,0.09,0.36,0.018
-upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-10,price_increase,verified,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-08-11,new_model,verified,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-08-12,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-10,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-11,reverify,verified,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-12,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-20,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-21,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-22,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-23,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-24,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-25,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-26,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-27,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-28,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-29,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-09-30,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-01,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-02,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-03,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-04,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-05,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-06,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-07,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-08,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-09,snapshot,,0.3,1.2,0.06
+upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-10,reverify,verified,0.3,1.2,0.06
 upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-11,snapshot,,0.3,1.2,0.06
 upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-12,snapshot,,0.3,1.2,0.06
 upstage-solar-pro-4,Solar Pro 4,Upstage,2026-10-13,snapshot,,0.3,1.2,0.06

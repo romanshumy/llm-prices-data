@@ -18,6 +18,7 @@ links back to the provider's official pricing page on the site.
 - **Qwen3.8-Max** (Fireworks) launched — $2.0 in / $6.0 out per 1M tokens
 - **MiniMax-M4** (Fireworks) launched — $0.8 in / $3.1 out per 1M tokens
 - **MiniMax-M3.1-Flash** (Fireworks) launched — $0.15 in / $0.6 out per 1M tokens
+- **DeepSeek V4 Pro 0813** (Together) launched — $1.32 in / $3.96 out per 1M tokens
 - **Kimi K3.1 Pro** (Together) launched — $2.0 in / $10.0 out per 1M tokens
 - **Kimi K3** (Together) launched — $3.0 in / $15.0 out per 1M tokens
 - **Inkling 2 Small** (Together) launched — $0.3 in / $1.0 out per 1M tokens
@@ -27,6 +28,7 @@ links back to the provider's official pricing page on the site.
 - **Step 5** (Together) launched — $1.0 in / $2.7 out per 1M tokens
 - **GLM-5.3-Flash** (Together) launched — $0.15 in / $0.5 out per 1M tokens
 - **Glimpse** (Together) launched — $0.6 in / $3.0 out per 1M tokens
+- **DeepSeek V4 Flash 0731** (DeepInfra) launched — $0.06 in / $0.18 out per 1M tokens
 - **DeepSeek V4.1 Flash 1214** (DeepInfra) launched — $0.2 in / $0.6 out per 1M tokens
 - **Kimi K3.1 Pro** (DeepInfra) launched — $2.0 in / $10.0 out per 1M tokens
 - **Kimi K3** (DeepInfra) launched — $2.85 in / $14.25 out per 1M tokens
@@ -84,7 +86,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-12-07
 
-- **Qwen3.8-Max** price change — cached input $0.20 → $0.17 per 1M tokens
 - **Muse Spark Open** (Fireworks) launched — $1.25 in / $4.25 out per 1M tokens
 - **Decision Model** (Alibaba) launched — $0.042 in / $0.0 out per 1M tokens
 - **Muse Spark Open** (Together) launched — $1.25 in / $4.25 out per 1M tokens
@@ -259,7 +260,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-10-10
 
-- **Solar Pro 4** price change — input $0.09 → $0.30, output $0.36 → $1.20, cached input $0.018 → $0.06 per 1M tokens
 - **Reka Flash 3** (Reka) launched — $0.1 in / $0.2 out per 1M tokens
 
 ## 2026-10-08
@@ -288,7 +288,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-09-30
 
-- **DeepSeek V4 Flash** price change — input $0.09 → $0.06, cached input $0.018 → $0.015 per 1M tokens
 - **GPT-6.1 Sol** (OpenAI) launched — $2.0 in / $10.0 out per 1M tokens
 
 ## 2026-09-29
@@ -335,7 +334,6 @@ links back to the provider's official pricing page on the site.
 ## 2026-09-11
 
 - **Qwen3.7-Max** price change — input $1.25 → $2.00, output $3.75 → $6.00, cached input $0.13 → $0.25 per 1M tokens
-- **Solar Pro 4** price change — input $0.03 → $0.09, output $0.12 → $0.36, cached input $0.006 → $0.018 per 1M tokens
 - **Mercury Edit 2** (Inception) launched — $0.25 in / $0.75 out per 1M tokens
 - **Fugu Max v1.0** (Sakana AI) launched — $2.0 in / $6.0 out per 1M tokens
 
