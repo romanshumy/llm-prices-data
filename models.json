@@ -5120,7 +5120,7 @@
     "open_source": true,
     "parameters": "24B",
     "description": "Speech-to-text and audio understanding model. $0.10/$0.30 per 1M tokens.",
-    "pricing_url": "https://mistral.ai/pricing/api/",
+    "pricing_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
     "tags": [
       "budget",
       "audio",
