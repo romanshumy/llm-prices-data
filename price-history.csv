@@ -4992,6 +4992,9 @@ baidu-ernie-light-dt-1-0,ERNIE-Light-DT-1.0,Baidu,2026-12-16,snapshot,,1.13,3.94
 baidu-ernie-light-dt-1-0,ERNIE-Light-DT-1.0,Baidu,2026-12-17,snapshot,,1.13,3.94,0.113
 baidu-ernie-light-dt-1-0,ERNIE-Light-DT-1.0,Baidu,2026-12-18,snapshot,,1.13,3.94,0.113
 baidu-ernie-light-dt-1-0,ERNIE-Light-DT-1.0,Baidu,2026-12-19,snapshot,,1.13,3.94,0.113
+cerebras-gpt-oss-120b,GPT-OSS 120B,Cerebras,2026-12-19,new_model,verified,0.35,0.75,
+cerebras-inkling-2-small,Inkling 2 Small,Cerebras,2026-12-19,new_model,verified,0.19,1.5,
+cerebras-qwen3-8-27b,Qwen3.8-27B,Cerebras,2026-12-19,new_model,verified,0.99,1.49,
 cloudflare-clairic,Clairic,Cloudflare,2026-10-21,new_model,verified,0.1,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-10-22,snapshot,,0.1,0.0,
 cloudflare-clairic,Clairic,Cloudflare,2026-10-23,snapshot,,0.1,0.0,
@@ -21124,6 +21127,9 @@ sakana-namazu,Sakana Namazu,Sakana AI,2026-12-16,snapshot,,1.9,6.0,0.3
 sakana-namazu,Sakana Namazu,Sakana AI,2026-12-17,snapshot,,1.9,6.0,0.3
 sakana-namazu,Sakana Namazu,Sakana AI,2026-12-18,snapshot,,1.9,6.0,0.3
 sakana-namazu,Sakana Namazu,Sakana AI,2026-12-19,snapshot,,1.9,6.0,0.3
+sambanova-glm-5-3,GLM-5.3,SambaNova,2026-12-19,new_model,verified,2.8,8.8,0.14
+sambanova-gpt-oss-120b,GPT-OSS 120B,SambaNova,2026-12-19,new_model,verified,0.22,0.59,
+sambanova-minimax-m3-1-flash,MiniMax-M3.1-Flash,SambaNova,2026-12-19,new_model,verified,0.3,1.2,0.03
 scaledown-classify,Classify,ScaleDown,2026-10-20,new_model,verified,0.05,0.0,
 scaledown-classify,Classify,ScaleDown,2026-10-21,snapshot,,0.05,0.0,
 scaledown-classify,Classify,ScaleDown,2026-10-22,snapshot,,0.05,0.0,

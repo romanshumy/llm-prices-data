@@ -51,6 +51,12 @@ did not re-price. It is listed here for the record, not as a market move.
 - **Llama 3.1 8B Instruct Turbo** (DeepInfra) launched — $0.02 in / $0.04 out per 1M tokens
 - **NVIDIA Nemotron 3 Ultra** (DeepInfra) launched — $0.5 in / $2.2 out per 1M tokens
 - **Mistral Small 3.2 24B Instruct 2506** (DeepInfra) launched — $0.075 in / $0.2 out per 1M tokens
+- **GPT-OSS 120B** (SambaNova) launched — $0.22 in / $0.59 out per 1M tokens
+- **GLM-5.3** (SambaNova) launched — $2.8 in / $8.8 out per 1M tokens
+- **MiniMax-M3.1-Flash** (SambaNova) launched — $0.3 in / $1.2 out per 1M tokens
+- **GPT-OSS 120B** (Cerebras) launched — $0.35 in / $0.75 out per 1M tokens
+- **Qwen3.8-27B** (Cerebras) launched — $0.99 in / $1.49 out per 1M tokens
+- **Inkling 2 Small** (Cerebras) launched — $0.19 in / $1.5 out per 1M tokens
 
 ## 2026-12-18
 

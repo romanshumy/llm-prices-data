@@ -258215,5 +258215,131 @@
         "sha": "2d1e4743ad"
       }
     ]
+  },
+  "sambanova-gpt-oss-120b": {
+    "model": "GPT-OSS 120B",
+    "provider": "SambaNova",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.22,
+        "output_per_mtok": 0.59,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.sambanova.ai/plans/pricing",
+        "captured_at": "2026-12-19T18:40:52Z",
+        "snapshot": "data/evidence/sambanova-gpt-oss-120b/2026-12-19.txt",
+        "sha": "08b3c5e52b"
+      }
+    ]
+  },
+  "sambanova-glm-5-3": {
+    "model": "GLM-5.3",
+    "provider": "SambaNova",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.8,
+        "output_per_mtok": 8.8,
+        "cached_input_per_mtok": 0.14,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.sambanova.ai/plans/pricing",
+        "captured_at": "2026-12-19T18:40:52Z",
+        "snapshot": "data/evidence/sambanova-glm-5-3/2026-12-19.txt",
+        "sha": "08b3c5e52b"
+      }
+    ]
+  },
+  "sambanova-minimax-m3-1-flash": {
+    "model": "MiniMax-M3.1-Flash",
+    "provider": "SambaNova",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.sambanova.ai/plans/pricing",
+        "captured_at": "2026-12-19T18:40:52Z",
+        "snapshot": "data/evidence/sambanova-minimax-m3-1-flash/2026-12-19.txt",
+        "sha": "08b3c5e52b"
+      }
+    ]
+  },
+  "cerebras-gpt-oss-120b": {
+    "model": "GPT-OSS 120B",
+    "provider": "Cerebras",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.35,
+        "output_per_mtok": 0.75,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.cerebras.ai/pricing",
+        "captured_at": "2026-12-19T18:34:22Z",
+        "snapshot": "data/evidence/cerebras-gpt-oss-120b/2026-12-19.txt",
+        "sha": "04c5a35ea4"
+      }
+    ]
+  },
+  "cerebras-qwen3-8-27b": {
+    "model": "Qwen3.8-27B",
+    "provider": "Cerebras",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.99,
+        "output_per_mtok": 1.49,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.cerebras.ai/pricing",
+        "captured_at": "2026-12-19T18:34:23Z",
+        "snapshot": "data/evidence/cerebras-qwen3-8-27b/2026-12-19.txt",
+        "sha": "04c5a35ea4"
+      }
+    ]
+  },
+  "cerebras-inkling-2-small": {
+    "model": "Inkling 2 Small",
+    "provider": "Cerebras",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.19,
+        "output_per_mtok": 1.5,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.cerebras.ai/pricing",
+        "captured_at": "2026-12-19T18:34:23Z",
+        "snapshot": "data/evidence/cerebras-inkling-2-small/2026-12-19.txt",
+        "sha": "04c5a35ea4"
+      }
+    ]
   }
 }

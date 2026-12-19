@@ -12735,5 +12735,201 @@
     "promo": false,
     "status_verified": "2026-12-07",
     "status_source": "https://elorian.ai/blog/introducing-glimpse"
+  },
+  {
+    "id": "sambanova-gpt-oss-120b",
+    "provider": "SambaNova",
+    "model": "GPT-OSS 120B",
+    "category": "budget",
+    "input_per_mtok": 0.22,
+    "output_per_mtok": 0.59,
+    "cached_input_per_mtok": null,
+    "context_window": 131072,
+    "modality": [
+      "text"
+    ],
+    "released": "2025-08-05",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "120B",
+    "description": "OpenAI's open-weights GPT-OSS 120B on SambaNova Cloud, served on SambaNova's own RDU hardware. $0.22/$0.59 per 1M tokens.",
+    "price_note": "SambaNova Cloud's pricing page prints gpt-oss-120b at $0.22 input / $0.59 output per 1M tokens, with no cached-input rate (read 2026-12-19).",
+    "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
+    "tags": [
+      "budget",
+      "open-weights"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://openai.com/index/introducing-gpt-oss/",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+  },
+  {
+    "id": "sambanova-glm-5-3",
+    "provider": "SambaNova",
+    "model": "GLM-5.3",
+    "category": "flagship",
+    "input_per_mtok": 2.8,
+    "output_per_mtok": 8.8,
+    "cached_input_per_mtok": 0.14,
+    "context_window": 1000000,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-08-14",
+    "status": "Current",
+    "open_source": true,
+    "parameters": null,
+    "description": "Z.AI's GLM-5.3 on SambaNova Cloud, served on SambaNova's own RDU hardware. $2.80/$8.80 per 1M tokens; cached input $0.14.",
+    "price_note": "SambaNova Cloud's pricing page prints GLM-5.3 at $2.80 input / $0.14 cached input / $8.80 output per 1M tokens (read 2026-12-19). That is twice Z.AI's own $1.40 / $4.40.",
+    "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
+    "tags": [
+      "open-weights",
+      "flagship",
+      "caching"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://z.ai/blog/glm-5.3",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+  },
+  {
+    "id": "sambanova-minimax-m3-1-flash",
+    "provider": "SambaNova",
+    "model": "MiniMax-M3.1-Flash",
+    "category": "budget",
+    "input_per_mtok": 0.3,
+    "output_per_mtok": 1.2,
+    "cached_input_per_mtok": 0.03,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-10-19",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "MiniMax's MiniMax-M3.1-Flash on SambaNova Cloud, served on SambaNova's own RDU hardware. $0.30/$1.20 per 1M tokens; cached input $0.03.",
+    "price_note": "SambaNova Cloud's pricing page prints MiniMax-M3.1-Flash at $0.30 input / $0.03 cached input / $1.20 output per 1M tokens (read 2026-12-19). That is twice MiniMax's own $0.15 / $0.60.",
+    "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
+    "tags": [
+      "budget",
+      "caching",
+      "multimodal",
+      "long-context"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://www.minimax.io/blog/minimax-m31f",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+  },
+  {
+    "id": "cerebras-gpt-oss-120b",
+    "provider": "Cerebras",
+    "model": "GPT-OSS 120B",
+    "category": "fast",
+    "input_per_mtok": 0.35,
+    "output_per_mtok": 0.75,
+    "cached_input_per_mtok": null,
+    "context_window": 131072,
+    "modality": [
+      "text"
+    ],
+    "released": "2025-08-05",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "120B",
+    "description": "OpenAI's open-weights GPT-OSS 120B on Cerebras's wafer-scale hardware. $0.35/$0.75 per 1M tokens; Cerebras quotes about 3,000 tokens/sec.",
+    "price_note": "Cerebras's pricing page prints GPT OSS 120B at $0.35 input / $0.75 output per 1M tokens on its self-serve pay-as-you-go Developer tier, which it labels for development rather than production use; Enterprise pricing is by quote (read 2026-12-19).",
+    "pricing_url": "https://www.cerebras.ai/pricing",
+    "tags": [
+      "fast",
+      "open-weights",
+      "speed"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://openai.com/index/introducing-gpt-oss/",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://www.cerebras.ai/pricing"
+  },
+  {
+    "id": "cerebras-qwen3-8-27b",
+    "provider": "Cerebras",
+    "model": "Qwen3.8-27B",
+    "category": "fast",
+    "input_per_mtok": 0.99,
+    "output_per_mtok": 1.49,
+    "cached_input_per_mtok": null,
+    "context_window": 131072,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-08-14",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "27B",
+    "description": "Alibaba's open-weights Qwen3.8-27B on Cerebras's wafer-scale hardware. $0.99/$1.49 per 1M tokens; Cerebras quotes about 1,850 tokens/sec.",
+    "price_note": "Cerebras's pricing page prints Qwen 3.8 27B at $0.99 input / $1.49 output per 1M tokens on its self-serve pay-as-you-go Developer tier, which it labels for development rather than production use; Enterprise pricing is by quote (read 2026-12-19).",
+    "pricing_url": "https://www.cerebras.ai/pricing",
+    "tags": [
+      "fast",
+      "open-weights",
+      "speed"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://openrouter.ai/qwen/qwen3.8-27b",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://www.cerebras.ai/pricing"
+  },
+  {
+    "id": "cerebras-inkling-2-small",
+    "provider": "Cerebras",
+    "model": "Inkling 2 Small",
+    "category": "fast",
+    "input_per_mtok": 0.19,
+    "output_per_mtok": 1.5,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-11-05",
+    "status": "Preview",
+    "open_source": true,
+    "parameters": "594B total / 17B active",
+    "description": "Thinking Machines' Inkling 2 Small on Cerebras's wafer-scale hardware, as a preview. $0.19/$1.50 per 1M tokens; Cerebras quotes about 2,000 tokens/sec.",
+    "price_note": "Cerebras's pricing page prints Inkling 2 Small at $0.19 input / $1.50 output per 1M tokens on its self-serve pay-as-you-go Developer tier, and says it is available for evaluation on Cerebras until January 13, 2027. Cerebras's model catalog lists it as a preview (read 2026-12-19).",
+    "pricing_url": "https://www.cerebras.ai/pricing",
+    "tags": [
+      "fast",
+      "open-weights",
+      "moe",
+      "speed"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-19",
+    "released_source": "https://thinkingmachines.ai/news/inkling-2-small/",
+    "released_verified": "2026-12-19",
+    "status_verified": "2026-12-19",
+    "status_source": "https://www.cerebras.ai/pricing"
   }
 ]

@@ -464,5 +464,27 @@
     "url": "https://elorian.ai/",
     "pricing_url": "https://elorian.ai/blog/introducing-glimpse",
     "logo_color": "#3b6e5a"
+  },
+  {
+    "id": "sambanova",
+    "name": "SambaNova",
+    "type": "hosting",
+    "description": "Inference cloud running open-weight models (GPT-OSS, GLM, MiniMax, Gemma) on SambaNova's own RDU chips, at pay-per-token rates.",
+    "url": "https://sambanova.ai/",
+    "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
+    "affiliate_url": "https://cloud.sambanova.ai/",
+    "logo_color": "#ee7624",
+    "founded": 2017
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "type": "hosting",
+    "description": "Inference cloud running open-weight models on Cerebras's own wafer-scale chips, built for speed (thousands of tokens/sec). Self-serve pay-per-token Developer tier; Enterprise by quote.",
+    "url": "https://www.cerebras.ai/",
+    "pricing_url": "https://www.cerebras.ai/pricing",
+    "affiliate_url": "https://cloud.cerebras.ai/",
+    "logo_color": "#f15a29",
+    "founded": 2016
   }
 ]
