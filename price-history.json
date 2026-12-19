@@ -3357,30 +3357,45 @@
     "history": [
       {
         "date": "2026-06-25",
-        "input_per_mtok": 0.115,
-        "output_per_mtok": 0.46,
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.115,
+          "output_per_mtok": 0.46
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-06-29",
-        "input_per_mtok": 0.115,
-        "output_per_mtok": 0.46,
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.115,
+          "output_per_mtok": 0.46
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-07-27",
-        "input_per_mtok": 0.115,
-        "output_per_mtok": 0.46,
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.115,
+          "output_per_mtok": 0.46
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-07-28",
@@ -3388,7 +3403,7 @@
         "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -3396,13 +3411,8 @@
         "captured_at": "2026-07-28T09:26:03Z",
         "snapshot": "data/evidence/alibaba-qwen-flash/2026-07-28.txt",
         "sha": "ecb82789b6",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-28",
-        "corrected_from": {
-          "input_per_mtok": 0.115,
-          "output_per_mtok": 0.46
-        },
-        "note": "Published $0.115/$0.46 matched no qwen-flash price in any Alibaba region or tier. Alibaba Model Studio lists qwen-flash International (Singapore) at $0.05 in / $0.40 out for the 0<Token≤256K tier (256K–1M tier bills $0.25/$2.00). Data correction, not a market move: Alibaba did not cut this price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Root cause: all 6 Alibaba rows cited /model-studio/models, a page carrying no prices, so the row could never be re-verified."
+        "note": "Published $0.115/$0.46 matched no qwen-flash price in any Alibaba region or tier. Alibaba Model Studio lists qwen-flash International (Singapore) at $0.05 in / $0.40 out for the 0<Token≤256K tier (256K–1M tier bills $0.25/$2.00). Data correction, not a market move: Alibaba did not cut this price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Root cause: all 6 Alibaba rows cited /model-studio/models, a page carrying no prices, so the row could never be re-verified.",
+        "redated_to": "2026-06-25"
       },
       {
         "date": "2026-07-29",
@@ -19474,30 +19484,45 @@
     "history": [
       {
         "date": "2026-06-25",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.0,
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 10.0,
         "cached_input_per_mtok": null,
         "context_window": 256000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.0,
+          "output_per_mtok": 2.0
+        },
+        "restated_for": "2026-07-04"
       },
       {
         "date": "2026-06-29",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.0,
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 10.0,
         "cached_input_per_mtok": null,
         "context_window": 256000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.0,
+          "output_per_mtok": 2.0
+        },
+        "restated_for": "2026-07-04"
       },
       {
         "date": "2026-07-03",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.0,
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 10.0,
         "cached_input_per_mtok": null,
         "context_window": 256000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.0,
+          "output_per_mtok": 2.0
+        },
+        "restated_for": "2026-07-04"
       },
       {
         "date": "2026-07-04",
@@ -19505,21 +19530,16 @@
         "output_per_mtok": 10.0,
         "cached_input_per_mtok": null,
         "context_window": 256000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-04",
-        "corrected_from": {
-          "input_per_mtok": 1.0,
-          "output_per_mtok": 2.0
-        },
         "note": "2026-06-25 hand baseline copied Cohere's legacy 'Command' FAQ row ($1/$2) onto Command A; the Cohere API surface lists $2.50/$10 (verified against LiteLLM current 2026-07-04; Vercel AI Gateway pass-through matches). Data correction, not a market move; supersedes the wrong baseline and carried-forward span.",
         "source": "litellm-current",
         "confidence": "unproven",
         "evidence_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
         "captured_at": "2026-07-04T22:13:52Z",
         "snapshot": "data/evidence/cohere-command-a/2026-07-04.txt",
-        "sha": "6516772d41"
+        "sha": "6516772d41",
+        "redated_to": "2026-06-25"
       },
       {
         "date": "2026-07-05",
@@ -42840,7 +42860,7 @@
         "output_per_mtok": 0.6,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -42848,13 +42868,9 @@
         "captured_at": "2026-07-04T15:49:20Z",
         "snapshot": "data/evidence/groq-gpt-oss-120b/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -43774,7 +43790,7 @@
         "output_per_mtok": 0.3,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -43782,13 +43798,9 @@
         "captured_at": "2026-07-04T15:49:22Z",
         "snapshot": "data/evidence/groq-gpt-oss-20b/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -44708,7 +44720,7 @@
         "output_per_mtok": 0.08,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -44716,13 +44728,9 @@
         "captured_at": "2026-07-04T15:49:25Z",
         "snapshot": "data/evidence/groq-llama-3-1-8b-instant/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -45609,7 +45617,7 @@
         "output_per_mtok": 0.79,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -45617,13 +45625,9 @@
         "captured_at": "2026-07-04T15:49:27Z",
         "snapshot": "data/evidence/groq-llama-3-3-70b-versatile/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -46510,7 +46514,7 @@
         "output_per_mtok": 0.34,
         "cached_input_per_mtok": null,
         "context_window": 10000000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -46518,13 +46522,9 @@
         "captured_at": "2026-07-04T15:49:30Z",
         "snapshot": "data/evidence/groq-llama-4-scout/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -47387,7 +47387,7 @@
         "output_per_mtok": 3.0,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -47395,13 +47395,9 @@
         "captured_at": "2026-07-04T15:49:33Z",
         "snapshot": "data/evidence/groq-qwen-3-6-27b/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "Same 2026-06-25 unsourced $1.00 placeholder cluster. Qwen 3.6 27B entered our dataset ON 2026-06-25 (its first-ever point was the placeholder), so there is NO pre-artifact verified value. The span is reconstructed to the first VERIFIED price ($3.00, 2026-07-04, assumed stable across the ~9-day gap) rather than fabricating a +200% move off the placeholder. Disclosed assumption; the current live price is unaffected."
+        "note": "Same 2026-06-25 unsourced $1.00 placeholder cluster. Qwen 3.6 27B entered our dataset ON 2026-06-25 (its first-ever point was the placeholder), so there is NO pre-artifact verified value. The span is reconstructed to the first VERIFIED price ($3.00, 2026-07-04, assumed stable across the ~9-day gap) rather than fabricating a +200% move off the placeholder. Disclosed assumption; the current live price is unaffected.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -48288,7 +48284,7 @@
         "output_per_mtok": 0.59,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -48296,13 +48292,9 @@
         "captured_at": "2026-07-04T15:49:35Z",
         "snapshot": "data/evidence/groq-qwen3-32b/2026-07-04.txt",
         "sha": "2edf4f7dbe",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-03",
-        "corrected_from": {
-          "output_per_mtok": 1.0
-        },
         "correction_ref": "MOD-387",
-        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span."
+        "note": "A 2026-06-25 scrape wrote an unsourced output_per_mtok=$1.00 placeholder into all 7 tracked Groq models at once and held it across six snapshots until a verified scrape reverted it on 2026-07-04. The identical $1.00 across a whole provider, with no `source` field, is a scrape/parse fallback, not a market move (it manufactured 12 phantom price moves incl. a +707.7% on Llama 3.1 8B Instant). The true output price was unchanged across the span (verified equal on both sides of the gap). Data correction: the phantom span is flattened to the true value; this boundary point is relabeled from a price-move event to `correction` and supersedes the placeholder span.",
+        "redated_to": "2026-07-04"
       },
       {
         "date": "2026-07-05",
@@ -49212,54 +49204,79 @@
     "history": [
       {
         "date": "2025-10-20",
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.25,
+        "input_per_mtok": 0.0636,
+        "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": null,
         "event": "backfill",
         "changes": [],
         "source": "litellm-archive",
         "confidence": "reconstructed",
-        "sha": "c9152003bd"
+        "sha": "c9152003bd",
+        "restated_from": {
+          "input_per_mtok": 0.06,
+          "output_per_mtok": 0.25
+        },
+        "restated_for": "2026-08-14"
       },
       {
         "date": "2026-06-23",
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.25,
+        "input_per_mtok": 0.0636,
+        "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": null,
         "event": "backfill",
         "changes": [],
         "source": "litellm-archive",
         "confidence": "reconstructed",
-        "sha": "80c5a84871"
+        "sha": "80c5a84871",
+        "restated_from": {
+          "input_per_mtok": 0.06,
+          "output_per_mtok": 0.25
+        },
+        "restated_for": "2026-08-14"
       },
       {
         "date": "2026-06-25",
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.25,
+        "input_per_mtok": 0.0636,
+        "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.06,
+          "output_per_mtok": 0.25
+        },
+        "restated_for": "2026-08-14"
       },
       {
         "date": "2026-06-29",
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.25,
+        "input_per_mtok": 0.0636,
+        "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.06,
+          "output_per_mtok": 0.25
+        },
+        "restated_for": "2026-08-14"
       },
       {
         "date": "2026-08-13",
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.25,
+        "input_per_mtok": 0.0636,
+        "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.06,
+          "output_per_mtok": 0.25
+        },
+        "restated_for": "2026-08-14"
       },
       {
         "date": "2026-08-14",
@@ -49267,7 +49284,7 @@
         "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "verified",
@@ -49275,14 +49292,9 @@
         "captured_at": "2026-08-14T14:45:00Z",
         "snapshot": "data/evidence/ibm-granite-4-h-small/2026-08-14.txt",
         "sha": "bccb48b3ac",
-        "supersedes_from": "2025-10-20",
-        "supersedes_to": "2026-08-14",
-        "corrected_from": {
-          "input_per_mtok": 0.06,
-          "output_per_mtok": 0.25
-        },
         "correction_ref": "MOD-708",
-        "note": "Published $0.06/$0.25 was never IBM's printed price: it traces to a 2025-10-20 litellm-archive backfill (confidence: reconstructed) and was never read off IBM. IBM's watsonx.ai rate card — this row's own pricing_url, and its own committed 2026-08-09 receipt — prints granite-4h-small at USD 0.0636 per 1M tokens input / USD 0.265 output, and printed the same on us-en on 2026-08-14. The 6% gap is IBM's own uniform uplift over round base rates, applied across the whole table (granite-8b-code-instruct USD 0.636, granite-guardian-3-8b USD 0.212, llama-3-3-70b USD 0.7526, mistral-small-3-1 USD 0.106/0.318) — not tax (the footnote excludes taxes and duties) and not country variance (us-en is identical). The sibling row ibm-granite-embedding-278m already publishes the uplifted USD 0.106 off this same table. IBM did not re-price: this is our number being corrected to the rate card, not a market move."
+        "note": "Published $0.06/$0.25 was never IBM's printed price: it traces to a 2025-10-20 litellm-archive backfill (confidence: reconstructed) and was never read off IBM. IBM's watsonx.ai rate card — this row's own pricing_url, and its own committed 2026-08-09 receipt — prints granite-4h-small at USD 0.0636 per 1M tokens input / USD 0.265 output, and printed the same on us-en on 2026-08-14. The 6% gap is IBM's own uniform uplift over round base rates, applied across the whole table (granite-8b-code-instruct USD 0.636, granite-guardian-3-8b USD 0.212, llama-3-3-70b USD 0.7526, mistral-small-3-1 USD 0.106/0.318) — not tax (the footnote excludes taxes and duties) and not country variance (us-en is identical). The sibling row ibm-granite-embedding-278m already publishes the uplifted USD 0.106 off this same table. IBM did not re-price: this is our number being corrected to the rate card, not a market move.",
+        "redated_to": "2025-10-20"
       },
       {
         "date": "2026-08-15",
@@ -50385,11 +50397,8 @@
         "output_per_mtok": 0.112,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
-        "corrected_from": {
-          "provider": "IBM"
-        },
         "correction_ref": "MOD-1655",
         "source": "verified",
         "confidence": "unproven",
@@ -50397,7 +50406,11 @@
         "captured_at": "2026-10-19T08:50:59Z",
         "snapshot": "data/evidence/cloudflare-granite-4-0-h-micro/2026-10-19.txt",
         "sha": "5a268be2a3",
-        "note": "Attribution correction, not a market move: $0.017/$0.112 is real but it is CLOUDFLARE's rate. Our 2026-10-19 receipt of the Workers AI model page for @cf/ibm-granite/granite-4.0-h-micro prints 'Unit Pricing $0.017 per M input tokens, $0.112 per M output tokens'. The row was published under provider IBM, but IBM's watsonx.ai rate card lists granite-4h-micro as \"Not available\" for pay-as-you-go per-token pricing and sells it only as hourly GPU hosting (read 2026-10-18 and 2026-10-19). The row was renamed from ibm-granite-4-0-h-micro and re-attributed to Cloudflare. Price values are unchanged across the span. Confidence is unproven because the page prints the price in a prose Model Info line rather than a table row tied to the SKU. The number itself is on the page."
+        "note": "Attribution correction, not a market move: $0.017/$0.112 is real but it is CLOUDFLARE's rate. Our 2026-10-19 receipt of the Workers AI model page for @cf/ibm-granite/granite-4.0-h-micro prints 'Unit Pricing $0.017 per M input tokens, $0.112 per M output tokens'. The row was published under provider IBM, but IBM's watsonx.ai rate card lists granite-4h-micro as \"Not available\" for pay-as-you-go per-token pricing and sells it only as hourly GPU hosting (read 2026-10-18 and 2026-10-19). The row was renamed from ibm-granite-4-0-h-micro and re-attributed to Cloudflare. Price values are unchanged across the span. Confidence is unproven because the page prints the price in a prose Model Info line rather than a table row tied to the SKU. The number itself is on the page.",
+        "corrected_from": {
+          "provider": "IBM"
+        },
+        "redated_to": "2026-10-19"
       },
       {
         "date": "2026-10-20",
@@ -68659,30 +68672,45 @@
       },
       {
         "date": "2026-06-25",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.1,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.15,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.1
+        },
+        "restated_for": "2026-09-11"
       },
       {
         "date": "2026-06-29",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.1,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.15,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.1
+        },
+        "restated_for": "2026-09-11"
       },
       {
         "date": "2026-09-10",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.1,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.15,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.1
+        },
+        "restated_for": "2026-09-11"
       },
       {
         "date": "2026-09-11",
@@ -68690,7 +68718,7 @@
         "output_per_mtok": 0.15,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -68698,14 +68726,9 @@
         "captured_at": "2026-09-11T10:34:03Z",
         "snapshot": "data/evidence/mistral-pixtral-12b/2026-09-11.txt",
         "sha": "00bdad54cd",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-09-11",
-        "corrected_from": {
-          "input_per_mtok": 0.1,
-          "output_per_mtok": 0.1
-        },
         "correction_ref": "MOD-1271",
-        "note": "Published $0.10/$0.10 was never a Mistral price: it entered at the 2026-06-25 hand baseline and carried forward for 78 days. Mistral's own pricing page lists Pixtral 12B (api endpoint pixtral-12b) at $0.15 in / $0.15 out under Open models in every archived capture read from 2025-05-25 through 2025-12-31 - the last capture before the SKU was retired from the Mistral API on 2025-12-31 still prints $0.15/$0.15, so $0.15/$0.15 is the archival last first-party rate. Corroborated three ways: LiteLLM's DATED mistral/pixtral-12b-2409 entry carries $0.15/$0.15 with deprecation_date 2025-12-31 == our retired_on; the Vercel AI Gateway pass-through (vercel_ai_gateway/mistral/pixtral-12b) carries $0.15/$0.15; and this row's own litellm-archive backfill points (2024-10-03 and 2026-06-23) both read $0.15/$0.15, i.e. the reference catalog never carried $0.10 either. Positive control on the same captures: the sibling Pixtral Large row reads $2/$6, exactly what we already publish. Data correction, not a market move - Mistral did not raise this price on 2026-09-11; the SKU has been retired since 2025-12-31. Supersedes the wrong baseline and carried-forward span."
+        "note": "Published $0.10/$0.10 was never a Mistral price: it entered at the 2026-06-25 hand baseline and carried forward for 78 days. Mistral's own pricing page lists Pixtral 12B (api endpoint pixtral-12b) at $0.15 in / $0.15 out under Open models in every archived capture read from 2025-05-25 through 2025-12-31 - the last capture before the SKU was retired from the Mistral API on 2025-12-31 still prints $0.15/$0.15, so $0.15/$0.15 is the archival last first-party rate. Corroborated three ways: LiteLLM's DATED mistral/pixtral-12b-2409 entry carries $0.15/$0.15 with deprecation_date 2025-12-31 == our retired_on; the Vercel AI Gateway pass-through (vercel_ai_gateway/mistral/pixtral-12b) carries $0.15/$0.15; and this row's own litellm-archive backfill points (2024-10-03 and 2026-06-23) both read $0.15/$0.15, i.e. the reference catalog never carried $0.10 either. Positive control on the same captures: the sibling Pixtral Large row reads $2/$6, exactly what we already publish. Data correction, not a market move - Mistral did not raise this price on 2026-09-11; the SKU has been retired since 2025-12-31. Supersedes the wrong baseline and carried-forward span.",
+        "redated_to": "2025-07-06"
       },
       {
         "date": "2026-09-12",
@@ -70375,29 +70398,41 @@
       {
         "date": "2026-06-25",
         "input_per_mtok": 0.1,
-        "output_per_mtok": 0.3,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "output_per_mtok": 0.3
+        },
+        "restated_for": "2026-08-31"
       },
       {
         "date": "2026-06-29",
         "input_per_mtok": 0.1,
-        "output_per_mtok": 0.3,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "output_per_mtok": 0.3
+        },
+        "restated_for": "2026-08-31"
       },
       {
         "date": "2026-08-30",
         "input_per_mtok": 0.1,
-        "output_per_mtok": 0.3,
+        "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "output_per_mtok": 0.3
+        },
+        "restated_for": "2026-08-31"
       },
       {
         "date": "2026-08-31",
@@ -70405,7 +70440,7 @@
         "output_per_mtok": 0.4,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -70413,13 +70448,9 @@
         "captured_at": "2026-08-31T14:21:21Z",
         "snapshot": "data/evidence/mistral-voxtral-small/2026-08-31.txt",
         "sha": "48b84435ff",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-08-31",
-        "corrected_from": {
-          "output_per_mtok": 0.3
-        },
         "correction_ref": "MOD-988",
-        "note": "Published $0.10/$0.30 was a 2026-06-25 hand baseline that was never checked against Mistral's API rate card. Mistral's card lists Voxtral Small (voxtral-small-latest) at Text Input $0.10 /M and Output $0.40 /M. Data correction, not a market move: Mistral did not raise this price on 2026-08-31, and we hold no evidence it ever charged $0.30 for output on its own API — $0.30 is what Amazon Bedrock charges for the same model. Supersedes the wrong baseline and its carried-forward span. Root cause: all 15 of our Mistral rows cited https://mistral.ai/pricing/, which is now Mistral's consumer-plan page; the API rate card moved to https://mistral.ai/pricing/api/, so this row's output price could never be re-verified against the page we cited."
+        "note": "Published $0.10/$0.30 was a 2026-06-25 hand baseline that was never checked against Mistral's API rate card. Mistral's card lists Voxtral Small (voxtral-small-latest) at Text Input $0.10 /M and Output $0.40 /M. Data correction, not a market move: Mistral did not raise this price on 2026-08-31, and we hold no evidence it ever charged $0.30 for output on its own API — $0.30 is what Amazon Bedrock charges for the same model. Supersedes the wrong baseline and its carried-forward span. Root cause: all 15 of our Mistral rows cited https://mistral.ai/pricing/, which is now Mistral's consumer-plan page; the API rate card moved to https://mistral.ai/pricing/api/, so this row's output price could never be re-verified against the page we cited.",
+        "redated_to": "2026-06-25"
       },
       {
         "date": "2026-09-01",
@@ -74676,18 +74707,19 @@
         "output_per_mtok": 1.2,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
-        "corrected_from": {
-          "provider": "NVIDIA"
-        },
         "correction_ref": "MOD-614b",
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://deepinfra.com/blog/nvidia-nemotron-api-pricing-guide-2026",
         "snapshot": "data/evidence/deepinfra-nvidia-nemotron-70b-instruct/2026-07-09.txt",
         "sha": "ac845fa533",
-        "note": "Attribution correction, not a market move: $1.20/$1.20 is real but it is DEEPINFRA's rate (our own 2026-07-09 receipt of DeepInfra's Nemotron pricing guide prints 'Llama-3.1-Nemotron-70B-Instruct 128K $1.20 $1.20'; api.deepinfra.com/models/list still carries it at $1.20/$1.20 with deprecated=2026-07-16). It was published under provider NVIDIA, which has never sold per-token access (build.nvidia.com 2026-08-08: Free Endpoint Deprecated, Partner Endpoint Not available, no price printed; the early 'MOD-2 confirmation' cited that same price-less page). Row re-attributed to DeepInfra and marked Retired (DeepInfra delisted ~2026-07-16). Price values unchanged across the span."
+        "note": "Attribution correction, not a market move: $1.20/$1.20 is real but it is DEEPINFRA's rate (our own 2026-07-09 receipt of DeepInfra's Nemotron pricing guide prints 'Llama-3.1-Nemotron-70B-Instruct 128K $1.20 $1.20'; api.deepinfra.com/models/list still carries it at $1.20/$1.20 with deprecated=2026-07-16). It was published under provider NVIDIA, which has never sold per-token access (build.nvidia.com 2026-08-08: Free Endpoint Deprecated, Partner Endpoint Not available, no price printed; the early 'MOD-2 confirmation' cited that same price-less page). Row re-attributed to DeepInfra and marked Retired (DeepInfra delisted ~2026-07-16). Price values unchanged across the span.",
+        "corrected_from": {
+          "provider": "NVIDIA"
+        },
+        "redated_to": "2026-08-08"
       },
       {
         "date": "2026-08-09",
@@ -122785,30 +122817,48 @@
     "history": [
       {
         "date": "2026-06-25",
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 6.0,
-        "cached_input_per_mtok": null,
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.2,
         "context_window": 256000,
         "event": "baseline",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.0,
+          "output_per_mtok": 6.0,
+          "cached_input_per_mtok": null
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-06-29",
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 6.0,
-        "cached_input_per_mtok": null,
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.2,
         "context_window": 256000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.0,
+          "output_per_mtok": 6.0,
+          "cached_input_per_mtok": null
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-07-27",
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 6.0,
-        "cached_input_per_mtok": null,
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.2,
         "context_window": 256000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.0,
+          "output_per_mtok": 6.0,
+          "cached_input_per_mtok": null
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-07-28",
@@ -122816,7 +122866,7 @@
         "output_per_mtok": 2.5,
         "cached_input_per_mtok": 0.2,
         "context_window": 256000,
-        "event": "correction",
+        "event": "reverify",
         "changes": [],
         "source": "verified",
         "confidence": "unproven",
@@ -122824,13 +122874,8 @@
         "captured_at": "2026-07-28T23:33:14Z",
         "snapshot": "data/evidence/xai-grok-4-20/2026-07-28.txt",
         "sha": "8cea267d7b",
-        "supersedes_from": "2026-06-25",
-        "supersedes_to": "2026-07-28",
-        "corrected_from": {
-          "input_per_mtok": 2.0,
-          "output_per_mtok": 6.0
-        },
-        "note": "Published $2.00/$6.00 was Grok 4.20's launch price, not its price when this row was first recorded. xAI's docs listed grok-4.20-beta-0309 at $2.00/$6.00 on 2026-03-11 and grok-4.20-0309 at $1.25/$2.50 on 2026-04-30 (web.archive.org copies), so the $2.00/$6.00 baselined on 2026-06-25 was already stale. xAI's official per-model table (docs.x.ai/docs/pricing, receipt sha 8cea267d7b) lists Grok 4.20 at $1.25 in / $2.50 out (cached $0.20). Data correction, not a market move: xAI did not cut Grok 4.20's price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Corroborated by the docs/models embedded JSON (grok-4.20 12500/25000 per-token = $1.25/$2.50) and OpenRouter x-ai/grok-4.20 ($1.25/$2.50). Note corrected 2026-12-07: it previously said the $2.00/$6.00 was Grok 4.5's price, but Grok 4.5 launched on 2026-07-08, after this row's baseline."
+        "note": "Published $2.00/$6.00 was Grok 4.20's launch price, not its price when this row was first recorded. xAI's docs listed grok-4.20-beta-0309 at $2.00/$6.00 on 2026-03-11 and grok-4.20-0309 at $1.25/$2.50 on 2026-04-30 (web.archive.org copies), so the $2.00/$6.00 baselined on 2026-06-25 was already stale. xAI's official per-model table (docs.x.ai/docs/pricing, receipt sha 8cea267d7b) lists Grok 4.20 at $1.25 in / $2.50 out (cached $0.20). Data correction, not a market move: xAI did not cut Grok 4.20's price on 2026-07-28. Supersedes the wrong baseline+carry-forward span. Corroborated by the docs/models embedded JSON (grok-4.20 12500/25000 per-token = $1.25/$2.50) and OpenRouter x-ai/grok-4.20 ($1.25/$2.50). Note corrected 2026-12-07: it previously said the $2.00/$6.00 was Grok 4.5's price, but Grok 4.5 launched on 2026-07-08, after this row's baseline.",
+        "redated_to": "2026-06-25"
       },
       {
         "date": "2026-07-29",
@@ -142610,13 +142655,51 @@
         "changes": []
       },
       {
+        "date": "2026-07-13",
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.8,
+        "cached_input_per_mtok": null,
+        "context_window": 1000000,
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.15,
+            "new": 0.2,
+            "direction": "up",
+            "change_pct": 33.3
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.6,
+            "new": 0.8,
+            "direction": "up",
+            "change_pct": 33.3
+          }
+        ],
+        "correction_ref": "MOD-428",
+        "note": "Published $0.15/$0.60 was never first-party-substantiated: DeepInfra serves this SKU as 'Llama-4-Maverick-17B-128E' at $0.20/$0.80 on its own pricing page. The 07-15 and 07-20 'verified' points carried a source capture that never contained the model row, so the $0.15/$0.60 rotted uncaught. Data correction, not a market move: DeepInfra did not raise this price on 2026-07-28. Supersedes the wrong baseline and carried-forward span.",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-07-13T08:37:16Z",
+        "snapshot": "data/evidence/deepinfra-llama-4-maverick/2026-07-13.txt",
+        "sha": "0da85dc072",
+        "detected_date": "2026-07-28"
+      },
+      {
         "date": "2026-07-27",
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.8,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.15,
+          "output_per_mtok": 0.6
+        },
+        "restated_for": "2026-07-28"
       },
       {
         "date": "2026-07-28",
@@ -142624,22 +142707,14 @@
         "output_per_mtok": 0.8,
         "cached_input_per_mtok": null,
         "context_window": 1000000,
-        "event": "correction",
-        "changes": [],
         "source": "verified",
         "confidence": "unproven",
         "evidence_url": "https://deepinfra.com/pricing",
         "captured_at": "2026-07-27T08:33:44Z",
         "snapshot": "data/evidence/deepinfra-llama-4-maverick/2026-07-27.txt",
         "sha": "41c51d3758",
-        "supersedes_from": "2026-07-10",
-        "supersedes_to": "2026-07-28",
-        "corrected_from": {
-          "input_per_mtok": 0.15,
-          "output_per_mtok": 0.6
-        },
-        "correction_ref": "MOD-428",
-        "note": "Published $0.15/$0.60 was never first-party-substantiated: DeepInfra serves this SKU as 'Llama-4-Maverick-17B-128E' at $0.20/$0.80 on its own pricing page. The 07-15 and 07-20 'verified' points carried a source capture that never contained the model row, so the $0.15/$0.60 rotted uncaught. Data correction, not a market move: DeepInfra did not raise this price on 2026-07-28. Supersedes the wrong baseline and carried-forward span."
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-07-29",
