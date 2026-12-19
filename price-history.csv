@@ -5818,6 +5818,7 @@ cohere-rerank-3-5,Rerank 3.5,Cohere,2026-06-25,baseline,,0.02,,
 cohere-rerank-3-5,Rerank 3.5,Cohere,2026-06-29,snapshot,,0.02,,
 cohere-rerank-3-5,Rerank 3.5,Cohere,2026-09-13,snapshot,,0.02,,
 cohere-rerank-3-5,Rerank 3.5,Cohere,2026-09-14,removed,,0.02,,
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-19,new_model,verified,0.2,0.6,0.006
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-07-10,new_model,verified,0.09,0.18,
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-07-11,snapshot,,0.09,0.18,
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-08-14,snapshot,,0.09,0.18,
@@ -6002,6 +6003,16 @@ deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-12-16,snapshot,,1.3,2.6
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-12-17,snapshot,,1.3,2.6,0.1
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-12-18,snapshot,,1.3,2.6,0.1
 deepinfra-deepseek-v4-pro,DeepSeek V4 Pro,DeepInfra,2026-12-19,snapshot,,1.3,2.6,0.1
+deepinfra-glm-4-6,GLM-4.6,DeepInfra,2026-12-19,new_model,verified,0.5,2.0,0.1
+deepinfra-glm-4-7,GLM-4.7,DeepInfra,2026-12-19,new_model,verified,0.4,1.75,0.08
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-19,new_model,verified,0.75,2.4,0.14
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-19,new_model,verified,0.9,4.0,0.2
+deepinfra-glm-5-3-flash,GLM-5.3-Flash,DeepInfra,2026-12-19,new_model,verified,0.15,0.5,0.03
+deepinfra-kimi-k2-6,Kimi K2.6,DeepInfra,2026-12-19,new_model,verified,0.75,3.5,0.15
+deepinfra-kimi-k3,Kimi K3,DeepInfra,2026-12-19,new_model,verified,2.85,14.25,0.285
+deepinfra-kimi-k3-1-pro,Kimi K3.1 Pro,DeepInfra,2026-12-19,new_model,verified,2.0,10.0,0.2
+deepinfra-llama-3-1-8b,Llama 3.1 8B Instruct Turbo,DeepInfra,2026-12-19,new_model,verified,0.02,0.04,
+deepinfra-llama-3-3-70b,Llama 3.3 70B Instruct Turbo,DeepInfra,2026-12-19,new_model,verified,0.1,0.32,
 deepinfra-llama-4-maverick,Llama 4 Maverick,DeepInfra,2026-07-10,new_model,verified,0.15,0.6,
 deepinfra-llama-4-maverick,Llama 4 Maverick,DeepInfra,2026-07-11,snapshot,,0.15,0.6,
 deepinfra-llama-4-maverick,Llama 4 Maverick,DeepInfra,2026-07-27,snapshot,,0.15,0.6,
@@ -6187,6 +6198,7 @@ deepinfra-llama-4-scout,Llama 4 Scout,DeepInfra,2026-12-16,snapshot,,0.1,0.3,
 deepinfra-llama-4-scout,Llama 4 Scout,DeepInfra,2026-12-17,snapshot,,0.1,0.3,
 deepinfra-llama-4-scout,Llama 4 Scout,DeepInfra,2026-12-18,snapshot,,0.1,0.3,
 deepinfra-llama-4-scout,Llama 4 Scout,DeepInfra,2026-12-19,snapshot,,0.1,0.3,
+deepinfra-mistral-small-3-2,Mistral Small 3.2 24B Instruct 2506,DeepInfra,2026-12-19,new_model,verified,0.075,0.2,
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-08-17,new_model,verified,0.08,0.2,
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-08-18,snapshot,,0.08,0.2,0.04
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-09-20,snapshot,,0.08,0.2,0.04
@@ -6278,6 +6290,7 @@ deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-12-17,snapshot,,0.06,0.16,0.03
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-12-18,snapshot,,0.06,0.16,0.03
 deepinfra-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,DeepInfra,2026-12-19,snapshot,,0.06,0.16,0.03
+deepinfra-nvidia-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,DeepInfra,2026-12-19,new_model,verified,0.5,2.2,0.1
 deepinfra-nvidia-nemotron-70b-instruct,Nemotron 70B Instruct,DeepInfra,2026-06-27,baseline,,1.2,1.2,
 deepinfra-nvidia-nemotron-70b-instruct,Nemotron 70B Instruct,DeepInfra,2026-06-29,snapshot,,1.2,1.2,
 deepinfra-nvidia-nemotron-70b-instruct,Nemotron 70B Instruct,DeepInfra,2026-08-07,snapshot,,1.2,1.2,
@@ -6463,6 +6476,12 @@ deepinfra-qwen3-32b,Qwen3-32B,DeepInfra,2026-12-16,snapshot,,0.08,0.28,
 deepinfra-qwen3-32b,Qwen3-32B,DeepInfra,2026-12-17,snapshot,,0.08,0.28,
 deepinfra-qwen3-32b,Qwen3-32B,DeepInfra,2026-12-18,snapshot,,0.08,0.28,
 deepinfra-qwen3-32b,Qwen3-32B,DeepInfra,2026-12-19,snapshot,,0.08,0.28,
+deepinfra-qwen3-5-27b,Qwen3.5-27B,DeepInfra,2026-12-19,new_model,verified,0.26,2.6,
+deepinfra-qwen3-5-35b-a3b,Qwen3.5-35B-A3B,DeepInfra,2026-12-19,new_model,verified,0.14,1.0,0.05
+deepinfra-qwen3-5-397b-a17b,Qwen3.5-397B-A17B,DeepInfra,2026-12-19,new_model,verified,0.45,3.0,0.22
+deepinfra-qwen3-6-27b,Qwen3.6-27B,DeepInfra,2026-12-19,new_model,verified,0.32,3.2,
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-19,new_model,verified,0.2,2.5,0.05
+deepinfra-qwen4-35b-a3b,Qwen4-35B-A3B,DeepInfra,2026-12-19,new_model,verified,0.06,0.36,0.003
 deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,2026-09-10,new_model,verified,0.3,1.2,0.006
 deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,2026-09-11,snapshot,,0.3,1.2,0.006
 deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,2026-09-20,snapshot,,0.3,1.2,0.006
@@ -6914,6 +6933,7 @@ elorian-glimpse,Glimpse,Elorian,2026-12-16,snapshot,,0.6,3.0,
 elorian-glimpse,Glimpse,Elorian,2026-12-17,snapshot,,0.6,3.0,
 elorian-glimpse,Glimpse,Elorian,2026-12-18,snapshot,,0.6,3.0,
 elorian-glimpse,Glimpse,Elorian,2026-12-19,snapshot,,0.6,3.0,
+fireworks-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,Fireworks,2026-12-19,new_model,verified,0.15,0.6,0.003
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-23,backfill,litellm-archive,0.14,0.28,
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-25,baseline,,0.14,0.28,0.028
 fireworks-deepseek-v4-flash,DeepSeek V4 Flash,Fireworks,2026-06-29,snapshot,,0.14,0.28,0.028
@@ -7467,6 +7487,7 @@ fireworks-glm-5-3,GLM-5.3,Fireworks,2026-12-16,snapshot,,1.4,4.4,0.26
 fireworks-glm-5-3,GLM-5.3,Fireworks,2026-12-17,snapshot,,1.4,4.4,0.26
 fireworks-glm-5-3,GLM-5.3,Fireworks,2026-12-18,snapshot,,1.4,4.4,0.26
 fireworks-glm-5-3,GLM-5.3,Fireworks,2026-12-19,snapshot,,1.4,4.4,0.26
+fireworks-glm-5-3-flash,GLM-5.3-Flash,Fireworks,2026-12-19,new_model,verified,0.15,0.5,0.03
 fireworks-gpt-oss-120b,GPT-OSS 120B,Fireworks,2026-06-23,backfill,litellm-archive,0.15,0.6,
 fireworks-gpt-oss-120b,GPT-OSS 120B,Fireworks,2026-06-25,baseline,,0.15,0.6,0.015
 fireworks-gpt-oss-120b,GPT-OSS 120B,Fireworks,2026-06-29,snapshot,,0.15,0.6,0.015
@@ -7651,6 +7672,9 @@ fireworks-gpt-oss-20b,GPT-OSS 20B,Fireworks,2026-12-16,snapshot,,0.07,0.3,0.035
 fireworks-gpt-oss-20b,GPT-OSS 20B,Fireworks,2026-12-17,snapshot,,0.07,0.3,0.035
 fireworks-gpt-oss-20b,GPT-OSS 20B,Fireworks,2026-12-18,snapshot,,0.07,0.3,0.035
 fireworks-gpt-oss-20b,GPT-OSS 20B,Fireworks,2026-12-19,snapshot,,0.07,0.3,0.035
+fireworks-hy4-flash,Hy4 flash,Fireworks,2026-12-19,new_model,verified,0.07,0.281,0.003
+fireworks-inkling-2-mini,Inkling 2 Mini,Fireworks,2026-12-19,new_model,verified,0.15,0.5,0.015
+fireworks-inkling-2-small,Inkling 2 Small,Fireworks,2026-12-19,new_model,verified,0.3,1.0,0.03
 fireworks-kimi-k2-5,Kimi K2.5,Fireworks,2026-02-23,backfill,litellm-archive,0.6,3.0,
 fireworks-kimi-k2-5,Kimi K2.5,Fireworks,2026-06-25,baseline,,0.6,3.0,0.1
 fireworks-kimi-k2-5,Kimi K2.5,Fireworks,2026-06-29,snapshot,,0.6,3.0,0.1
@@ -7927,6 +7951,8 @@ fireworks-kimi-k2-7-code,Kimi K2.7 Code,Fireworks,2026-12-16,snapshot,,0.95,4.0,
 fireworks-kimi-k2-7-code,Kimi K2.7 Code,Fireworks,2026-12-17,snapshot,,0.95,4.0,0.19
 fireworks-kimi-k2-7-code,Kimi K2.7 Code,Fireworks,2026-12-18,snapshot,,0.95,4.0,0.19
 fireworks-kimi-k2-7-code,Kimi K2.7 Code,Fireworks,2026-12-19,snapshot,,0.95,4.0,0.19
+fireworks-kimi-k3,Kimi K3,Fireworks,2026-12-19,new_model,verified,3.0,15.0,0.3
+fireworks-kimi-k3-1-pro,Kimi K3.1 Pro,Fireworks,2026-12-19,new_model,verified,2.0,10.0,0.2
 fireworks-minimax-2-5,MiniMax-M2.5,Fireworks,2026-06-25,baseline,,0.3,1.2,0.03
 fireworks-minimax-2-5,MiniMax-M2.5,Fireworks,2026-06-29,snapshot,,0.3,1.2,0.03
 fireworks-minimax-2-5,MiniMax-M2.5,Fireworks,2026-09-20,snapshot,,0.3,1.2,0.03
@@ -8202,6 +8228,8 @@ fireworks-minimax-m3,MiniMax-M3,Fireworks,2026-12-16,snapshot,,0.3,1.2,0.06
 fireworks-minimax-m3,MiniMax-M3,Fireworks,2026-12-17,snapshot,,0.3,1.2,0.06
 fireworks-minimax-m3,MiniMax-M3,Fireworks,2026-12-18,snapshot,,0.3,1.2,0.06
 fireworks-minimax-m3,MiniMax-M3,Fireworks,2026-12-19,snapshot,,0.3,1.2,0.06
+fireworks-minimax-m3-1-flash,MiniMax-M3.1-Flash,Fireworks,2026-12-19,new_model,verified,0.15,0.6,0.015
+fireworks-minimax-m4,MiniMax-M4,Fireworks,2026-12-19,new_model,verified,0.8,3.1,0.05
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-08-31,new_model,verified,0.35,1.5,
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-09-01,snapshot,,0.35,1.5,0.04
 fireworks-muse-glimmer-30b,Muse Glimmer 30B,Fireworks,2026-09-20,snapshot,,0.35,1.5,0.04
@@ -8397,6 +8425,7 @@ fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-12-16,snapshot
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-12-17,snapshot,,0.6,2.4,0.12
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-12-18,snapshot,,0.6,2.4,0.12
 fireworks-nemotron-3-ultra,NVIDIA Nemotron 3 Ultra,Fireworks,2026-12-19,snapshot,,0.6,2.4,0.12
+fireworks-nvidia-nemotron-3-5-lightning,NVIDIA Nemotron 3.5 Lightning,Fireworks,2026-12-19,new_model,verified,0.05,0.2,0.01
 fireworks-qwen3-6-plus,Qwen3.6-Plus,Fireworks,2026-06-25,baseline,,0.5,3.0,0.1
 fireworks-qwen3-6-plus,Qwen3.6-Plus,Fireworks,2026-06-29,snapshot,,0.5,3.0,0.1
 fireworks-qwen3-6-plus,Qwen3.6-Plus,Fireworks,2026-09-20,snapshot,,0.5,3.0,0.1
@@ -8580,6 +8609,8 @@ fireworks-qwen3-7-plus,Qwen3.7-Plus,Fireworks,2026-12-16,snapshot,,0.4,1.6,0.08
 fireworks-qwen3-7-plus,Qwen3.7-Plus,Fireworks,2026-12-17,snapshot,,0.4,1.6,0.08
 fireworks-qwen3-7-plus,Qwen3.7-Plus,Fireworks,2026-12-18,snapshot,,0.4,1.6,0.08
 fireworks-qwen3-7-plus,Qwen3.7-Plus,Fireworks,2026-12-19,snapshot,,0.4,1.6,0.08
+fireworks-qwen3-8-max,Qwen3.8-Max,Fireworks,2026-12-19,new_model,verified,2.0,6.0,0.25
+fireworks-qwen4-max,Qwen4-Max,Fireworks,2026-12-19,new_model,verified,1.5,4.5,0.075
 google-gemini-2-5-flash,Gemini 2.5 Flash,Google,2025-06-23,backfill,litellm-archive,0.3,2.5,
 google-gemini-2-5-flash,Gemini 2.5 Flash,Google,2026-06-23,backfill,litellm-archive,0.3,2.5,
 google-gemini-2-5-flash,Gemini 2.5 Flash,Google,2026-06-25,baseline,,0.075,0.3,
@@ -22269,6 +22300,7 @@ thinking-machines-inkling-small,Inkling Small,Thinking Machines,2026-12-16,snaps
 thinking-machines-inkling-small,Inkling Small,Thinking Machines,2026-12-17,snapshot,,0.3,1.2,0.06
 thinking-machines-inkling-small,Inkling Small,Thinking Machines,2026-12-18,snapshot,,0.3,1.2,0.06
 thinking-machines-inkling-small,Inkling Small,Thinking Machines,2026-12-19,snapshot,,0.3,1.2,0.06
+together-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,Together,2026-12-19,new_model,verified,0.24,0.96,0.0048
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-06-25,baseline,,1.74,3.48,0.2
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-06-29,snapshot,,1.74,3.48,0.2
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-09-05,snapshot,,1.74,3.48,0.2
@@ -22363,6 +22395,7 @@ together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-16,snapshot,,1.32,3.96
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-17,snapshot,,1.32,3.96,0.13
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-18,snapshot,,1.32,3.96,0.13
 together-deepseek-v4-pro,DeepSeek V4 Pro,Together,2026-12-19,snapshot,,1.32,3.96,0.13
+together-elorian-glimpse,Glimpse,Together,2026-12-19,new_model,verified,0.6,3.0,0.06
 together-gemma-4-31b-pearl,Gemma-4-31B-it-Pearl,Together,2026-06-25,baseline,,0.28,0.86,
 together-gemma-4-31b-pearl,Gemma-4-31B-it-Pearl,Together,2026-06-29,snapshot,,0.28,0.86,
 together-gemma-4-31b-pearl,Gemma-4-31B-it-Pearl,Together,2026-09-20,snapshot,,0.28,0.86,
@@ -22636,6 +22669,7 @@ together-glm-5-3,GLM-5.3,Together,2026-12-16,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-17,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-18,snapshot,,1.4,4.4,0.26
 together-glm-5-3,GLM-5.3,Together,2026-12-19,price_drop,verified,1.26,3.96,0.234
+together-glm-5-3-flash,GLM-5.3-Flash,Together,2026-12-19,new_model,verified,0.15,0.5,0.03
 together-gpt-oss-120b,GPT-OSS 120B,Together,2025-08-25,backfill,litellm-archive,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-06-23,backfill,litellm-archive,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-06-25,baseline,,0.15,0.6,
@@ -22729,6 +22763,8 @@ together-gpt-oss-120b,GPT-OSS 120B,Together,2026-12-16,snapshot,,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-12-17,snapshot,,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-12-18,snapshot,,0.15,0.6,
 together-gpt-oss-120b,GPT-OSS 120B,Together,2026-12-19,snapshot,,0.15,0.6,
+together-hy4,Hy4,Together,2026-12-19,new_model,verified,0.834,2.501,0.042
+together-inkling-2-small,Inkling 2 Small,Together,2026-12-19,new_model,verified,0.3,1.0,0.03
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-06-25,baseline,,0.95,4.0,0.19
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-06-29,snapshot,,0.95,4.0,0.19
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-09-20,snapshot,,0.95,4.0,0.19
@@ -22820,6 +22856,8 @@ together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-12-16,snapshot,,0.95,4.0,0.
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-12-17,snapshot,,0.95,4.0,0.19
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-12-18,snapshot,,0.95,4.0,0.19
 together-kimi-k2-7-code,Kimi K2.7 Code,Together,2026-12-19,snapshot,,0.95,4.0,0.19
+together-kimi-k3,Kimi K3,Together,2026-12-19,new_model,verified,3.0,15.0,0.3
+together-kimi-k3-1-pro,Kimi K3.1 Pro,Together,2026-12-19,new_model,verified,2.0,10.0,0.2
 together-lfm2-24b-a2b,LFM2 24B A2B,Together,2026-06-25,baseline,,0.03,0.12,
 together-lfm2-24b-a2b,LFM2 24B A2B,Together,2026-06-29,snapshot,,0.03,0.12,
 together-lfm2-24b-a2b,LFM2 24B A2B,Together,2026-09-20,snapshot,,0.03,0.12,
@@ -23277,6 +23315,7 @@ together-minimax-m3,MiniMax-M3,Together,2026-12-16,snapshot,,0.3,1.2,0.06
 together-minimax-m3,MiniMax-M3,Together,2026-12-17,snapshot,,0.3,1.2,0.06
 together-minimax-m3,MiniMax-M3,Together,2026-12-18,snapshot,,0.3,1.2,0.06
 together-minimax-m3,MiniMax-M3,Together,2026-12-19,snapshot,,0.3,1.2,0.06
+together-minimax-m3-1-flash,MiniMax-M3.1-Flash,Together,2026-12-19,new_model,verified,0.15,0.6,0.015
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-08-31,new_model,verified,0.35,1.5,
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-09-01,snapshot,,0.35,1.5,0.04
 together-muse-glimmer-30b,Muse Glimmer 30B,Together,2026-09-20,snapshot,,0.35,1.5,0.04
@@ -23782,6 +23821,7 @@ together-qwen4-max,Qwen4-Max,Together,2026-12-16,snapshot,,1.5,4.5,0.075
 together-qwen4-max,Qwen4-Max,Together,2026-12-17,snapshot,,1.5,4.5,0.075
 together-qwen4-max,Qwen4-Max,Together,2026-12-18,snapshot,,1.5,4.5,0.075
 together-qwen4-max,Qwen4-Max,Together,2026-12-19,snapshot,,1.5,4.5,0.075
+together-step-5,Step 5,Together,2026-12-19,new_model,verified,1.0,2.7,0.1
 together-tev1-4b-experimental,Tev1 4B Experimental,Together,2026-10-20,new_model,verified,0.042,0.0,
 together-tev1-4b-experimental,Tev1 4B Experimental,Together,2026-10-21,snapshot,,0.042,0.0,
 together-tev1-4b-experimental,Tev1 4B Experimental,Together,2026-10-22,snapshot,,0.042,0.0,

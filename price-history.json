@@ -257347,5 +257347,845 @@
         "changes": []
       }
     ]
+  },
+  "fireworks-inkling-2-small": {
+    "model": "Inkling 2 Small",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.0,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:07Z",
+        "snapshot": "data/evidence/fireworks-inkling-2-small/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-inkling-2-mini": {
+    "model": "Inkling 2 Mini",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.015,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:07Z",
+        "snapshot": "data/evidence/fireworks-inkling-2-mini/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-kimi-k3-1-pro": {
+    "model": "Kimi K3.1 Pro",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cached_input_per_mtok": 0.2,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:07Z",
+        "snapshot": "data/evidence/fireworks-kimi-k3-1-pro/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-kimi-k3": {
+    "model": "Kimi K3",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 3.0,
+        "output_per_mtok": 15.0,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-kimi-k3/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-deepseek-v4-1-flash-1214": {
+    "model": "DeepSeek V4.1 Flash 1214",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cached_input_per_mtok": 0.003,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-deepseek-v4-1-flash-1214/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-glm-5-3-flash": {
+    "model": "GLM-5.3-Flash",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-glm-5-3-flash/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-nvidia-nemotron-3-5-lightning": {
+    "model": "NVIDIA Nemotron 3.5 Lightning",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.01,
+        "context_window": 256000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-nvidia-nemotron-3-5-lightning/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-hy4-flash": {
+    "model": "Hy4 flash",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.281,
+        "cached_input_per_mtok": 0.003,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:52:08Z",
+        "snapshot": "data/evidence/fireworks-hy4-flash/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-qwen4-max": {
+    "model": "Qwen4-Max",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.075,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-qwen4-max/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-qwen3-8-max": {
+    "model": "Qwen3.8-Max",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 6.0,
+        "cached_input_per_mtok": 0.25,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-qwen3-8-max/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-minimax-m4": {
+    "model": "MiniMax-M4",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.8,
+        "output_per_mtok": 3.1,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-minimax-m4/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "fireworks-minimax-m3-1-flash": {
+    "model": "MiniMax-M3.1-Flash",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cached_input_per_mtok": 0.015,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
+        "captured_at": "2026-12-19T17:47:08Z",
+        "snapshot": "data/evidence/fireworks-minimax-m3-1-flash/2026-12-19.txt",
+        "sha": "038970f738"
+      }
+    ]
+  },
+  "together-kimi-k3-1-pro": {
+    "model": "Kimi K3.1 Pro",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cached_input_per_mtok": 0.2,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-kimi-k3-1-pro/2026-12-19.txt",
+        "sha": "80e9ae6f43"
+      }
+    ]
+  },
+  "together-kimi-k3": {
+    "model": "Kimi K3",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 3.0,
+        "output_per_mtok": 15.0,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-kimi-k3/2026-12-19.txt",
+        "sha": "b4972d105f"
+      }
+    ]
+  },
+  "together-inkling-2-small": {
+    "model": "Inkling 2 Small",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.0,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-inkling-2-small/2026-12-19.txt",
+        "sha": "7acc5e5ea0"
+      }
+    ]
+  },
+  "together-deepseek-v4-1-flash-1214": {
+    "model": "DeepSeek V4.1 Flash 1214",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.24,
+        "output_per_mtok": 0.96,
+        "cached_input_per_mtok": 0.0048,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-deepseek-v4-1-flash-1214/2026-12-19.txt",
+        "sha": "c336003a83"
+      }
+    ]
+  },
+  "together-minimax-m3-1-flash": {
+    "model": "MiniMax-M3.1-Flash",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cached_input_per_mtok": 0.015,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-minimax-m3-1-flash/2026-12-19.txt",
+        "sha": "c0c90836f7"
+      }
+    ]
+  },
+  "together-hy4": {
+    "model": "Hy4",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.834,
+        "output_per_mtok": 2.501,
+        "cached_input_per_mtok": 0.042,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-hy4/2026-12-19.txt",
+        "sha": "3d0b89b09c"
+      }
+    ]
+  },
+  "together-step-5": {
+    "model": "Step 5",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:09Z",
+        "snapshot": "data/evidence/together-step-5/2026-12-19.txt",
+        "sha": "9becbb0cc9"
+      }
+    ]
+  },
+  "together-glm-5-3-flash": {
+    "model": "GLM-5.3-Flash",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1048575,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:10Z",
+        "snapshot": "data/evidence/together-glm-5-3-flash/2026-12-19.txt",
+        "sha": "fd994bd5f6"
+      }
+    ]
+  },
+  "together-elorian-glimpse": {
+    "model": "Glimpse",
+    "provider": "Together",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 3.0,
+        "cached_input_per_mtok": 0.06,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.together.ai/docs/serverless-models",
+        "captured_at": "2026-12-19T17:47:10Z",
+        "snapshot": "data/evidence/together-elorian-glimpse/2026-12-19.txt",
+        "sha": "cca8c82061"
+      }
+    ]
+  },
+  "deepinfra-deepseek-v4-1-flash-1214": {
+    "model": "DeepSeek V4.1 Flash 1214",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.6,
+        "cached_input_per_mtok": 0.006,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "captured_at": "2026-12-19T17:48:41Z",
+        "snapshot": "data/evidence/deepinfra-deepseek-v4-1-flash-1214/2026-12-19.txt",
+        "sha": "3add8237fc"
+      }
+    ]
+  },
+  "deepinfra-kimi-k3-1-pro": {
+    "model": "Kimi K3.1 Pro",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cached_input_per_mtok": 0.2,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/moonshotai/Kimi-K3.1-Pro",
+        "captured_at": "2026-12-19T17:48:36Z",
+        "snapshot": "data/evidence/deepinfra-kimi-k3-1-pro/2026-12-19.txt",
+        "sha": "33c571af96"
+      }
+    ]
+  },
+  "deepinfra-kimi-k3": {
+    "model": "Kimi K3",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 2.85,
+        "output_per_mtok": 14.25,
+        "cached_input_per_mtok": 0.285,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:10Z",
+        "snapshot": "data/evidence/deepinfra-kimi-k3/2026-12-19.txt",
+        "sha": "ffc5ac14c4"
+      }
+    ]
+  },
+  "deepinfra-kimi-k2-6": {
+    "model": "Kimi K2.6",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.75,
+        "output_per_mtok": 3.5,
+        "cached_input_per_mtok": 0.15,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:10Z",
+        "snapshot": "data/evidence/deepinfra-kimi-k2-6/2026-12-19.txt",
+        "sha": "b6f8de57cf"
+      }
+    ]
+  },
+  "deepinfra-glm-5-3": {
+    "model": "GLM-5.3",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.9,
+        "output_per_mtok": 4.0,
+        "cached_input_per_mtok": 0.2,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/zai-org/GLM-5.3",
+        "captured_at": "2026-12-19T17:48:51Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-3/2026-12-19.txt",
+        "sha": "a2ae274cb2"
+      }
+    ]
+  },
+  "deepinfra-glm-5-3-flash": {
+    "model": "GLM-5.3-Flash",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:10Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-3-flash/2026-12-19.txt",
+        "sha": "9814afcaf2"
+      }
+    ]
+  },
+  "deepinfra-glm-5-2": {
+    "model": "GLM-5.2",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.75,
+        "output_per_mtok": 2.4,
+        "cached_input_per_mtok": 0.14,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/zai-org/GLM-5.2",
+        "captured_at": "2026-12-19T17:48:31Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-2/2026-12-19.txt",
+        "sha": "3cfc737c6c"
+      }
+    ]
+  },
+  "deepinfra-glm-4-7": {
+    "model": "GLM-4.7",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.4,
+        "output_per_mtok": 1.75,
+        "cached_input_per_mtok": 0.08,
+        "context_window": 202752,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-glm-4-7/2026-12-19.txt",
+        "sha": "55fdf0561e"
+      }
+    ]
+  },
+  "deepinfra-glm-4-6": {
+    "model": "GLM-4.6",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.0,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 202752,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-glm-4-6/2026-12-19.txt",
+        "sha": "5d6884e63a"
+      }
+    ]
+  },
+  "deepinfra-qwen4-35b-a3b": {
+    "model": "Qwen4-35B-A3B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.36,
+        "cached_input_per_mtok": 0.003,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-qwen4-35b-a3b/2026-12-19.txt",
+        "sha": "8d6fbc4061"
+      }
+    ]
+  },
+  "deepinfra-qwen3-8-27b": {
+    "model": "Qwen3.8-27B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/Qwen/Qwen3.8-27B",
+        "captured_at": "2026-12-19T17:48:47Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-8-27b/2026-12-19.txt",
+        "sha": "e2e78901af"
+      }
+    ]
+  },
+  "deepinfra-qwen3-6-27b": {
+    "model": "Qwen3.6-27B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.32,
+        "output_per_mtok": 3.2,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-6-27b/2026-12-19.txt",
+        "sha": "98734c9515"
+      }
+    ]
+  },
+  "deepinfra-qwen3-5-397b-a17b": {
+    "model": "Qwen3.5-397B-A17B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 3.0,
+        "cached_input_per_mtok": 0.22,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-5-397b-a17b/2026-12-19.txt",
+        "sha": "12f8816996"
+      }
+    ]
+  },
+  "deepinfra-qwen3-5-35b-a3b": {
+    "model": "Qwen3.5-35B-A3B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.14,
+        "output_per_mtok": 1.0,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:11Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-5-35b-a3b/2026-12-19.txt",
+        "sha": "d4633ed0d9"
+      }
+    ]
+  },
+  "deepinfra-qwen3-5-27b": {
+    "model": "Qwen3.5-27B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.26,
+        "output_per_mtok": 2.6,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:12Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-5-27b/2026-12-19.txt",
+        "sha": "d5d2af5c32"
+      }
+    ]
+  },
+  "deepinfra-llama-3-3-70b": {
+    "model": "Llama 3.3 70B Instruct Turbo",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.32,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:12Z",
+        "snapshot": "data/evidence/deepinfra-llama-3-3-70b/2026-12-19.txt",
+        "sha": "b7d58845cf"
+      }
+    ]
+  },
+  "deepinfra-llama-3-1-8b": {
+    "model": "Llama 3.1 8B Instruct Turbo",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.04,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:52:08Z",
+        "snapshot": "data/evidence/deepinfra-llama-3-1-8b/2026-12-19.txt",
+        "sha": "e949e08c0c"
+      }
+    ]
+  },
+  "deepinfra-nvidia-nemotron-3-ultra": {
+    "model": "NVIDIA Nemotron 3 Ultra",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.2,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:47:12Z",
+        "snapshot": "data/evidence/deepinfra-nvidia-nemotron-3-ultra/2026-12-19.txt",
+        "sha": "706a73755f"
+      }
+    ]
+  },
+  "deepinfra-mistral-small-3-2": {
+    "model": "Mistral Small 3.2 24B Instruct 2506",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": null,
+        "context_window": 128000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-19T17:48:56Z",
+        "snapshot": "data/evidence/deepinfra-mistral-small-3-2/2026-12-19.txt",
+        "sha": "2d1e4743ad"
+      }
+    ]
   }
 }

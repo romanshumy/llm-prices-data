@@ -10,6 +10,46 @@ did not re-price. It is listed here for the record, not as a market move.
 ## 2026-12-19
 
 - **GLM-5.3** price change — input $1.40 → $1.26, output $4.40 → $3.96, cached input $0.26 → $0.234 per 1M tokens
+- **Inkling 2 Small** (Fireworks) launched — $0.3 in / $1.0 out per 1M tokens
+- **Inkling 2 Mini** (Fireworks) launched — $0.15 in / $0.5 out per 1M tokens
+- **Kimi K3.1 Pro** (Fireworks) launched — $2.0 in / $10.0 out per 1M tokens
+- **Kimi K3** (Fireworks) launched — $3.0 in / $15.0 out per 1M tokens
+- **DeepSeek V4.1 Flash 1214** (Fireworks) launched — $0.15 in / $0.6 out per 1M tokens
+- **GLM-5.3-Flash** (Fireworks) launched — $0.15 in / $0.5 out per 1M tokens
+- **NVIDIA Nemotron 3.5 Lightning** (Fireworks) launched — $0.05 in / $0.2 out per 1M tokens
+- **Hy4 flash** (Fireworks) launched — $0.07 in / $0.281 out per 1M tokens
+- **Qwen4-Max** (Fireworks) launched — $1.5 in / $4.5 out per 1M tokens
+- **Qwen3.8-Max** (Fireworks) launched — $2.0 in / $6.0 out per 1M tokens
+- **MiniMax-M4** (Fireworks) launched — $0.8 in / $3.1 out per 1M tokens
+- **MiniMax-M3.1-Flash** (Fireworks) launched — $0.15 in / $0.6 out per 1M tokens
+- **Kimi K3.1 Pro** (Together) launched — $2.0 in / $10.0 out per 1M tokens
+- **Kimi K3** (Together) launched — $3.0 in / $15.0 out per 1M tokens
+- **Inkling 2 Small** (Together) launched — $0.3 in / $1.0 out per 1M tokens
+- **DeepSeek V4.1 Flash 1214** (Together) launched — $0.24 in / $0.96 out per 1M tokens
+- **MiniMax-M3.1-Flash** (Together) launched — $0.15 in / $0.6 out per 1M tokens
+- **Hy4** (Together) launched — $0.834 in / $2.501 out per 1M tokens
+- **Step 5** (Together) launched — $1.0 in / $2.7 out per 1M tokens
+- **GLM-5.3-Flash** (Together) launched — $0.15 in / $0.5 out per 1M tokens
+- **Glimpse** (Together) launched — $0.6 in / $3.0 out per 1M tokens
+- **DeepSeek V4.1 Flash 1214** (DeepInfra) launched — $0.2 in / $0.6 out per 1M tokens
+- **Kimi K3.1 Pro** (DeepInfra) launched — $2.0 in / $10.0 out per 1M tokens
+- **Kimi K3** (DeepInfra) launched — $2.85 in / $14.25 out per 1M tokens
+- **Kimi K2.6** (DeepInfra) launched — $0.75 in / $3.5 out per 1M tokens
+- **GLM-5.3** (DeepInfra) launched — $0.9 in / $4.0 out per 1M tokens
+- **GLM-5.3-Flash** (DeepInfra) launched — $0.15 in / $0.5 out per 1M tokens
+- **GLM-5.2** (DeepInfra) launched — $0.75 in / $2.4 out per 1M tokens
+- **GLM-4.7** (DeepInfra) launched — $0.4 in / $1.75 out per 1M tokens
+- **GLM-4.6** (DeepInfra) launched — $0.5 in / $2.0 out per 1M tokens
+- **Qwen4-35B-A3B** (DeepInfra) launched — $0.06 in / $0.36 out per 1M tokens
+- **Qwen3.8-27B** (DeepInfra) launched — $0.2 in / $2.5 out per 1M tokens
+- **Qwen3.6-27B** (DeepInfra) launched — $0.32 in / $3.2 out per 1M tokens
+- **Qwen3.5-397B-A17B** (DeepInfra) launched — $0.45 in / $3.0 out per 1M tokens
+- **Qwen3.5-35B-A3B** (DeepInfra) launched — $0.14 in / $1.0 out per 1M tokens
+- **Qwen3.5-27B** (DeepInfra) launched — $0.26 in / $2.6 out per 1M tokens
+- **Llama 3.3 70B Instruct Turbo** (DeepInfra) launched — $0.1 in / $0.32 out per 1M tokens
+- **Llama 3.1 8B Instruct Turbo** (DeepInfra) launched — $0.02 in / $0.04 out per 1M tokens
+- **NVIDIA Nemotron 3 Ultra** (DeepInfra) launched — $0.5 in / $2.2 out per 1M tokens
+- **Mistral Small 3.2 24B Instruct 2506** (DeepInfra) launched — $0.075 in / $0.2 out per 1M tokens
 
 ## 2026-12-18
 
