@@ -6,8 +6,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-12-19
 
-- **GLM-5.3** price change — input $1.40 → $1.26, output $4.40 → $3.96, cached input $0.26 → $0.234 per 1M tokens
-- **Solar Mini 4.5** price change — input $0.05 → $0.03, output $0.20 → $0.12, cached input $0.005 → $0.003 per 1M tokens
 - **Inkling 2 Small** (Fireworks) launched — $0.3 in / $1.0 out per 1M tokens
 - **Inkling 2 Mini** (Fireworks) launched — $0.15 in / $0.5 out per 1M tokens
 - **Kimi K3.1 Pro** (Fireworks) launched — $2.0 in / $10.0 out per 1M tokens
@@ -64,7 +62,6 @@ links back to the provider's official pricing page on the site.
 ## 2026-12-16
 
 - **Muse Ember 1.1** price change — input $0.00 → $0.07, output $0.00 → $0.35, cached input $0.00 → $0.002 per 1M tokens
-- **Solar Mini 4.5** price change — input $0.01 → $0.05, output $0.04 → $0.20, cached input $0.001 → $0.005 per 1M tokens
 
 ## 2026-12-15
 
@@ -98,11 +95,6 @@ links back to the provider's official pricing page on the site.
 - **Mi:dm K 3.0 Pro** (KT) launched — $0.2 in / $0.8 out per 1M tokens
 - **Glimpse** (Elorian) launched — $0.6 in / $3.0 out per 1M tokens
 
-## 2026-12-06
-
-- **GPT-OSS 120B** price change — input $0.15 → $0.33, output $0.60 → $0.71 per 1M tokens
-- **GPT-OSS 20B** price change — input $0.075 → $0.17, output $0.30 → $0.36 per 1M tokens
-
 ## 2026-12-05
 
 - **Qwen4-35B-A3B** (Alibaba) launched — $0.06 in / $0.36 out per 1M tokens
@@ -111,14 +103,12 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-12-02
 
-- **Voxtral Small 24B** price change — output $0.40 → $0.30 per 1M tokens
 - **GLM-5.4** (Z.AI) launched — $1.4 in / $4.4 out per 1M tokens
 
 ## 2026-12-01
 
 - **Gemini 4 Argon** price change — input $2.00 → $4.00, output $10.00 → $20.00, cached input $0.10 → $0.20 per 1M tokens
 - **Gemini 4 Carbon** price change — input $2.00 → $4.00, output $10.00 → $20.00, cached input $0.10 → $0.20 per 1M tokens
-- **Step 5 Preview** price change — cached input $0.05 → $0.10 per 1M tokens
 - **Sakana Namazu** price change — input $0.95 → $1.90, output $4.00 → $6.00, cached input $0.15 → $0.30 per 1M tokens
 - **Clairic** price change — input $0.10 → $0.24 per 1M tokens
 - **GPT-5.6 Sol** price change — input $4.00 → $5.00, output $20.00 → $30.00, cached input $0.40 → $0.50 per 1M tokens
@@ -131,7 +121,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-11-26
 
-- **Solar Mini 4** price change — input $0.10 → $0.05, output $0.40 → $0.20, cached input $0.01 → $0.005 per 1M tokens
 - **Solar Mini 4.5 Preview** (Upstage) launched — $0.01 in / $0.04 out per 1M tokens
 
 ## 2026-11-24
@@ -149,12 +138,10 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-11-19
 
-- **Qwen4-Max** price change — input $1.425 → $1.05, output $4.275 → $3.15, cached input $0.0712 → $0.075 per 1M tokens
 - **Gemini 4 Neon** (Google) launched — $3.0 in / $15.0 out per 1M tokens
 
 ## 2026-11-18
 
-- **Qwen3.7-Max** price change — input $1.50 → $2.50, output $4.50 → $7.50, cached input $0.30 → $0.50 per 1M tokens
 - **GPT-6.2 Astra** (OpenAI) launched — $8.0 in / $40.0 out per 1M tokens
 - **GPT-6.2 Sol** (OpenAI) launched — $2.0 in / $10.0 out per 1M tokens
 - **Qwen4-Max** (Together) launched — $1.425 in / $4.275 out per 1M tokens
@@ -196,10 +183,6 @@ links back to the provider's official pricing page on the site.
 - **LongCat-2.5** (Meituan) launched — $0.3 in / $1.2 out per 1M tokens
 - **Hy4** (Tencent) launched — $0.417 in / $1.2505 out per 1M tokens
 
-## 2026-10-30
-
-- **Mistral Large 4** price change — input $1.36 → $0.70, output $4.18 → $2.10, cached input $0.14 → $0.07 per 1M tokens
-
 ## 2026-10-29
 
 - **Particle-1** (Particle AI) launched — $0.25 in / $1.0 out per 1M tokens
@@ -234,8 +217,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-10-20
 
-- **Hunyuan Hy3** price change — input $0.147 → $0.132, output $0.588 → $0.528, cached input $0.037 → $0.033 per 1M tokens
-- **Relace Apply 3** price change — input $0.80 → $0.85, output $1.20 → $1.25 per 1M tokens
 - **Nova 2 Lite** (Amazon) launched — $0.3 in / $2.5 out per 1M tokens
 - **Mercury 3** (Inception) launched — $0.2 in / $0.7 out per 1M tokens
 - **MiniMax-M3.1-Flash** (MiniMax) launched — $0.15 in / $0.6 out per 1M tokens
@@ -246,8 +227,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-10-19
 
-- **Qwen3.7-Max** price change — input $2.50 → $1.50, output $7.50 → $4.50, cached input $0.25 → $0.30 per 1M tokens
-- **NVIDIA Nemotron 3.5 Lightning** price change — input $0.08 → $0.06, output $0.20 → $0.16, cached input $0.04 → $0.03 per 1M tokens
 - **Qwen3.8-27B** (Groq) launched — $0.8 in / $4.0 out per 1M tokens
 
 ## 2026-10-18
@@ -285,7 +264,6 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-10-08
 
-- **Claude Sonnet 5.5** price change — cached input $0.20 → $0.10 per 1M tokens
 - **Claude Haiku 5.5** (Anthropic) launched — $0.1 in / $0.5 out per 1M tokens
 - **Step 5 Preview** (StepFun) launched — $1.0 in / $2.7 out per 1M tokens
 - **Step 3.7 Flash** (StepFun) launched — $0.2 in / $1.15 out per 1M tokens
@@ -331,10 +309,6 @@ links back to the provider's official pricing page on the site.
 ## 2026-09-22
 
 - **Grok 4.7** (xAI) launched — $2.0 in / $6.0 out per 1M tokens
-
-## 2026-09-21
-
-- **Qwen3.7-Max** price change — input $2.00 → $2.50, output $6.00 → $7.50 per 1M tokens
 
 ## 2026-09-20
 
@@ -382,10 +356,6 @@ links back to the provider's official pricing page on the site.
 ## 2026-09-08
 
 - **Mercury 2.5** (Inception) launched — $0.2 in / $0.75 out per 1M tokens
-
-## 2026-09-06
-
-- **DeepSeek V4 Pro** price change — input $1.74 → $1.32, output $3.48 → $3.96, cached input $0.20 → $0.13 per 1M tokens
 
 ## 2026-09-05
 

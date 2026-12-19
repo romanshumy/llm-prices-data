@@ -26471,36 +26471,15 @@
         "output_per_mtok": 3.96,
         "cached_input_per_mtok": 0.044,
         "context_window": 1000000,
-        "event": "price_change",
-        "changes": [
-          {
-            "field": "input_per_mtok",
-            "old": 1.74,
-            "new": 1.32,
-            "direction": "down",
-            "change_pct": -24.1
-          },
-          {
-            "field": "output_per_mtok",
-            "old": 3.48,
-            "new": 3.96,
-            "direction": "up",
-            "change_pct": 13.8
-          },
-          {
-            "field": "cached_input_per_mtok",
-            "old": 0.145,
-            "new": 0.044,
-            "direction": "down",
-            "change_pct": -69.7
-          }
-        ],
+        "event": "reverify",
+        "changes": [],
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://docs.fireworks.ai/serverless/pricing",
         "captured_at": "2026-09-05T18:23:30Z",
         "snapshot": "data/evidence/fireworks-deepseek-v4-pro/2026-09-05.txt",
-        "sha": "21e43393b6"
+        "sha": "21e43393b6",
+        "redated_to": "2026-09-01"
       },
       {
         "date": "2026-09-06",
@@ -43531,33 +43510,6 @@
       },
       {
         "date": "2026-12-03",
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-04",
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-05",
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-06",
         "input_per_mtok": 0.33,
         "output_per_mtok": 0.71,
         "cached_input_per_mtok": null,
@@ -43584,7 +43536,46 @@
         "evidence_url": "https://console.groq.com/docs/models",
         "captured_at": "2026-12-06T20:43:05Z",
         "snapshot": "data/evidence/groq-gpt-oss-120b/2026-12-06.txt",
-        "sha": "7698e08088"
+        "sha": "7698e08088",
+        "detected_date": "2026-12-06",
+        "effective_evidence_url": "https://web.archive.org/web/20261203142303/https://console.groq.com/docs/models"
+      },
+      {
+        "date": "2026-12-04",
+        "input_per_mtok": 0.33,
+        "output_per_mtok": 0.71,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.15,
+          "output_per_mtok": 0.6
+        },
+        "restated_for": "2026-12-06"
+      },
+      {
+        "date": "2026-12-05",
+        "input_per_mtok": 0.33,
+        "output_per_mtok": 0.71,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.15,
+          "output_per_mtok": 0.6
+        },
+        "restated_for": "2026-12-06"
+      },
+      {
+        "date": "2026-12-06",
+        "input_per_mtok": 0.33,
+        "output_per_mtok": 0.71,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-12-07",
@@ -44461,33 +44452,6 @@
       },
       {
         "date": "2026-12-03",
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-04",
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-05",
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cached_input_per_mtok": null,
-        "context_window": 131072,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-06",
         "input_per_mtok": 0.17,
         "output_per_mtok": 0.36,
         "cached_input_per_mtok": null,
@@ -44514,7 +44478,46 @@
         "evidence_url": "https://console.groq.com/docs/models",
         "captured_at": "2026-12-06T20:42:33Z",
         "snapshot": "data/evidence/groq-gpt-oss-20b/2026-12-06.txt",
-        "sha": "7698e08088"
+        "sha": "7698e08088",
+        "detected_date": "2026-12-06",
+        "effective_evidence_url": "https://web.archive.org/web/20261203142303/https://console.groq.com/docs/models"
+      },
+      {
+        "date": "2026-12-04",
+        "input_per_mtok": 0.17,
+        "output_per_mtok": 0.36,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.075,
+          "output_per_mtok": 0.3
+        },
+        "restated_for": "2026-12-06"
+      },
+      {
+        "date": "2026-12-05",
+        "input_per_mtok": 0.17,
+        "output_per_mtok": 0.36,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.075,
+          "output_per_mtok": 0.3
+        },
+        "restated_for": "2026-12-06"
+      },
+      {
+        "date": "2026-12-06",
+        "input_per_mtok": 0.17,
+        "output_per_mtok": 0.36,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-12-07",
@@ -49204,65 +49207,78 @@
     "history": [
       {
         "date": "2025-10-20",
-        "input_per_mtok": 0.0636,
-        "output_per_mtok": 0.265,
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.25,
         "cached_input_per_mtok": null,
         "context_window": null,
         "event": "backfill",
         "changes": [],
         "source": "litellm-archive",
         "confidence": "reconstructed",
-        "sha": "c9152003bd",
-        "restated_from": {
-          "input_per_mtok": 0.06,
-          "output_per_mtok": 0.25
-        },
-        "restated_for": "2026-08-14"
+        "sha": "c9152003bd"
       },
       {
         "date": "2026-06-23",
-        "input_per_mtok": 0.0636,
-        "output_per_mtok": 0.265,
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.25,
         "cached_input_per_mtok": null,
         "context_window": null,
         "event": "backfill",
         "changes": [],
         "source": "litellm-archive",
         "confidence": "reconstructed",
-        "sha": "80c5a84871",
-        "restated_from": {
-          "input_per_mtok": 0.06,
-          "output_per_mtok": 0.25
-        },
-        "restated_for": "2026-08-14"
+        "sha": "80c5a84871"
       },
       {
         "date": "2026-06-25",
-        "input_per_mtok": 0.0636,
-        "output_per_mtok": 0.265,
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.25,
         "cached_input_per_mtok": null,
         "context_window": 128000,
         "event": "baseline",
-        "changes": [],
-        "restated_from": {
-          "input_per_mtok": 0.06,
-          "output_per_mtok": 0.25
-        },
-        "restated_for": "2026-08-14"
+        "changes": []
       },
       {
         "date": "2026-06-29",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.25,
+        "cached_input_per_mtok": null,
+        "context_window": 128000,
+        "event": "snapshot",
+        "changes": []
+      },
+      {
+        "date": "2026-08-09",
         "input_per_mtok": 0.0636,
         "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "snapshot",
-        "changes": [],
-        "restated_from": {
-          "input_per_mtok": 0.06,
-          "output_per_mtok": 0.25
-        },
-        "restated_for": "2026-08-14"
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.06,
+            "new": 0.0636,
+            "direction": "up",
+            "change_pct": 6.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.25,
+            "new": 0.265,
+            "direction": "up",
+            "change_pct": 6.0
+          }
+        ],
+        "correction_ref": "MOD-708",
+        "note": "Published $0.06/$0.25 was never IBM's printed price: it traces to a 2025-10-20 litellm-archive backfill (confidence: reconstructed) and was never read off IBM. IBM's watsonx.ai rate card — this row's own pricing_url, and its own committed 2026-08-09 receipt — prints granite-4h-small at USD 0.0636 per 1M tokens input / USD 0.265 output, and printed the same on us-en on 2026-08-14. The 6% gap is IBM's own uniform uplift over round base rates, applied across the whole table (granite-8b-code-instruct USD 0.636, granite-guardian-3-8b USD 0.212, llama-3-3-70b USD 0.7526, mistral-small-3-1 USD 0.106/0.318) — not tax (the footnote excludes taxes and duties) and not country variance (us-en is identical). The sibling row ibm-granite-embedding-278m already publishes the uplifted USD 0.106 off this same table. IBM did not re-price: this is our number being corrected to the rate card, not a market move.",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.ibm.com/products/watsonx-ai/pricing",
+        "captured_at": "2026-08-09T00:02:49Z",
+        "snapshot": "data/evidence/ibm-granite-4-h-small/2026-08-09.txt",
+        "sha": "c17b2b3e1c",
+        "detected_date": "2026-08-14"
       },
       {
         "date": "2026-08-13",
@@ -49284,17 +49300,14 @@
         "output_per_mtok": 0.265,
         "cached_input_per_mtok": null,
         "context_window": 128000,
-        "event": "reverify",
-        "changes": [],
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://www.ibm.com/products/watsonx-ai/pricing",
         "captured_at": "2026-08-14T14:45:00Z",
         "snapshot": "data/evidence/ibm-granite-4-h-small/2026-08-14.txt",
         "sha": "bccb48b3ac",
-        "correction_ref": "MOD-708",
-        "note": "Published $0.06/$0.25 was never IBM's printed price: it traces to a 2025-10-20 litellm-archive backfill (confidence: reconstructed) and was never read off IBM. IBM's watsonx.ai rate card — this row's own pricing_url, and its own committed 2026-08-09 receipt — prints granite-4h-small at USD 0.0636 per 1M tokens input / USD 0.265 output, and printed the same on us-en on 2026-08-14. The 6% gap is IBM's own uniform uplift over round base rates, applied across the whole table (granite-8b-code-instruct USD 0.636, granite-guardian-3-8b USD 0.212, llama-3-3-70b USD 0.7526, mistral-small-3-1 USD 0.106/0.318) — not tax (the footnote excludes taxes and duties) and not country variance (us-en is identical). The sibling row ibm-granite-embedding-278m already publishes the uplifted USD 0.106 off this same table. IBM did not re-price: this is our number being corrected to the rate card, not a market move.",
-        "redated_to": "2025-10-20"
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-08-15",
@@ -71094,15 +71107,6 @@
       {
         "date": "2026-12-01",
         "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cached_input_per_mtok": null,
-        "context_window": 128000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-02",
-        "input_per_mtok": 0.1,
         "output_per_mtok": 0.3,
         "cached_input_per_mtok": null,
         "context_window": 128000,
@@ -71117,11 +71121,27 @@
           }
         ],
         "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
+        "captured_at": "2026-12-01T23:01:27Z",
+        "snapshot": "data/evidence/mistral-voxtral-small/2026-12-01.txt",
+        "sha": "e7a25e1197",
+        "detected_date": "2026-12-02"
+      },
+      {
+        "date": "2026-12-02",
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.3,
+        "cached_input_per_mtok": null,
+        "context_window": 128000,
+        "source": "verified",
         "confidence": "unproven",
         "evidence_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
         "captured_at": "2026-12-01T23:01:27Z",
         "snapshot": "data/evidence/mistral-voxtral-small/2026-12-01.txt",
-        "sha": "e7a25e1197"
+        "sha": "e7a25e1197",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-12-03",
@@ -91771,16 +91791,7 @@
         "changes": []
       },
       {
-        "date": "2026-09-05",
-        "input_per_mtok": 1.74,
-        "output_per_mtok": 3.48,
-        "cached_input_per_mtok": 0.2,
-        "context_window": 512000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-06",
+        "date": "2026-08-17",
         "input_per_mtok": 1.32,
         "output_per_mtok": 3.96,
         "cached_input_per_mtok": 0.13,
@@ -91812,9 +91823,40 @@
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://www.together.ai/pricing",
+        "captured_at": "2026-08-17T08:34:25Z",
+        "snapshot": "data/evidence/together-deepseek-v4-pro/2026-08-17.txt",
+        "sha": "1857796f07",
+        "detected_date": "2026-09-06"
+      },
+      {
+        "date": "2026-09-05",
+        "input_per_mtok": 1.32,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.13,
+        "context_window": 512000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.74,
+          "output_per_mtok": 3.48,
+          "cached_input_per_mtok": 0.2
+        },
+        "restated_for": "2026-09-06"
+      },
+      {
+        "date": "2026-09-06",
+        "input_per_mtok": 1.32,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.13,
+        "context_window": 1048576,
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.together.ai/pricing",
         "captured_at": "2026-09-06T20:29:39Z",
         "snapshot": "data/evidence/together-deepseek-v4-pro/2026-09-06.txt",
-        "sha": "b57861c9ad"
+        "sha": "b57861c9ad",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-09-07",
@@ -100179,16 +100221,7 @@
         "changes": []
       },
       {
-        "date": "2026-09-20",
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 6.0,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-21",
+        "date": "2026-09-18",
         "input_per_mtok": 2.5,
         "output_per_mtok": 7.5,
         "cached_input_per_mtok": 0.25,
@@ -100216,7 +100249,31 @@
         "captured_at": "2026-09-21T15:40:08Z",
         "snapshot": "data/evidence/together-qwen3-7-max/2026-09-21.txt",
         "sha": "ebb76cf030",
-        "public_note": "Together raised Qwen3.7-Max sometime between 2026-09-11 and 2026-09-21: our receipt from 2026-09-11 shows its pricing table printing $2.00 in / $6.00 out, and the 2026-09-21 read of the same table prints $2.50 / $7.50. Together did not announce a date, so we date the change to the first read that shows the new rate. Cached input stayed at $0.25, and the new rate matches Alibaba's own first-party price for this SKU."
+        "detected_date": "2026-09-21",
+        "effective_evidence_url": "https://web.archive.org/web/20260918163913/https://www.together.ai/pricing"
+      },
+      {
+        "date": "2026-09-20",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.25,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.0,
+          "output_per_mtok": 6.0
+        },
+        "restated_for": "2026-09-21"
+      },
+      {
+        "date": "2026-09-21",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.25,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-09-22",
@@ -100229,240 +100286,6 @@
       },
       {
         "date": "2026-09-23",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-24",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-25",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-26",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-27",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-28",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-29",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-09-30",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-01",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-02",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-03",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-04",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-05",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-06",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-07",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-08",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-09",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-10",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-11",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-12",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-13",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-14",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-15",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-16",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-17",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-18",
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 7.5,
-        "cached_input_per_mtok": 0.25,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-19",
         "input_per_mtok": 1.5,
         "output_per_mtok": 4.5,
         "cached_input_per_mtok": 0.3,
@@ -100496,7 +100319,393 @@
         "evidence_url": "https://www.together.ai/pricing",
         "captured_at": "2026-10-19T14:49:34Z",
         "snapshot": "data/evidence/together-qwen3-7-max/2026-10-19.txt",
-        "sha": "7af5cc5fb8"
+        "sha": "7af5cc5fb8",
+        "detected_date": "2026-10-19",
+        "effective_evidence_url": "https://web.archive.org/web/20260923120515/https://www.together.ai/pricing"
+      },
+      {
+        "date": "2026-09-24",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-25",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-26",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-27",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-28",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-29",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-09-30",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-01",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-02",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-03",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-04",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-05",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-06",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-07",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-08",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-09",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-10",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-11",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-12",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-13",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-14",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-15",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-16",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-17",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-18",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 7.5,
+          "cached_input_per_mtok": 0.25
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-19",
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 4.5,
+        "cached_input_per_mtok": 0.3,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-10-20",
@@ -100662,87 +100871,6 @@
       },
       {
         "date": "2026-11-07",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-08",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-09",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-10",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-13",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-14",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-15",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-16",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-17",
-        "input_per_mtok": 1.5,
-        "output_per_mtok": 4.5,
-        "cached_input_per_mtok": 0.3,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-18",
         "input_per_mtok": 2.5,
         "output_per_mtok": 7.5,
         "cached_input_per_mtok": 0.5,
@@ -100776,7 +100904,138 @@
         "evidence_url": "https://www.together.ai/pricing",
         "captured_at": "2026-11-18T11:10:37Z",
         "snapshot": "data/evidence/together-qwen3-7-max/2026-11-18.txt",
-        "sha": "9692f03ebb"
+        "sha": "9692f03ebb",
+        "detected_date": "2026-11-18",
+        "effective_evidence_url": "https://web.archive.org/web/20261107131756/https://www.together.ai/pricing"
+      },
+      {
+        "date": "2026-11-08",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-09",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-10",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-13",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-14",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-15",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-16",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-17",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.5,
+          "output_per_mtok": 4.5,
+          "cached_input_per_mtok": 0.3
+        },
+        "restated_for": "2026-11-18"
+      },
+      {
+        "date": "2026-11-18",
+        "input_per_mtok": 2.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.5,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-11-19",
@@ -135724,9 +135983,9 @@
     "history": [
       {
         "date": "2026-07-08",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": null,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "new_model",
         "changes": [],
@@ -135735,286 +135994,478 @@
         "evidence_url": "https://intl.cloud.tencent.com/product/tokenhub",
         "captured_at": "2026-07-08T01:04:11Z",
         "snapshot": "data/evidence/tencent-hunyuan-hy3-preview/2026-07-08.txt",
-        "sha": "5f24d2ee9a"
+        "sha": "5f24d2ee9a",
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": null
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-07-09",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-20",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-21",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-22",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-23",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-24",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-25",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-26",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-27",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-28",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-29",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-09-30",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-01",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-02",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-03",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-04",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-05",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-06",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-07",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-08",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-09",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-10",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-11",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-12",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-13",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-14",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-15",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-16",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-17",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-18",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-19",
-        "input_per_mtok": 0.147,
-        "output_per_mtok": 0.588,
-        "cached_input_per_mtok": 0.037,
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cached_input_per_mtok": 0.033,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.147,
+          "output_per_mtok": 0.588,
+          "cached_input_per_mtok": 0.037
+        },
+        "restated_for": "2026-10-20"
       },
       {
         "date": "2026-10-20",
@@ -136022,36 +136473,15 @@
         "output_per_mtok": 0.528,
         "cached_input_per_mtok": 0.033,
         "context_window": 262144,
-        "event": "price_drop",
-        "changes": [
-          {
-            "field": "input_per_mtok",
-            "old": 0.147,
-            "new": 0.132,
-            "direction": "down",
-            "change_pct": -10.2
-          },
-          {
-            "field": "output_per_mtok",
-            "old": 0.588,
-            "new": 0.528,
-            "direction": "down",
-            "change_pct": -10.2
-          },
-          {
-            "field": "cached_input_per_mtok",
-            "old": 0.037,
-            "new": 0.033,
-            "direction": "down",
-            "change_pct": -10.8
-          }
-        ],
+        "event": "reverify",
+        "changes": [],
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://cloud.tencent.com/document/product/1823/130055",
         "captured_at": "2026-10-20T15:03:34Z",
         "snapshot": "data/evidence/tencent-hunyuan-hy3-preview/2026-10-20.txt",
-        "sha": "aaedf3e19c"
+        "sha": "aaedf3e19c",
+        "redated_to": "2026-07-08"
       },
       {
         "date": "2026-10-21",
@@ -159688,15 +160118,6 @@
       },
       {
         "date": "2026-10-19",
-        "input_per_mtok": 0.8,
-        "output_per_mtok": 1.2,
-        "cached_input_per_mtok": null,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-20",
         "input_per_mtok": 0.85,
         "output_per_mtok": 1.25,
         "cached_input_per_mtok": null,
@@ -159721,9 +160142,25 @@
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://openrouter.ai/relace/relace-apply-3",
+        "captured_at": "2026-10-19T00:23:27Z",
+        "snapshot": "data/evidence/relace-apply-3/2026-10-19.txt",
+        "sha": "2f942186bb",
+        "detected_date": "2026-10-20"
+      },
+      {
+        "date": "2026-10-20",
+        "input_per_mtok": 0.85,
+        "output_per_mtok": 1.25,
+        "cached_input_per_mtok": null,
+        "context_window": 256000,
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://openrouter.ai/relace/relace-apply-3",
         "captured_at": "2026-10-20T15:03:50Z",
         "snapshot": "data/evidence/relace-apply-3/2026-10-20.txt",
-        "sha": "de88a4a1d6"
+        "sha": "de88a4a1d6",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-10-21",
@@ -173836,132 +174273,6 @@
       },
       {
         "date": "2026-10-05",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-06",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-07",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-08",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-09",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-10",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-11",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-12",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-13",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-14",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-15",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-16",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-17",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-18",
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.04,
-        "context_window": 256000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-19",
         "input_per_mtok": 0.06,
         "output_per_mtok": 0.16,
         "cached_input_per_mtok": 0.03,
@@ -173993,9 +174304,220 @@
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-10-05T08:32:34Z",
+        "snapshot": "data/evidence/deepinfra-nvidia-nemotron-3-5-lightning/2026-10-05.txt",
+        "sha": "4e71ab0a41",
+        "detected_date": "2026-10-19"
+      },
+      {
+        "date": "2026-10-06",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-07",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-08",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-09",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-10",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-11",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-12",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-13",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-14",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-15",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-16",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-17",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-18",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.08,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.04
+        },
+        "restated_for": "2026-10-19"
+      },
+      {
+        "date": "2026-10-19",
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.16,
+        "cached_input_per_mtok": 0.03,
+        "context_window": 256000,
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
         "captured_at": "2026-10-19T16:34:17Z",
         "snapshot": "data/evidence/deepinfra-nvidia-nemotron-3-5-lightning/2026-10-19.txt",
-        "sha": "06bac83390"
+        "sha": "06bac83390",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-10-20",
@@ -205587,96 +206109,6 @@
       },
       {
         "date": "2026-12-09",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-10",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-11",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-12",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-13",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-14",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-15",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-16",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-17",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-18",
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cached_input_per_mtok": 0.26,
-        "context_window": 1048575,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-19",
         "input_per_mtok": 1.26,
         "output_per_mtok": 3.96,
         "cached_input_per_mtok": 0.234,
@@ -205710,7 +206142,153 @@
         "evidence_url": "https://www.together.ai/pricing",
         "captured_at": "2026-12-19T17:42:48Z",
         "snapshot": "data/evidence/together-glm-5-3/2026-12-19.txt",
-        "sha": "2d2261f3f0"
+        "sha": "2d2261f3f0",
+        "detected_date": "2026-12-19",
+        "effective_evidence_url": "https://web.archive.org/web/20261209230904/https://www.together.ai/pricing"
+      },
+      {
+        "date": "2026-12-10",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-11",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-12",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-13",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-14",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-15",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-16",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-17",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-18",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 1.4,
+          "output_per_mtok": 4.4,
+          "cached_input_per_mtok": 0.26
+        },
+        "restated_for": "2026-12-19"
+      },
+      {
+        "date": "2026-12-19",
+        "input_per_mtok": 1.26,
+        "output_per_mtok": 3.96,
+        "cached_input_per_mtok": 0.234,
+        "context_window": 1048575,
+        "event": "snapshot",
+        "changes": []
       }
     ]
   },
@@ -224203,42 +224781,6 @@
       },
       {
         "date": "2026-11-22",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cached_input_per_mtok": 0.01,
-        "context_window": 524288,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-23",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cached_input_per_mtok": 0.01,
-        "context_window": 524288,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-24",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cached_input_per_mtok": 0.01,
-        "context_window": 524288,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-25",
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cached_input_per_mtok": 0.01,
-        "context_window": 524288,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-26",
         "input_per_mtok": 0.05,
         "output_per_mtok": 0.2,
         "cached_input_per_mtok": 0.005,
@@ -224272,7 +224814,63 @@
         "evidence_url": "https://www.upstage.ai/pricing/api",
         "captured_at": "2026-11-26T14:19:51Z",
         "snapshot": "data/evidence/upstage-solar-mini4/2026-11-26.txt",
-        "sha": "7154f2c677"
+        "sha": "7154f2c677",
+        "detected_date": "2026-11-26",
+        "effective_evidence_url": "https://web.archive.org/web/20261122133857/https://www.upstage.ai/pricing/api"
+      },
+      {
+        "date": "2026-11-23",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 524288,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.4,
+          "cached_input_per_mtok": 0.01
+        },
+        "restated_for": "2026-11-26"
+      },
+      {
+        "date": "2026-11-24",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 524288,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.4,
+          "cached_input_per_mtok": 0.01
+        },
+        "restated_for": "2026-11-26"
+      },
+      {
+        "date": "2026-11-25",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 524288,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.1,
+          "output_per_mtok": 0.4,
+          "cached_input_per_mtok": 0.01
+        },
+        "restated_for": "2026-11-26"
+      },
+      {
+        "date": "2026-11-26",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.2,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 524288,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-11-27",
@@ -225346,15 +225944,6 @@
         "date": "2026-10-07",
         "input_per_mtok": 2.0,
         "output_per_mtok": 10.0,
-        "cached_input_per_mtok": 0.2,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-08",
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 10.0,
         "cached_input_per_mtok": 0.1,
         "context_window": 1000000,
         "event": "price_drop",
@@ -225370,9 +225959,25 @@
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "captured_at": "2026-10-07T23:01:14Z",
+        "snapshot": "data/evidence/anthropic-claude-sonnet-5-5/2026-10-07.txt",
+        "sha": "021bc760d5",
+        "detected_date": "2026-10-08"
+      },
+      {
+        "date": "2026-10-08",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.claude.com/docs/en/about-claude/pricing",
         "captured_at": "2026-10-08T00:22:34Z",
         "snapshot": "data/evidence/anthropic-claude-sonnet-5-5/2026-10-08.txt",
-        "sha": "021bc760d5"
+        "sha": "021bc760d5",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-10-09",
@@ -229122,15 +229727,6 @@
       },
       {
         "date": "2026-10-29",
-        "input_per_mtok": 1.36,
-        "output_per_mtok": 4.18,
-        "cached_input_per_mtok": 0.14,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-30",
         "input_per_mtok": 0.7,
         "output_per_mtok": 2.1,
         "cached_input_per_mtok": 0.07,
@@ -229164,7 +229760,23 @@
         "evidence_url": "https://mistral.ai/pricing/api/",
         "captured_at": "2026-10-29T23:13:40Z",
         "snapshot": "data/evidence/mistral-large-4/2026-10-29.txt",
-        "sha": "abe474ab87"
+        "sha": "abe474ab87",
+        "detected_date": "2026-10-30"
+      },
+      {
+        "date": "2026-10-30",
+        "input_per_mtok": 0.7,
+        "output_per_mtok": 2.1,
+        "cached_input_per_mtok": 0.07,
+        "context_window": 1000000,
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://mistral.ai/pricing/api/",
+        "captured_at": "2026-10-29T23:13:40Z",
+        "snapshot": "data/evidence/mistral-large-4/2026-10-29.txt",
+        "sha": "abe474ab87",
+        "event": "reverify",
+        "changes": []
       },
       {
         "date": "2026-10-31",
@@ -230310,429 +230922,6 @@
         "date": "2026-10-13",
         "input_per_mtok": 1.0,
         "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-14",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-15",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-16",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-17",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-18",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-19",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-20",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-21",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-22",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-23",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-24",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-25",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-26",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-27",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-28",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-29",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-30",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-10-31",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-01",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-02",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-03",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-04",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-05",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-06",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-07",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-08",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-09",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-10",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-13",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-14",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-15",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-16",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-17",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-18",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-19",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-20",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-21",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-22",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-23",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-24",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-25",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-26",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-27",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-28",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-29",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-11-30",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
-        "cached_input_per_mtok": 0.05,
-        "context_window": 1000000,
-        "event": "snapshot",
-        "changes": []
-      },
-      {
-        "date": "2026-12-01",
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 2.7,
         "cached_input_per_mtok": 0.1,
         "context_window": 1000000,
         "event": "price_increase",
@@ -230750,7 +230939,616 @@
         "evidence_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
         "captured_at": "2026-11-30T23:13:52Z",
         "snapshot": "data/evidence/stepfun-step-5-preview/2026-11-30.txt",
-        "sha": "9c5bfdfee9"
+        "sha": "9c5bfdfee9",
+        "detected_date": "2026-12-01",
+        "effective_evidence_url": "https://web.archive.org/web/20261013053938/https://platform.stepfun.ai/docs/en/guides/pricing/details"
+      },
+      {
+        "date": "2026-10-14",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-15",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-16",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-17",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-18",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-19",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-20",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-21",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-22",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-23",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-24",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-25",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-26",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-27",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-28",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-29",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-30",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-10-31",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-01",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-02",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-03",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-04",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-05",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-06",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-07",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-08",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-09",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-10",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-13",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-14",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-15",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-16",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-17",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-18",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-19",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-20",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-21",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-22",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-23",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-24",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-25",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-26",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-27",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-28",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-29",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-11-30",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": [],
+        "restated_from": {
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-01"
+      },
+      {
+        "date": "2026-12-01",
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.7,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "snapshot",
+        "changes": []
       },
       {
         "date": "2026-12-02",
@@ -253697,9 +254495,9 @@
     "history": [
       {
         "date": "2026-11-18",
-        "input_per_mtok": 1.425,
-        "output_per_mtok": 4.275,
-        "cached_input_per_mtok": 0.07125,
+        "input_per_mtok": 1.05,
+        "output_per_mtok": 3.15,
+        "cached_input_per_mtok": 0.075,
         "context_window": 1000000,
         "event": "new_model",
         "changes": [],
@@ -253708,7 +254506,13 @@
         "evidence_url": "https://docs.together.ai/docs/serverless-models",
         "captured_at": "2026-11-18T14:15:43Z",
         "snapshot": "data/evidence/together-qwen4-max/2026-11-18.txt",
-        "sha": "484fcfe8f0"
+        "sha": "484fcfe8f0",
+        "restated_from": {
+          "input_per_mtok": 1.425,
+          "output_per_mtok": 4.275,
+          "cached_input_per_mtok": 0.07125
+        },
+        "restated_for": "2026-11-19"
       },
       {
         "date": "2026-11-19",
@@ -253716,36 +254520,15 @@
         "output_per_mtok": 3.15,
         "cached_input_per_mtok": 0.075,
         "context_window": 1000000,
-        "event": "price_change",
-        "changes": [
-          {
-            "field": "input_per_mtok",
-            "old": 1.425,
-            "new": 1.05,
-            "direction": "down",
-            "change_pct": -26.3
-          },
-          {
-            "field": "output_per_mtok",
-            "old": 4.275,
-            "new": 3.15,
-            "direction": "down",
-            "change_pct": -26.3
-          },
-          {
-            "field": "cached_input_per_mtok",
-            "old": 0.07125,
-            "new": 0.075,
-            "direction": "up",
-            "change_pct": 5.3
-          }
-        ],
+        "event": "reverify",
+        "changes": [],
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://www.together.ai/pricing",
         "captured_at": "2026-11-19T11:05:24Z",
         "snapshot": "data/evidence/together-qwen4-max/2026-11-19.txt",
-        "sha": "6bc57ac999"
+        "sha": "6bc57ac999",
+        "redated_to": "2026-11-18"
       },
       {
         "date": "2026-11-20",
@@ -255723,32 +256506,32 @@
       },
       {
         "date": "2026-12-16",
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.005,
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.12,
+        "cached_input_per_mtok": 0.003,
         "context_window": 524288,
         "event": "price_increase",
         "changes": [
           {
             "field": "input_per_mtok",
             "old": 0.01,
-            "new": 0.05,
+            "new": 0.03,
             "direction": "up",
-            "change_pct": 400.0
+            "change_pct": 200.0
           },
           {
             "field": "output_per_mtok",
             "old": 0.04,
-            "new": 0.2,
+            "new": 0.12,
             "direction": "up",
-            "change_pct": 400.0
+            "change_pct": 200.0
           },
           {
             "field": "cached_input_per_mtok",
             "old": 0.001,
-            "new": 0.005,
+            "new": 0.003,
             "direction": "up",
-            "change_pct": 400.0
+            "change_pct": 200.0
           }
         ],
         "source": "verified",
@@ -255756,25 +256539,45 @@
         "evidence_url": "https://www.upstage.ai/pricing/api",
         "captured_at": "2026-12-07T00:28:44Z",
         "snapshot": "data/evidence/upstage-solar-mini-4-5/2026-12-16.txt",
-        "sha": "5b9a444ed6"
+        "sha": "5b9a444ed6",
+        "restated_from": {
+          "input_per_mtok": 0.05,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.005
+        },
+        "restated_for": "2026-12-19",
+        "effective_evidence_url": "https://www.upstage.ai/pricing/api",
+        "detected_date": "2026-12-19"
       },
       {
         "date": "2026-12-17",
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.005,
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.12,
+        "cached_input_per_mtok": 0.003,
         "context_window": 524288,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.05,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.005
+        },
+        "restated_for": "2026-12-19"
       },
       {
         "date": "2026-12-18",
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.2,
-        "cached_input_per_mtok": 0.005,
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.12,
+        "cached_input_per_mtok": 0.003,
         "context_window": 524288,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.05,
+          "output_per_mtok": 0.2,
+          "cached_input_per_mtok": 0.005
+        },
+        "restated_for": "2026-12-19"
       },
       {
         "date": "2026-12-19",
@@ -255782,30 +256585,8 @@
         "output_per_mtok": 0.12,
         "cached_input_per_mtok": 0.003,
         "context_window": 524288,
-        "event": "price_drop",
-        "changes": [
-          {
-            "field": "input_per_mtok",
-            "old": 0.05,
-            "new": 0.03,
-            "direction": "down",
-            "change_pct": -40.0
-          },
-          {
-            "field": "output_per_mtok",
-            "old": 0.2,
-            "new": 0.12,
-            "direction": "down",
-            "change_pct": -40.0
-          },
-          {
-            "field": "cached_input_per_mtok",
-            "old": 0.005,
-            "new": 0.003,
-            "direction": "down",
-            "change_pct": -40.0
-          }
-        ],
+        "event": "reverify",
+        "changes": [],
         "source": "verified",
         "confidence": "verified",
         "evidence_url": "https://www.upstage.ai/pricing/api",
