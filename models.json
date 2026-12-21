@@ -1538,6 +1538,37 @@
     "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   {
+    "id": "anthropic-claude-opus-5-6",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6",
+    "category": "flagship",
+    "input_per_mtok": 4.0,
+    "output_per_mtok": 20.0,
+    "cached_input_per_mtok": 0.2,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-21",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Anthropic's newest Opus, launched 2026-12-21 alongside Sonnet 5.6. Anthropic calls it a substantial improvement on Opus 5.5 at the same price, with big gains in vision and spatial work (simulations, front-end, dense charts, 3D). $4/$20 per 1M tokens with cache reads at $0.20 (5% of input); Batch API halves it to $2/$10. Fast mode is $8/$40. 1M-token context, 128K max output.",
+    "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tags": [
+      "reasoning",
+      "multimodal",
+      "flagship"
+    ],
+    "featured": true,
+    "last_updated": "2026-12-21",
+    "released_source": "https://www.anthropic.com/news/claude-opus-5-6",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
     "id": "anthropic-claude-sonnet-4-5",
     "provider": "Anthropic",
     "model": "Claude Sonnet 4.5",
@@ -1701,6 +1732,38 @@
     "released_source": "https://www.anthropic.com/claude-sonnet-5-5",
     "released_verified": "2026-09-29",
     "status_verified": "2026-10-08",
+    "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+    "id": "anthropic-claude-sonnet-5-6",
+    "provider": "Anthropic",
+    "model": "Claude Sonnet 5.6",
+    "category": "mid-tier",
+    "input_per_mtok": 2.0,
+    "output_per_mtok": 10.0,
+    "cached_input_per_mtok": 0.1,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-21",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Anthropic's newest Sonnet, launched 2026-12-21 alongside Opus 5.6. Anthropic says it is much more capable than Sonnet 5.5 and more dependable on high-volume work, at the same per-token price; it is the new default on the claude.ai Free plan. $2/$10 per 1M tokens, cache reads $0.10 (5% of input), cache writes $2.50; Batch API halves it to $1/$5. 1M-token context, 128K max output.",
+    "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tags": [
+      "reasoning",
+      "mid-tier",
+      "multimodal",
+      "agentic"
+    ],
+    "featured": true,
+    "last_updated": "2026-12-21",
+    "released_source": "https://www.anthropic.com/news/claude-sonnet-5-6",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
     "status_source": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   {

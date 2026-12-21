@@ -264836,5 +264836,47 @@
         "sha": "cff35be2bf"
       }
     ]
+  },
+  "anthropic-claude-opus-5-6": {
+    "model": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "input_per_mtok": 4.0,
+        "output_per_mtok": 20.0,
+        "cached_input_per_mtok": 0.2,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "captured_at": "2026-12-21T23:08:54Z",
+        "snapshot": "data/evidence/anthropic-claude-opus-5-6/2026-12-21.txt",
+        "sha": "bf64af6038"
+      }
+    ]
+  },
+  "anthropic-claude-sonnet-5-6": {
+    "model": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cached_input_per_mtok": 0.1,
+        "context_window": 1000000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "captured_at": "2026-12-21T23:08:58Z",
+        "snapshot": "data/evidence/anthropic-claude-sonnet-5-6/2026-12-21.txt",
+        "sha": "bf64af6038"
+      }
+    ]
   }
 }
