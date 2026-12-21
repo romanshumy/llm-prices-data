@@ -10537,6 +10537,40 @@
     "status_source": "https://deepinfra.com/pricing"
   },
   {
+    "id": "deepinfra-gemma-4-31b",
+    "provider": "DeepInfra",
+    "model": "Gemma 4 31B",
+    "vendor_sku": "gemma-4-31B-it",
+    "category": "budget",
+    "input_per_mtok": 0.2,
+    "output_per_mtok": 0.4,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-04-02",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "31B",
+    "description": "Google's open-weights Gemma 4 31B (instruction-tuned) on DeepInfra's serverless API. $0.20/$0.40 per 1M tokens.",
+    "price_note": "DeepInfra's model page for google/gemma-4-31B-it and its pricing page both print gemma-4-31B-it at $0.20 input / $0.40 output per 1M tokens, with no cached-input rate (read 2026-12-21). That is DeepInfra's standard tier; it also sells a Priority tier at 1.5x and a Flex tier at 0.8x. DeepInfra's separate -turbo and -Ultra serving variants of the same model are priced differently and are not this row.",
+    "pricing_url": "https://deepinfra.com/google/gemma-4-31B-it",
+    "tags": [
+      "budget",
+      "open-weights",
+      "multimodal"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-21",
+    "released_source": "https://openrouter.ai/google/gemma-4-31b-it",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://deepinfra.com/google/gemma-4-31B-it"
+  },
+  {
     "id": "google-gemini-3-pro-image",
     "provider": "Google",
     "model": "Gemini 3 Pro Image",
@@ -12851,11 +12885,11 @@
       "text"
     ],
     "released": "2025-08-05",
-    "status": "Current",
+    "status": "Preview",
     "open_source": true,
     "parameters": "120B",
     "description": "OpenAI's open-weights GPT-OSS 120B on SambaNova Cloud, served on SambaNova's own RDU hardware. $0.22/$0.59 per 1M tokens.",
-    "price_note": "SambaNova Cloud's pricing page prints gpt-oss-120b at $0.22 input / $0.59 output per 1M tokens, with no cached-input rate (read 2026-12-19).",
+    "price_note": "SambaNova Cloud's pricing page prints gpt-oss-120b at $0.22 input / $0.59 output per 1M tokens, with no cached-input rate (read 2026-12-19). SambaNova's model docs label every SambaCloud model a Preview: for evaluation and developer experimentation only, not for production use, with limited capacity, and liable to be removed at short notice (read 2026-12-21).",
     "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
     "tags": [
       "budget",
@@ -12866,8 +12900,8 @@
     "last_updated": "2026-12-19",
     "released_source": "https://openai.com/index/introducing-gpt-oss/",
     "released_verified": "2026-12-19",
-    "status_verified": "2026-12-19",
-    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models"
   },
   {
     "id": "sambanova-glm-5-3",
@@ -12882,11 +12916,11 @@
       "text"
     ],
     "released": "2026-08-14",
-    "status": "Current",
+    "status": "Preview",
     "open_source": true,
     "parameters": null,
     "description": "Z.AI's GLM-5.3 on SambaNova Cloud, served on SambaNova's own RDU hardware. $2.80/$8.80 per 1M tokens; cached input $0.14.",
-    "price_note": "SambaNova Cloud's pricing page prints GLM-5.3 at $2.80 input / $0.14 cached input / $8.80 output per 1M tokens (read 2026-12-19). That is twice Z.AI's own $1.40 / $4.40.",
+    "price_note": "SambaNova Cloud's pricing page prints GLM-5.3 at $2.80 input / $0.14 cached input / $8.80 output per 1M tokens (read 2026-12-19). That is twice Z.AI's own $1.40 / $4.40. SambaNova's model docs label every SambaCloud model a Preview: for evaluation and developer experimentation only, not for production use, with limited capacity, and liable to be removed at short notice (read 2026-12-21).",
     "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
     "tags": [
       "open-weights",
@@ -12898,8 +12932,8 @@
     "last_updated": "2026-12-19",
     "released_source": "https://z.ai/blog/glm-5.3",
     "released_verified": "2026-12-19",
-    "status_verified": "2026-12-19",
-    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models"
   },
   {
     "id": "sambanova-minimax-m3-1-flash",
@@ -12916,11 +12950,11 @@
       "video"
     ],
     "released": "2026-10-19",
-    "status": "Current",
+    "status": "Preview",
     "open_source": false,
     "parameters": null,
     "description": "MiniMax's MiniMax-M3.1-Flash on SambaNova Cloud, served on SambaNova's own RDU hardware. $0.30/$1.20 per 1M tokens; cached input $0.03.",
-    "price_note": "SambaNova Cloud's pricing page prints MiniMax-M3.1-Flash at $0.30 input / $0.03 cached input / $1.20 output per 1M tokens (read 2026-12-19). That is twice MiniMax's own $0.15 / $0.60.",
+    "price_note": "SambaNova Cloud's pricing page prints MiniMax-M3.1-Flash at $0.30 input / $0.03 cached input / $1.20 output per 1M tokens (read 2026-12-19). That is twice MiniMax's own $0.15 / $0.60. SambaNova's model docs label every SambaCloud model a Preview: for evaluation and developer experimentation only, not for production use, with limited capacity, and liable to be removed at short notice (read 2026-12-21).",
     "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
     "tags": [
       "budget",
@@ -12933,8 +12967,42 @@
     "last_updated": "2026-12-19",
     "released_source": "https://www.minimax.io/blog/minimax-m31f",
     "released_verified": "2026-12-19",
-    "status_verified": "2026-12-19",
-    "status_source": "https://cloud.sambanova.ai/plans/pricing"
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models"
+  },
+  {
+    "id": "sambanova-gemma-4-31b",
+    "provider": "SambaNova",
+    "model": "Gemma 4 31B",
+    "vendor_sku": "gemma-4-31B-it",
+    "category": "budget",
+    "input_per_mtok": 0.38,
+    "output_per_mtok": 1.15,
+    "cached_input_per_mtok": null,
+    "context_window": 131072,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-04-02",
+    "status": "Preview",
+    "open_source": true,
+    "parameters": "31B",
+    "description": "Google's open-weights Gemma 4 31B (instruction-tuned) on SambaNova Cloud, served on SambaNova's own RDU hardware, as a preview. $0.38/$1.15 per 1M tokens.",
+    "price_note": "SambaNova Cloud's pricing page prints gemma-4-31B-it at $0.38 input / $1.15 output per 1M tokens, with no cached-input rate (read 2026-12-21). SambaNova's model docs label every SambaCloud model a Preview: for evaluation and developer experimentation only, not for production use, with limited capacity, and liable to be removed at short notice (read 2026-12-21).",
+    "pricing_url": "https://cloud.sambanova.ai/plans/pricing",
+    "tags": [
+      "budget",
+      "open-weights",
+      "multimodal"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-21",
+    "released_source": "https://openrouter.ai/google/gemma-4-31b-it",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models"
   },
   {
     "id": "cerebras-gpt-oss-120b",

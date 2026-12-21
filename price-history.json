@@ -264752,5 +264752,47 @@
         "sha": "d30bec5319"
       }
     ]
+  },
+  "deepinfra-gemma-4-31b": {
+    "model": "Gemma 4 31B",
+    "provider": "DeepInfra",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.4,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/google/gemma-4-31B-it",
+        "captured_at": "2026-12-21T00:21:29Z",
+        "snapshot": "data/evidence/deepinfra-gemma-4-31b/2026-12-21.txt",
+        "sha": "a9c988a602"
+      }
+    ]
+  },
+  "sambanova-gemma-4-31b": {
+    "model": "Gemma 4 31B",
+    "provider": "SambaNova",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "input_per_mtok": 0.38,
+        "output_per_mtok": 1.15,
+        "cached_input_per_mtok": null,
+        "context_window": 131072,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.sambanova.ai/plans/pricing",
+        "captured_at": "2026-12-21T00:21:28Z",
+        "snapshot": "data/evidence/sambanova-gemma-4-31b/2026-12-21.txt",
+        "sha": "e5e7530abd"
+      }
+    ]
   }
 }
