@@ -4,6 +4,10 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2026-12-21
+
+- **Muse Glimmer 1.5** (DeepInfra) launched — $0.3 in / $1.2 out per 1M tokens
+
 ## 2026-12-19
 
 - **Inkling 2 Small** (Fireworks) launched — $0.3 in / $1.0 out per 1M tokens

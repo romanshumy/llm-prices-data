@@ -7175,6 +7175,40 @@
     "availability_note": "This is Together's price for hosting Meta's model, not a price from Meta. Meta does not sell Muse Glimmer per token at all — its own Model API rate card (ai.developer.meta.com/docs/pricing-rate-limits, read 2026-08-28) prices only muse-spark-1.1/1.2 and muse-spark-1.2-contributor, and ships Glimmer as open weights under Apache 2.0. Fireworks publishes the same $0.35/$1.50 for it. The 131,072-token window is what Together's own serverless-models card lists for meta-models/Muse-Glimmer-30B."
   },
   {
+    "id": "deepinfra-muse-glimmer-1-5",
+    "provider": "DeepInfra",
+    "model": "Muse Glimmer 1.5",
+    "category": "budget",
+    "input_per_mtok": 0.3,
+    "output_per_mtok": 1.2,
+    "cached_input_per_mtok": 0.04,
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-12-18",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "30B",
+    "description": "Meta's open-weights Muse Glimmer 1.5 (30B, multimodal) on DeepInfra's serverless API. $0.30/$1.20 per 1M tokens; cached input $0.04. DeepInfra serves the full 1,048,576-token context in FP4.",
+    "pricing_url": "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B",
+    "tags": [
+      "open-weights",
+      "budget",
+      "caching",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-21",
+    "released_source": "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B",
+    "availability_note": "This is DeepInfra's price for hosting Meta's model, not a price from Meta. Meta sells no per-token Muse Glimmer SKU: its own rate card (dev.meta.ai/docs/pricing-rate-limits, read 2026-12-19) prices only Spark, Ember, Wonder, Image, Video and Voice, and ships Glimmer 1.5 as open weights under Apache 2.0. DeepInfra's model page for meta-models/Muse-Glimmer-1.5-30B prints $0.30 in / $1.20 out / $0.04 cached per 1M tokens and a 1,048,576-token context (read 2026-12-21)."
+  },
+  {
     "id": "together-muse-spark-open",
     "provider": "Together",
     "model": "Muse Spark Open",
