@@ -6,6 +6,8 @@ links back to the provider's official pricing page on the site.
 
 ## 2026-12-21
 
+- **Gemini Decision 2** (Google) launched — $0.1 in / $0.0 out per 1M tokens
+- **Ministral 3 14B** (Mistral) launched — $0.2 in / $0.2 out per 1M tokens
 - **Muse Glimmer 1.5** (DeepInfra) launched — $0.3 in / $1.2 out per 1M tokens
 - **Gemma 4 31B** (DeepInfra) launched — $0.2 in / $0.4 out per 1M tokens
 - **Gemma 4 31B** (SambaNova) launched — $0.38 in / $1.15 out per 1M tokens

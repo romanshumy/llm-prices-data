@@ -10172,6 +10172,7 @@ google-gemini-decision-1,Gemini Decision 1,Google,2026-12-18,snapshot,,0.1,0.0,
 google-gemini-decision-1,Gemini Decision 1,Google,2026-12-19,snapshot,,0.1,0.0,
 google-gemini-decision-1,Gemini Decision 1,Google,2026-12-20,snapshot,,0.1,0.0,
 google-gemini-decision-1,Gemini Decision 1,Google,2026-12-21,snapshot,,0.1,0.0,
+google-gemini-decision-2,Gemini Decision 2,Google,2026-12-21,new_model,verified,0.1,0.0,
 google-gemini-helium,Gemini Helium,Google,2026-12-18,new_model,verified,1.5,7.5,0.075
 google-gemini-helium,Gemini Helium,Google,2026-12-19,snapshot,,1.5,7.5,0.075
 google-gemini-helium,Gemini Helium,Google,2026-12-20,snapshot,,1.5,7.5,0.075
@@ -14160,6 +14161,7 @@ mistral-medium-3-5,Mistral Medium 3.5,Mistral,2026-12-18,snapshot,,1.5,7.5,
 mistral-medium-3-5,Mistral Medium 3.5,Mistral,2026-12-19,snapshot,,1.5,7.5,
 mistral-medium-3-5,Mistral Medium 3.5,Mistral,2026-12-20,snapshot,,1.5,7.5,
 mistral-medium-3-5,Mistral Medium 3.5,Mistral,2026-12-21,snapshot,,1.5,7.5,
+mistral-ministral-14b,Ministral 3 14B,Mistral,2026-12-21,new_model,verified,0.2,0.2,
 mistral-ministral-3b,Ministral 3 3B,Mistral,2026-03-09,backfill,litellm-archive,0.1,0.1,
 mistral-ministral-3b,Ministral 3 3B,Mistral,2026-06-23,backfill,litellm-archive,0.1,0.1,
 mistral-ministral-3b,Ministral 3 3B,Mistral,2026-06-25,baseline,,0.1,0.1,

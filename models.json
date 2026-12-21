@@ -3515,6 +3515,40 @@
     "status_source": "https://ai.google.dev/gemini-api/docs/models/gemini-decision-1"
   },
   {
+    "id": "google-gemini-decision-2",
+    "provider": "Google",
+    "model": "Gemini Decision 2",
+    "category": "budget",
+    "input_per_mtok": 0.1,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "released": "2026-12-15",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Google's second decision model for the Decisions API. It reads text, images, video, audio or PDFs plus your questions and returns calibrated probabilities for each answer (yes or no, one of your options, or a level on your rubric), not generated text. Google says it is more accurate and faster than Gemini Decision 1 at the same price. One request can ask up to 1,000 questions about the same input, and the shared input is billed once. $0.10 per 1M input tokens; it generates zero output tokens.",
+    "price_note": "Google's Gemini API pricing page lists Gemini Decision 2 at $0.10 per 1M input tokens (text, image, video, audio, PDF) on the paid tier, and the output price as 'Not applicable (0 output tokens)'. You pay for input only: the shared input is billed once per request, and each question adds tokens for its own instructions, criteria and formatting. The $0 output here is Google's published rate, not a missing number. There is no context caching and no Batch API price.",
+    "availability_note": "Released December 15, 2026. Gemini Decision 1 is still available with no shutdown date. The free tier is free of charge; on the paid tier your prompts are not used to improve Google's products. Input is capped at 262,144 tokens per request.",
+    "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-21",
+    "released_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://ai.google.dev/gemini-api/docs/models/gemini-decision-2"
+  },
+  {
     "id": "google-gemini-3-8-flash",
     "provider": "Google",
     "model": "Gemini 3.8 Flash",
@@ -4737,6 +4771,37 @@
     "status_source": "https://mistral.ai/pricing/api/"
   },
   {
+    "id": "mistral-ministral-14b",
+    "provider": "Mistral",
+    "model": "Ministral 3 14B",
+    "category": "budget",
+    "input_per_mtok": 0.2,
+    "output_per_mtok": 0.2,
+    "cached_input_per_mtok": null,
+    "context_window": 256000,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2025-12-02",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "14B",
+    "description": "Largest of Mistral's small Ministral 3 models, with open weights under Apache 2.0 and image input. Mistral names it the replacement for Pixtral 12B. $0.20/$0.20 per 1M tokens.",
+    "pricing_url": "https://mistral.ai/pricing/api/",
+    "vendor_sku": "Ministral 3 (14B)",
+    "tags": [
+      "budget",
+      "open-weights",
+      "multimodal"
+    ],
+    "last_updated": "2026-12-21",
+    "released_source": "https://mistral.ai/news/mistral-3",
+    "released_verified": "2026-12-21",
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.mistral.ai/models/ministral-3-14b-25-12"
+  },
+  {
     "id": "mistral-large-3",
     "provider": "Mistral",
     "model": "Mistral Large 3",
@@ -5071,6 +5136,7 @@
     ],
     "last_updated": "2026-09-11",
     "retired_on": "2025-12-31",
+    "superseded_by": "mistral-ministral-14b",
     "status_source": "https://docs.mistral.ai/models/overview",
     "status_verified": "2026-07-25",
     "availability_note": "pixtral-12b-2409 retired from the Mistral API 2025-12-31."
