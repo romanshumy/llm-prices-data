@@ -2294,10 +2294,11 @@
     "last_updated": "2026-12-07",
     "released_source": "https://openrouter.ai/meta/muse-glimmer-30b",
     "released_verified": "2026-08-28",
-    "status_verified": "2026-12-07",
+    "status_verified": "2026-12-21",
     "status_source": "https://docs.fireworks.ai/updates/changelog",
-    "availability_note": "Fireworks took Muse Glimmer 30B off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to NVIDIA Nemotron 3.5 Lightning 30B A3B. The serverless pricing page no longer lists Muse Glimmer 30B, so $0.35/$1.50 per 1M tokens (cached $0.04) is what it last cost per token on Fireworks, not a rate you can buy today. Checked against Fireworks' changelog, model page and serverless pricing page on 2026-12-07.",
-    "retired_on": "2026-09-25"
+    "availability_note": "Fireworks took Muse Glimmer 30B off its serverless API on 2026-09-25. Its changelog announced the cut on 2026-09-12 and confirmed on 2026-09-26 that it is in effect: the model is \"no longer available on public serverless\". Dedicated deployments, which Fireworks bills by GPU time rather than per token, are unaffected. Fireworks points serverless users to NVIDIA Nemotron 3.5 Lightning 30B A3B. The serverless pricing page no longer lists Muse Glimmer 30B, so $0.35/$1.50 per 1M tokens (cached $0.04) is what it last cost per token on Fireworks, not a rate you can buy today. Since 2026-12-09 Fireworks lists Muse Glimmer 30B only as a base for LoRA adapters you load yourself (Specialized Model Inference, billed at that same rate); the base model is not offered on its own. Checked against Fireworks' changelog and serverless pricing page on 2026-12-21.",
+    "retired_on": "2026-09-25",
+    "superseded_by": "fireworks-nvidia-nemotron-3-5-lightning"
   },
   {
     "id": "fireworks-muse-spark-open",
@@ -5184,7 +5185,7 @@
     "status": "Deprecated",
     "open_source": true,
     "parameters": null,
-    "description": "Kimi K2.6, the multimodal model Moonshot released in April 2026; deprecated, with retirement expected in late December 2026. $0.95/$4.00 per 1M; cached $0.16.",
+    "description": "Kimi K2.6, the multimodal model Moonshot released in April 2026; deprecated; Moonshot plans to retire it by the end of December 2026. $0.95/$4.00 per 1M; cached $0.16.",
     "pricing_url": "https://platform.kimi.ai/docs/pricing/chat",
     "tags": [
       "open-weights",
@@ -5193,9 +5194,10 @@
       "multimodal"
     ],
     "last_updated": "2026-06-25",
-    "status_verified": "2026-12-07",
-    "status_source": "https://platform.kimi.ai/docs/models",
-    "availability_note": "Moonshot closed kimi-k2.6 to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07.",
+    "status_verified": "2026-12-21",
+    "status_source": "https://platform.kimi.ai/docs/pricing/chat",
+    "superseded_by": "moonshot-kimi-k3-1-pro",
+    "availability_note": "Moonshot closed kimi-k2.6 to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", and its pricing page says \"We plan to retire all K2 series models by the end of December 2026\"; it gives no exact day and links the Kimi K3.1 Pro quickstart for migration. Checked against Moonshot's pricing page on 2026-12-21.",
     "released_source": "https://www.kimi.ai/blog/kimi-k2-6",
     "released_verified": "2026-12-07"
   },
@@ -5228,9 +5230,10 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-12-07",
-    "status_source": "https://platform.kimi.ai/docs/models",
-    "availability_note": "Moonshot closed kimi-k2.7-code to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07."
+    "status_verified": "2026-12-21",
+    "status_source": "https://platform.kimi.ai/docs/pricing/chat",
+    "superseded_by": "moonshot-kimi-k3-1-pro",
+    "availability_note": "Moonshot closed kimi-k2.7-code to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", and its pricing page says \"We plan to retire all K2 series models by the end of December 2026\"; it gives no exact day and links the Kimi K3.1 Pro quickstart for migration. Checked against Moonshot's pricing page on 2026-12-21."
   },
   {
     "id": "moonshot-kimi-k2-7-code-highspeed",
@@ -5262,9 +5265,10 @@
     "last_updated": "2026-06-25",
     "released_source": "https://www.marktechpost.com/2026/06/12/moonshot-ai-releases-kimi-k2-7-code-a-coding-model-reporting-21-8-on-kimi-code-bench-v2-over-k2-6/",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-12-07",
-    "status_source": "https://platform.kimi.ai/docs/models",
-    "availability_note": "Moonshot closed kimi-k2.7-code-highspeed to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", with retirement expected in late December 2026; it gives no exact day and points users to Kimi K3.1 Pro. Checked against Moonshot's model list and pricing page on 2026-12-07."
+    "status_verified": "2026-12-21",
+    "status_source": "https://platform.kimi.ai/docs/pricing/chat",
+    "superseded_by": "moonshot-kimi-k3-1-pro-highspeed",
+    "availability_note": "Moonshot closed kimi-k2.7-code-highspeed to newly registered users on 2026-10-31 (users registered before November 1 can keep using it) and lists it under \"Deprecated Models\", and its pricing page says \"We plan to retire all K2 series models by the end of December 2026\"; it gives no exact day and links the Kimi K3.1 Pro quickstart for migration. Checked against Moonshot's pricing page on 2026-12-21."
   },
   {
     "id": "moonshot-kimi-k3",
@@ -6934,7 +6938,7 @@
     "status": "Retired",
     "open_source": true,
     "parameters": "1.6T (49B active)",
-    "description": "Retired by Together in late August 2026, when its pricing table stopped listing the undated DeepSeek V4 Pro endpoint (deepseek-ai/DeepSeek-V4-Pro). This is DeepSeek's April 2026 V4 Pro build. Together went on to serve the August GA build as DeepSeek V4 Pro 0813, which it removed on 2026-12-09. Last listed at $1.74/$3.48 per 1M tokens (cached $0.20).",
+    "description": "Retired by Together on 2026-08-27, when it removed the undated DeepSeek V4 Pro endpoint (deepseek-ai/DeepSeek-V4-Pro) from its serverless API. This is DeepSeek's April 2026 V4 Pro build. Together went on to serve the August GA build as DeepSeek V4 Pro 0813, which it removed on 2026-12-09. Last listed at $1.74/$3.48 per 1M tokens (cached $0.20).",
     "price_note": "Together's pricing table listed the undated DeepSeek V4 Pro at $1.74 input / $0.20 cached input / $3.48 output per 1M tokens on every read from 2026-07-06 to 2026-08-24, with a 512,000-token window in FP4. From 2026-08-17 the dated DeepSeek V4 Pro 0813 endpoint was listed beside it at $1.32 / $0.13 / $3.96. That is a different build with its own page here, not a price cut on this one. $1.74/$3.48 is what this endpoint last cost, not a rate you can buy today.",
     "pricing_url": "https://www.together.ai/pricing",
     "tags": [
@@ -6948,10 +6952,10 @@
     "last_updated": "2026-08-29",
     "released_source": "https://api-docs.deepseek.com/news/news260424",
     "released_verified": "2026-06-27",
-    "status_verified": "2026-12-19",
-    "status_source": "https://www.together.ai/pricing",
-    "availability_note": "Retired 2026-08-29: superseded by DeepSeek V4 Pro 0813 (together-deepseek-v4-pro-0813). Together's pricing table still listed the undated DeepSeek V4 Pro on 2026-08-24 (our read) but not on 2026-08-29 (Wayback Machine capture), and the serverless models card no longer listed it by 2026-09-02. The 0813 endpoint that replaced it was itself removed from Together's serverless API on 2026-12-09.",
-    "retired_on": "2026-08-29",
+    "status_verified": "2026-12-21",
+    "status_source": "https://docs.together.ai/docs/deprecations",
+    "availability_note": "Retired 2026-08-27: superseded by DeepSeek V4 Pro 0813 (together-deepseek-v4-pro-0813). Together's deprecations page gives 2026-08-27 as the removal date for deepseek-ai/DeepSeek-V4-Pro (checked 2026-12-21). The 0813 endpoint that replaced it was itself removed from Together's serverless API on 2026-12-09.",
+    "retired_on": "2026-08-27",
     "superseded_by": "together-deepseek-v4-pro-0813"
   },
   {
@@ -10616,10 +10620,10 @@
     ],
     "released": "2026-05-28",
     "released_source": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "status": "Deprecated",
+    "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "Deprecated: Google recommends Nano Banana 3 instead and has not announced a shutdown date, so it is still sold at the rates below. Google's fast native image generation and editing model, sold as Nano Banana 2 and used as the default image engine across Google's own products. Generated images are billed as output tokens at $60 per 1M — about $0.067 for a 1K image.",
+    "description": "Google's fast native image generation and editing model, sold as Nano Banana 2 and used as the default image engine across Google's own products. Generated images are billed as output tokens at $60 per 1M — about $0.067 for a 1K image.",
     "price_note": "This model publishes two per-token output rates: $3.00 per 1M for text and thinking tokens, and $60.00 per 1M for generated image tokens. The tracked output price is the image rate, because image generation is what the model is bought for — cost a text-only turn at $3.00 instead. Google's own equivalents: 747 output tokens for a 0.5K image ($0.045), 1120 for 1K ($0.067), 1680 for 2K ($0.101) and 2520 for 4K ($0.151).",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "tags": [
@@ -10629,11 +10633,10 @@
     "featured": false,
     "last_updated": "2026-10-12",
     "source": "verified",
-    "status_verified": "2026-12-14",
+    "status_verified": "2026-12-21",
     "status_source": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "shutdown_date": null,
     "superseded_by": "google-gemini-nano-banana-3",
-    "availability_note": "Google's deprecations page lists Gemini 3.1 Flash Image (gemini-3.1-flash-image) with Nano Banana 3 (gemini-nano-banana-3) as its recommended replacement and no shutdown date. It stays available, billed at the listed rate. Checked against Google's deprecations page on 2026-12-14."
+    "availability_note": "Google's deprecations page lists Gemini 3.1 Flash Image (gemini-3.1-flash-image) among its active Nano Banana models, with no shutdown date, and names Nano Banana 3 (gemini-nano-banana-3) as the recommended replacement. Google has not deprecated it. Checked against Google's deprecations page on 2026-12-21."
   },
   {
     "id": "google-gemini-3-1-flash-lite-image",
