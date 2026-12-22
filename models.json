@@ -3711,7 +3711,24 @@
     "status_source": "https://ai.google.dev/gemini-api/docs/changelog",
     "shutdown_date": null,
     "superseded_by": "google-gemini-3-8-flash",
-    "availability_note": "Google deprecated Gemini 3.7 Flash (gemini-3.7-flash) on October 8, 2026 and replaced it with Gemini 3.8 Flash. It can no longer be selected in Google AI Studio, and API requests to gemini-3.7-flash are automatically routed to gemini-3.8-flash. Google has not printed a shutdown date."
+    "availability_note": "Google deprecated Gemini 3.7 Flash (gemini-3.7-flash) on October 8, 2026 and replaced it with Gemini 3.8 Flash. It can no longer be selected in Google AI Studio, and API requests to gemini-3.7-flash are automatically routed to gemini-3.8-flash. Google has not printed a shutdown date.",
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-22",
+      "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "reason": "Google's dated introductory pricing for Gemini 3.7 Flash ends December 31 2026; Google's Vertex AI pricing page names 3.7 Flash alongside 3.8 Flash and applies standard pricing of $1.50/$7.50 from January 1 2027",
+      "decided_in": "MOD-2180",
+      "set": {
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 7.5,
+        "cached_input_per_mtok": 0.15,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "Deprecated: Google replaced it with Gemini 3.8 Flash on October 8, 2026 and routes its API requests there. Google's fast multimodal Flash model, launched 2026-08-13 as the successor to Gemini 3.6 Flash — built for agentic workflows, coding and multi-step reasoning. Priced at Google's standard rate of $1.50/$7.50 per 1M tokens since January 1 2027, when the dated introductory schedule ended — the same rate Gemini 3.8 Flash, which now serves its requests, bills. 1M-token context with native image, audio and video input.",
+        "price_note": "Standard pricing, per 1M tokens: input $1.50, output $7.50 (including thinking tokens), context caching $0.15 — the rate Google applies to Gemini 3.7 Flash from January 1, 2027. Google's Vertex AI pricing page (read 2026-12-22) still names this model: 'Gemini 3.8 Flash, Gemini 3.7 Flash, and CodeMender using these models are offered with introductory pricing of $0.75 / $3.75 per 1M tokens input / output through December 31, 2026. Starting January 1, 2027, standard pricing of $1.5 / $7.5 per 1M tokens input / output will apply.' The Gemini API pricing page no longer has a 3.7 Flash section; requests sent there to gemini-3.7-flash are served by Gemini 3.8 Flash, whose section prints the same $1.50 / $7.50 / $0.15 standard rate from January 1, 2027. The dated introductory schedule that ran through December 31, 2026 priced it at $0.75 input, $3.75 output and $0.075 caching."
+      }
+    }
   },
   {
     "id": "google-gemini-3-5-flash-lite",
@@ -9646,7 +9663,24 @@
     "last_updated": "2026-11-04",
     "source": "verified",
     "status_verified": "2026-12-21",
-    "status_source": "https://cloud.tencent.com/document/product/1823/130055"
+    "status_source": "https://cloud.tencent.com/document/product/1823/130055",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-31T16:00:00Z",
+      "announced_on": "2026-12-22",
+      "source_url": "https://cloud.tencent.com/document/product/1823/130055",
+      "reason": "Tencent's Hy4 50% launch discount ends 2026-12-31 23:59:59 Beijing time (15:59:59 UTC); the TokenHub list price applies from then",
+      "decided_in": "MOD-2180",
+      "set": {
+        "input_per_mtok": 0.834,
+        "output_per_mtok": 2.501,
+        "cached_input_per_mtok": 0.042,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "Tencent Hy4 — the official release of Tencent's Hy4 flagship, launched 2026-11-04 after Hy4 preview (which Tencent dated offline on 2026-12-07). Its weights are public on Hugging Face (tencent/Hy4) under Tencent's own Tencent Hy License. Tencent's model list gives it image understanding on top of deep thinking, structured output, function calling and caching, with a 1M context window (960K maximum input, 64K maximum output); the endpoint Tencent operates reports 1,048,576 tokens, the figure published here. Priced at Tencent's full ¥6/¥18 list rate ($0.834/$2.501) since January 1 2027 (Beijing time), when the 50% launch discount that ran through December 31 2026 (Beijing time) ended.",
+        "price_note": "Tencent lists Hy4 in RMB on its TokenHub rate card at ¥6 in / ¥18 out / ¥0.3 cache-hit per 1M tokens, the same list as Hy4 preview. The USD above is that list price at the 7.197 CNY/USD Tencent uses for Hy4 preview ($0.834 / $2.501 / $0.042). From the model's release until 2026-12-31 23:59:59 Beijing time, Tencent billed Hy4 at 50% of list ($0.417 / $1.2505 / $0.021); the card states that once the period ends the model is billed at list price again. Read 2026-12-22 on cloud.tencent.com/document/product/1823/130055 (page last updated 2026-12-21), which still dated the discount to December 31 with no extension."
+      }
+    }
   },
   {
     "id": "tencent-hy4-flash",
