@@ -266061,5 +266061,26 @@
         "changes": []
       }
     ]
+  },
+  "subquadratic-subq-savant-1-5": {
+    "model": "SubQ Savant 1.5",
+    "provider": "Subquadratic",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.25,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 4194304,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://subq.ai/pricing",
+        "captured_at": "2026-12-22T14:21:02Z",
+        "snapshot": "data/evidence/subquadratic-subq-savant-1-5/2026-12-22.txt",
+        "sha": "96064e1056"
+      }
+    ]
   }
 }

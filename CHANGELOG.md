@@ -4,6 +4,10 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2026-12-22
+
+- **SubQ Savant 1.5** (Subquadratic) launched — $0.05 in / $0.25 out per 1M tokens
+
 ## 2026-12-21
 
 - **Claude Opus 5.6** (Anthropic) launched — $4.0 in / $20.0 out per 1M tokens

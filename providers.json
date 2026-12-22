@@ -486,5 +486,14 @@
     "affiliate_url": "https://cloud.cerebras.ai/",
     "logo_color": "#f15a29",
     "founded": 2016
+  },
+  {
+    "id": "subquadratic",
+    "name": "Subquadratic",
+    "type": "commercial",
+    "description": "AI research company building language models whose attention cost grows subquadratically with context length, so very long prompts stay cheap. It sells SubQ Savant, a long-context reasoning model that reads up to 4M tokens in one request, and SubQ Snap, a decision model for routing, ranking and classification, on its own self-serve API (pay as you go, or $50 and $100 monthly credit plans spent at the same token prices). Subquadratic also serves Savant itself on OpenRouter. Its founding year is not stated on its own pages, so none is published here.",
+    "url": "https://subq.ai/",
+    "pricing_url": "https://subq.ai/pricing",
+    "logo_color": "#2b3a67"
   }
 ]

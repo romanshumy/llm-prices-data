@@ -13271,5 +13271,66 @@
     "released_verified": "2026-12-19",
     "status_verified": "2026-12-19",
     "status_source": "https://www.cerebras.ai/pricing"
+  },
+  {
+    "id": "subquadratic-subq-savant-1-5",
+    "provider": "Subquadratic",
+    "model": "SubQ Savant 1.5",
+    "category": "budget",
+    "input_per_mtok": 0.05,
+    "output_per_mtok": 0.25,
+    "cached_input_per_mtok": 0.005,
+    "context_window": 4194304,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-21",
+    "released_source": "https://subq.ai/subq-savant-1-5",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "SubQ Savant 1.5 is Subquadratic's long-context reasoning model, released December 21 2026, less than three weeks after Savant 1.4. It reads up to 4M tokens (4,194,304) in one request and writes up to 32,768, takes text, image and file input, and always reasons before it answers (low, high or max effort; reasoning bills as output). Subquadratic says 1.5 improves coding, tool calling and long-horizon agentic work over 1.4 at the same context and price. The rate is the same at any prompt length, with no long-context premium. Subquadratic sells it on its own pay-as-you-go API (model ID subq-savant-1.5, marked early access in its docs) and serves it itself on OpenRouter. Priced at 50% off through December 27 2026 (11:59 PM PST); the full $0.10/$0.50 rate applies from December 28 2026.",
+    "price_note": "Subquadratic's pricing page prints SubQ Savant pay-as-you-go per 1M tokens as \"Was $0.10, now $0.05\" input, \"Was $0.50, now $0.25\" output and \"Was $0.01, now $0.005\" cached input, under \"50% off through December 27th\", at the same price for any prompt length. The page's promo markup ends at 2026-12-28T08:00:00Z (December 27 11:59 PM PST). Its Models & pricing docs list subq-savant-1.5 at the same $0.05 / $0.25 / $0.005, and Subquadratic's own OpenRouter endpoint charges the same. We publish the rate you pay today; it doubles to $0.10 / $0.50 / $0.01 on December 28 2026. Image input is billed separately at $0.10 per 1M tokens during the promo. Subquadratic also sells $50 and $100 monthly credit plans, spent at the same token prices.",
+    "promo": true,
+    "promo_until": "2026-12-27",
+    "promo_price": {
+      "input_per_mtok": 0.05,
+      "output_per_mtok": 0.25,
+      "cached_input_per_mtok": 0.005
+    },
+    "availability_note": "Self-serve since December 21, 2026 on Subquadratic's pay-as-you-go API (model ID subq-savant-1.5, early access) and on OpenRouter as subquadratic/subq-savant-1.5, served by Subquadratic itself.",
+    "pricing_url": "https://subq.ai/pricing",
+    "tags": [
+      "budget",
+      "long-context",
+      "reasoning",
+      "coding",
+      "agentic",
+      "multimodal",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-22",
+    "source": "verified",
+    "status_verified": "2026-12-22",
+    "status_source": "https://subq.ai/pricing",
+    "scheduled_price_change": {
+      "effective_at": "2026-12-28T08:00:00Z",
+      "announced_on": "2026-12-22",
+      "source_url": "https://subq.ai/pricing",
+      "reason": "Subquadratic's 50% launch discount on SubQ Savant runs through December 27 11:59 PM PST (the pricing page's promo markup ends 2026-12-28T08:00:00Z); the full pay-as-you-go rate applies from then",
+      "decided_in": "MOD-2185",
+      "set": {
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.01,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "SubQ Savant 1.5 is Subquadratic's long-context reasoning model, released December 21 2026, less than three weeks after Savant 1.4. It reads up to 4M tokens (4,194,304) in one request and writes up to 32,768, takes text, image and file input, and always reasons before it answers (low, high or max effort; reasoning bills as output). Subquadratic says 1.5 improves coding, tool calling and long-horizon agentic work over 1.4 at the same context and price. The rate is the same at any prompt length, with no long-context premium. Subquadratic sells it on its own pay-as-you-go API (model ID subq-savant-1.5) and serves it itself on OpenRouter. Priced at Subquadratic's full $0.10/$0.50 rate since December 28 2026, when the 50% launch-month discount that ran through December 27 (11:59 PM PST) ended.",
+        "price_note": "Subquadratic's pricing page prints SubQ Savant pay-as-you-go at $0.10 input, $0.50 output and $0.01 cached input per 1M tokens, at the same price for any prompt length. From launch until December 27 2026 11:59 PM PST (2026-12-28T08:00Z) Subquadratic billed it at 50% off ($0.05 / $0.25 / $0.005); the page dated the discount to December 27 with no extension when read on 2026-12-22. Subquadratic also sells $50 and $100 monthly credit plans, spent at the same token prices."
+      }
+    }
   }
 ]
