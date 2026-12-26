@@ -270712,5 +270712,26 @@
         "changes": []
       }
     ]
+  },
+  "moonshot-kimi-k3-2-flash": {
+    "model": "Kimi K3.2 Flash",
+    "provider": "Moonshot",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cached_input_per_mtok": 0.006,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.kimi.ai/docs/pricing/chat-k3",
+        "captured_at": "2026-12-26T14:11:41Z",
+        "snapshot": "data/evidence/moonshot-kimi-k3-2-flash/2026-12-26.txt",
+        "sha": "ede6354b28"
+      }
+    ]
   }
 }

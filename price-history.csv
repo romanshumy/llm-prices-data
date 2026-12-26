@@ -16044,6 +16044,7 @@ moonshot-kimi-k3-1-pro-highspeed,Kimi K3.1 Pro HighSpeed,Moonshot,2026-12-23,sna
 moonshot-kimi-k3-1-pro-highspeed,Kimi K3.1 Pro HighSpeed,Moonshot,2026-12-24,snapshot,,4.0,20.0,0.2
 moonshot-kimi-k3-1-pro-highspeed,Kimi K3.1 Pro HighSpeed,Moonshot,2026-12-25,snapshot,,4.0,20.0,0.2
 moonshot-kimi-k3-1-pro-highspeed,Kimi K3.1 Pro HighSpeed,Moonshot,2026-12-26,snapshot,,4.0,20.0,0.2
+moonshot-kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot,2026-12-26,new_model,verified,0.3,1.2,0.006
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-06-25,baseline,,0.6,3.6,
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-06-29,snapshot,,0.6,3.6,
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-08-07,snapshot,,0.6,3.6,

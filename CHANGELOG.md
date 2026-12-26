@@ -4,6 +4,10 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2026-12-26
+
+- **Kimi K3.2 Flash** (Moonshot) launched — $0.3 in / $1.2 out per 1M tokens
+
 ## 2026-12-22
 
 - **SubQ Savant 1.5** (Subquadratic) launched — $0.05 in / $0.25 out per 1M tokens

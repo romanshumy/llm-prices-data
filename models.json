@@ -5521,6 +5521,40 @@
     "status_source": "https://platform.kimi.ai/docs/pricing/chat"
   },
   {
+    "id": "moonshot-kimi-k3-2-flash",
+    "provider": "Moonshot",
+    "model": "Kimi K3.2 Flash",
+    "category": "budget",
+    "input_per_mtok": 0.3,
+    "output_per_mtok": 1.2,
+    "cached_input_per_mtok": 0.006,
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image",
+      "video"
+    ],
+    "released": "2026-12-22",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Moonshot's first Flash model, announced 2026-12-22: a fast, low-cost multimodal reasoning model (text, image and video in) with a 1M-token context, built for high-volume and latency-sensitive work. Moonshot pitches it as a companion to Kimi K3.1 Pro rather than a replacement, for example as parallel subagents that explore and edit code while K3.1 Pro plans and reviews. Weights are not published. $0.30/$1.20 per 1M tokens; cached $0.006.",
+    "availability_note": "Not yet self-serve on the Kimi API Platform: Moonshot's own pricing page says kimi-k3.2-flash isn't available there yet and asks you to contact sales for access. You can pay for it today through OpenRouter (moonshotai/kimi-k3.2-flash), where the only seller is Moonshot AI itself, at the same $0.30/$1.20 per 1M tokens and $0.006 cached that Moonshot prints. Moonshot also prints cache writes at $0.30 (5-minute TTL) and $0.60 (1-hour TTL) per 1M tokens.",
+    "pricing_url": "https://platform.kimi.ai/docs/pricing/chat-k3",
+    "tags": [
+      "fast",
+      "budget",
+      "caching",
+      "multimodal",
+      "reasoning"
+    ],
+    "last_updated": "2026-12-26",
+    "released_source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "released_verified": "2026-12-26",
+    "status_verified": "2026-12-26",
+    "status_source": "https://platform.kimi.ai/docs/pricing/chat-k3"
+  },
+  {
     "id": "deepinfra-nvidia-nemotron-70b-instruct",
     "provider": "DeepInfra",
     "model": "Nemotron 70B Instruct",
