@@ -12815,8 +12815,9 @@
     "id": "scaledown-summarize",
     "provider": "ScaleDown",
     "model": "Summarize",
+    "vendor_sku": "Summarization",
     "category": "budget",
-    "input_per_mtok": 0.05,
+    "input_per_mtok": 0.0,
     "output_per_mtok": 0.0,
     "cached_input_per_mtok": null,
     "context_window": 1000000,
@@ -12828,26 +12829,46 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "ScaleDown's abstractive summarization model: it rewrites long text into a shorter, fluent summary in its own words rather than stitching together sentences from the source, with sampling fixed for faithfulness. A system message can set format, language, length or focus. Called as model \"summarize\" on an OpenAI-compatible chat completions endpoint. $0.05 per 1M text input tokens ($0.15 per 1M for image input), and output is free.",
-    "price_note": "ScaleDown's own pricing table lists Summarize at $0.05 / 1M tokens for text input, $0.15 / 1M tokens for image input, and Output: Free. Its FAQ says it charges for input tokens only and absorbs the cost of the generation step on Summarize, so the $0 output here is the maker's published rate. We publish the text input rate. OpenRouter currently shows $0.04, which is ScaleDown's own endpoint there with a 20% discount applied.",
-    "availability_note": "Sold by ScaleDown on its own API (sign-up includes 50M free tokens) and through OpenRouter as scaledown/summarize, where ScaleDown itself is the only provider.",
+    "description": "ScaleDown's abstractive summarization model: it rewrites long text into a shorter, fluent summary in its own words rather than stitching together sentences from the source, with sampling fixed for faithfulness. A system message can set format, language, length or focus. Called as model \"summarize\" on an OpenAI-compatible chat completions endpoint. ScaleDown charges for input tokens only, and output is free. It made all five of its models free to use for December 2026.",
+    "price_note": "Free through December 31, 2026. ScaleDown's own pricing table strikes Summarization's list price of $0.05 per 1M text input tokens through to $0.00, and image input from $0.15 to $0.00, under \"Unlimited free usage for December\". Output is always free. We show $0 for December and the $0.05 list price from January 1, 2027 (UTC); ScaleDown names the month but prints no closing time. The free month is on ScaleDown's own API: its OpenRouter endpoint still charges $0.04 per 1M input tokens, the list price less a 20% discount.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "vendor_prints": "money"
+    },
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://scaledown.ai/",
+      "reason": "ScaleDown's free month covers December 2026 (its site: 'Unlimited Free Usage for December', 'DEC 1 – 31'); its pricing table keeps $0.05 per 1M text input as the struck list price, which applies again from January 1 2027",
+      "decided_in": "MOD-2222",
+      "set": {
+        "input_per_mtok": 0.05,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "ScaleDown's own pricing table lists Summarization at $0.05 per 1M text input tokens with free output, the same flat rate as its other four models. Image input is $0.15 per 1M. We publish the text input rate. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. Usage was free from December 1 to December 31, 2026. ScaleDown's own OpenRouter endpoint has sold it at a 20% discount to that price."
+      }
+    },
+    "availability_note": "Sold by ScaleDown on its own self-serve API and through OpenRouter as scaledown/summarize, where ScaleDown itself is the only provider.",
     "pricing_url": "https://scaledown.ai/",
     "tags": [
       "budget"
     ],
     "featured": false,
-    "last_updated": "2026-10-13",
+    "last_updated": "2026-12-27",
     "source": "verified",
-    "promo": false,
-    "status_verified": "2026-10-13",
+    "status_verified": "2026-12-27",
     "status_source": "https://scaledown.ai/"
   },
   {
     "id": "scaledown-classify",
     "provider": "ScaleDown",
     "model": "Classify",
+    "vendor_sku": "Classification",
     "category": "budget",
-    "input_per_mtok": 0.05,
+    "input_per_mtok": 0.0,
     "output_per_mtok": 0.0,
     "cached_input_per_mtok": null,
     "context_window": 1000000,
@@ -12859,27 +12880,47 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "ScaleDown's classification model: it returns calibrated probabilities for the labels you give it rather than generated text, and reads images as well as text. Its Decisions API is a thinner layer on the same model. $0.05 per 1M text input tokens ($0.15 per 1M for image input), and output is free.",
-    "price_note": "ScaleDown's own pricing table lists Classify at $0.05 / 1M tokens for text input, $0.15 / 1M tokens for image input, and Output: Free, the same flat rate as its other three models. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. We publish the text input rate. Calls to its Decisions API run on this model.",
-    "availability_note": "Sold by ScaleDown on its own API (sign-up includes 50M free tokens). ScaleDown does not sell Classify through OpenRouter.",
+    "description": "ScaleDown's classification model: it returns calibrated probabilities for the labels you give it rather than generated text, and reads images as well as text. Its Decisions API is a thinner layer on the same model. ScaleDown charges for input tokens only, and output is free. It made all five of its models free to use for December 2026.",
+    "price_note": "Free through December 31, 2026. ScaleDown's own pricing table strikes Classification's list price of $0.05 per 1M text input tokens through to $0.00, and image input from $0.15 to $0.00, under \"Unlimited free usage for December\". Output is always free. We show $0 for December and the $0.05 list price from January 1, 2027 (UTC); ScaleDown names the month but prints no closing time. Calls to its Decisions API run on this model.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "vendor_prints": "money"
+    },
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://scaledown.ai/",
+      "reason": "ScaleDown's free month covers December 2026 (its site: 'Unlimited Free Usage for December', 'DEC 1 – 31'); its pricing table keeps $0.05 per 1M text input as the struck list price, which applies again from January 1 2027",
+      "decided_in": "MOD-2222",
+      "set": {
+        "input_per_mtok": 0.05,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "ScaleDown's own pricing table lists Classification at $0.05 per 1M text input tokens with free output, the same flat rate as its other four models. Image input is $0.15 per 1M. We publish the text input rate. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. Usage was free from December 1 to December 31, 2026. Calls to its Decisions API run on this model."
+      }
+    },
+    "availability_note": "Sold by ScaleDown on its own self-serve API. ScaleDown does not sell Classify through OpenRouter.",
     "pricing_url": "https://scaledown.ai/",
     "tags": [
       "budget",
       "multimodal"
     ],
     "featured": false,
-    "last_updated": "2026-10-19",
+    "last_updated": "2026-12-27",
     "source": "verified",
-    "promo": false,
-    "status_verified": "2026-10-20",
+    "status_verified": "2026-12-27",
     "status_source": "https://scaledown.ai/"
   },
   {
     "id": "scaledown-compress",
     "provider": "ScaleDown",
     "model": "Compress",
+    "vendor_sku": "Compression",
     "category": "budget",
-    "input_per_mtok": 0.05,
+    "input_per_mtok": 0.0,
     "output_per_mtok": 0.0,
     "cached_input_per_mtok": null,
     "context_window": 1000000,
@@ -12890,26 +12931,46 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "ScaleDown's prompt compression model: it shortens prompts and chat context before you send them to another model, so the larger model's bill is smaller. Text only. $0.05 per 1M input tokens, and output is free.",
-    "price_note": "ScaleDown's own pricing table lists Compress at $0.05 / 1M tokens for text input and Output: Free, the same flat rate as its other three models. Unlike them it takes no image input. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate.",
-    "availability_note": "Sold by ScaleDown on its own API (sign-up includes 50M free tokens). ScaleDown does not sell Compress through OpenRouter.",
+    "description": "ScaleDown's prompt compression model: it shortens prompts and chat context before you send them to another model, so the larger model's bill is smaller. Text only. ScaleDown charges for input tokens only, and output is free. It made all five of its models free to use for December 2026.",
+    "price_note": "Free through December 31, 2026. ScaleDown's own pricing table strikes Compression's list price of $0.05 per 1M text input tokens through to $0.00, under \"Unlimited free usage for December\". Output is always free. It takes no image input. We show $0 for December and the $0.05 list price from January 1, 2027 (UTC); ScaleDown names the month but prints no closing time.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "vendor_prints": "money"
+    },
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://scaledown.ai/",
+      "reason": "ScaleDown's free month covers December 2026 (its site: 'Unlimited Free Usage for December', 'DEC 1 – 31'); its pricing table keeps $0.05 per 1M text input as the struck list price, which applies again from January 1 2027",
+      "decided_in": "MOD-2222",
+      "set": {
+        "input_per_mtok": 0.05,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "ScaleDown's own pricing table lists Compression at $0.05 per 1M text input tokens with free output, the same flat rate as its other four models. It takes no image input. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. Usage was free from December 1 to December 31, 2026."
+      }
+    },
+    "availability_note": "Sold by ScaleDown on its own self-serve API. ScaleDown does not sell Compress through OpenRouter.",
     "pricing_url": "https://scaledown.ai/",
     "tags": [
       "budget"
     ],
     "featured": false,
-    "last_updated": "2026-10-19",
+    "last_updated": "2026-12-27",
     "source": "verified",
-    "promo": false,
-    "status_verified": "2026-10-20",
+    "status_verified": "2026-12-27",
     "status_source": "https://scaledown.ai/"
   },
   {
     "id": "scaledown-extract",
     "provider": "ScaleDown",
     "model": "Extract",
+    "vendor_sku": "Extraction",
     "category": "budget",
-    "input_per_mtok": 0.05,
+    "input_per_mtok": 0.0,
     "output_per_mtok": 0.0,
     "cached_input_per_mtok": null,
     "context_window": 1000000,
@@ -12921,18 +12982,90 @@
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "ScaleDown's entity-extraction model: instead of a fixed set of entity types, you describe the fields you want in plain English and it returns each match with a confidence score, character offsets and surrounding context. It can also read photos, scans and PDFs, and routes yes/no or small-category fields to classification. Called as model \"extract\" on an OpenAI-compatible chat completions endpoint. $0.05 per 1M text input tokens ($0.15 per 1M for image input), and output is free.",
-    "price_note": "ScaleDown's own pricing table lists Extract at $0.05 / 1M tokens for text input, $0.15 / 1M tokens for image input, and Output: Free. Its FAQ says it charges for input tokens only, so the $0 output here is the maker's published rate. We publish the text input rate. OpenRouter currently shows $0.04, which is ScaleDown's own endpoint there with a 20% discount applied.",
-    "availability_note": "Sold by ScaleDown on its own API (sign-up includes 50M free tokens) and through OpenRouter as scaledown/extract, where ScaleDown itself is the only provider.",
+    "description": "ScaleDown's entity-extraction model: instead of a fixed set of entity types, you describe the fields you want in plain English and it returns each match with a confidence score, character offsets and surrounding context. It can also read photos, scans and PDFs, and routes yes/no or small-category fields to classification. Called as model \"extract\" on an OpenAI-compatible chat completions endpoint. ScaleDown charges for input tokens only, and output is free. It made all five of its models free to use for December 2026.",
+    "price_note": "Free through December 31, 2026. ScaleDown's own pricing table strikes Extraction's list price of $0.05 per 1M text input tokens through to $0.00, and image input from $0.15 to $0.00, under \"Unlimited free usage for December\". Output is always free. We show $0 for December and the $0.05 list price from January 1, 2027 (UTC); ScaleDown names the month but prints no closing time. The free month is on ScaleDown's own API: its OpenRouter endpoint still charges $0.04 per 1M input tokens, the list price less a 20% discount.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "vendor_prints": "money"
+    },
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://scaledown.ai/",
+      "reason": "ScaleDown's free month covers December 2026 (its site: 'Unlimited Free Usage for December', 'DEC 1 – 31'); its pricing table keeps $0.05 per 1M text input as the struck list price, which applies again from January 1 2027",
+      "decided_in": "MOD-2222",
+      "set": {
+        "input_per_mtok": 0.05,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "ScaleDown's own pricing table lists Extraction at $0.05 per 1M text input tokens with free output, the same flat rate as its other four models. Image input is $0.15 per 1M. We publish the text input rate. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. Usage was free from December 1 to December 31, 2026. ScaleDown's own OpenRouter endpoint has sold it at a 20% discount to that price."
+      }
+    },
+    "availability_note": "Sold by ScaleDown on its own self-serve API and through OpenRouter as scaledown/extract, where ScaleDown itself is the only provider.",
     "pricing_url": "https://scaledown.ai/",
     "tags": [
       "budget"
     ],
     "featured": false,
-    "last_updated": "2026-10-13",
+    "last_updated": "2026-12-27",
     "source": "verified",
-    "promo": false,
-    "status_verified": "2026-10-13",
+    "status_verified": "2026-12-27",
+    "status_source": "https://scaledown.ai/"
+  },
+  {
+    "id": "scaledown-toolcall",
+    "provider": "ScaleDown",
+    "model": "Toolcall",
+    "category": "budget",
+    "input_per_mtok": 0.0,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 1000000,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-01",
+    "released_source": "https://openrouter.ai/scaledown/toolcall:free",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "ScaleDown's tool-calling model: you send a conversation plus up to 64 tool definitions, and it returns exactly one tool call whose arguments always match that tool's schema. It never answers in prose, and it does not make parallel calls. It takes text, image and file input up to 1M tokens. Called as model \"toolcall\" on an OpenAI-compatible chat completions endpoint; \"toolcall-fast\" is the same model with lower latency and input capped at 100,000 tokens. ScaleDown charges for input tokens only, and output is free. It made all five of its models free to use for December 2026.",
+    "price_note": "Free through December 31, 2026. ScaleDown's own pricing table strikes the $0.05 per 1M text input list price of Toolcall (its Tool Calling row) through to $0.00, and image input from $0.15 to $0.00, under \"Unlimited free usage for December\". Output is always free. We show $0 for December and the $0.05 list price from January 1, 2027 (UTC); ScaleDown names the month but prints no closing time. The free month is on ScaleDown's own API: on OpenRouter its toolcall-fast endpoint still charges $0.04 per 1M input tokens, the list price less a 20% discount.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.0,
+      "vendor_prints": "money"
+    },
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://scaledown.ai/",
+      "reason": "ScaleDown's free month covers December 2026 (its site: 'Unlimited Free Usage for December', 'DEC 1 – 31'); its pricing table keeps $0.05 per 1M text input as the struck list price, which applies again from January 1 2027",
+      "decided_in": "MOD-2222",
+      "set": {
+        "input_per_mtok": 0.05,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "ScaleDown's own pricing table lists Toolcall (its Tool Calling row) at $0.05 per 1M text input tokens with free output, the same flat rate as its other four models. Image input is $0.15 per 1M. We publish the text input rate. ScaleDown charges for input tokens only, so the $0 output here is the maker's published rate. Usage was free from December 1 to December 31, 2026. ScaleDown's own OpenRouter endpoint has sold toolcall-fast at a 20% discount to that price."
+      }
+    },
+    "availability_note": "Sold by ScaleDown on its own self-serve API. On OpenRouter, where ScaleDown itself is the only provider, it is listed as scaledown/toolcall-fast (paid) and scaledown/toolcall:free.",
+    "pricing_url": "https://scaledown.ai/",
+    "tags": [
+      "budget",
+      "multimodal",
+      "agentic"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-27",
+    "source": "verified",
+    "status_verified": "2026-12-27",
     "status_source": "https://scaledown.ai/"
   },
   {
