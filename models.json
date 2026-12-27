@@ -3069,12 +3069,13 @@
     ],
     "released": "2026-11-16",
     "status": "Current",
-    "open_source": false,
+    "open_source": true,
     "parameters": null,
     "description": "Tencent's Hy4 flash on Fireworks' serverless API. $0.07/$0.281 per 1M tokens; cached input $0.003.",
     "price_note": "Fireworks' serverless pricing table prints HY4 Flash at $0.07 input / $0.003 cached input / $0.281 output per 1M tokens in its Standard column (read 2026-12-19). This row carries the Standard rate; the same table also prints Priority, and for some models Spot, Flex, Fast or US-only rates, as separate cells or rows. Fireworks publishes no context column, so the window shown is the model's native window.",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "tags": [
+      "open-weights",
       "budget",
       "moe",
       "agentic",
@@ -9789,6 +9790,52 @@
     }
   },
   {
+    "id": "tencent-hy4-1-flash",
+    "provider": "Tencent",
+    "model": "Hy4.1 flash",
+    "vendor_sku": "hy4-flash",
+    "category": "budget",
+    "input_per_mtok": 0.0695,
+    "output_per_mtok": 0.278,
+    "cached_input_per_mtok": 0.0028,
+    "context_window": 1048576,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-24",
+    "released_source": "https://huggingface.co/tencent/Hy4.1-flash",
+    "released_verified": "2026-12-27",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "220B (A12B)",
+    "description": "Tencent Hy4.1 flash, the low-cost model in Tencent's Hy4 family, released 2026-12-24. It replaced Hy4 flash behind the same hy4-flash API name at the same price. It is a 220B-parameter Mixture-of-Experts model with 12B active per token, takes text and images, and has a 1M context window (960K maximum input, 64K maximum output). Tencent says it is significantly stronger than Hy4 flash at slides, documents and spreadsheets, better at building frontends from a single prompt, and reaches 74.9% on OSWorld 2.1, up 6.8 points. The weights are public on Hugging Face (tencent/Hy4.1-flash) under Tencent's own Tencent Hy License. Priced at Tencent's ¥0.5/¥2 list rate ($0.0695/$0.278).",
+    "availability_note": "Call it on Tencent's TokenHub as hy4-flash: Tencent's model list and rate card print Hy4.1 flash against that id and no longer list Hy4 flash separately, so existing hy4-flash calls now reach this model.",
+    "pricing_url": "https://cloud.tencent.com/document/product/1823/130055",
+    "native_price": {
+      "currency": "CNY",
+      "input_per_mtok": 0.5,
+      "output_per_mtok": 2,
+      "cached_input_per_mtok": 0.02,
+      "fx_rate": 7.197,
+      "fx_date": "2026-12-27"
+    },
+    "price_note": "Tencent lists Hy4.1 flash in RMB on its TokenHub rate card at ¥0.5 in / ¥2 out / ¥0.02 cache-hit per 1M tokens (read 2026-12-27). The USD above is that list rate at the 7.197 CNY/USD used for the other Hy4 rows ($0.0695 / $0.278 / $0.0028). On OpenRouter, Tencent's own endpoint was selling it at 50% off on 2026-12-27 ($0.035 / $0.1405 / $0.0015); Tencent's rate card announces a discount only for Hy4, so we publish the list rate.",
+    "tags": [
+      "budget",
+      "open-weights",
+      "moe",
+      "agentic",
+      "multimodal",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-27",
+    "source": "verified",
+    "status_verified": "2026-12-27",
+    "status_source": "https://cloud.tencent.com/document/product/1823/130051"
+  },
+  {
     "id": "tencent-hy4-flash",
     "provider": "Tencent",
     "model": "Hy4 flash",
@@ -9803,9 +9850,9 @@
     ],
     "released": "2026-11-16",
     "released_source": "https://cloud.tencent.com/document/product/1823/130051",
-    "status": "Current",
-    "open_source": false,
-    "description": "Tencent Hy4 flash — the low-cost tier of Tencent's Hy4 family, added to Tencent's TokenHub on 2026-11-16 beside Hy4. Tencent's model list gives it the same feature set as Hy4: deep thinking, structured output, function calling, caching and image understanding, with a 1M context window (960K maximum input, 64K maximum output). Priced at Tencent's full ¥0.5/¥2 list rate ($0.0695/$0.278) since its launch discount (50% off) ended on November 30 2026 at 12:00 Beijing time.",
+    "status": "Retired",
+    "open_source": true,
+    "description": "Retired by Tencent on 2026-12-24, when Hy4.1 flash took over the hy4-flash API name. Hy4 flash was the first low-cost model in Tencent's Hy4 family, added to Tencent's TokenHub on 2026-11-16: a 220B-parameter Mixture-of-Experts model with 12B active per token, text and image input and a 1M context window. The hy4-flash name still works, but Tencent now serves Hy4.1 flash behind it at the same price. The Hy4 flash weights stay on Hugging Face (tencent/Hy4-flash), and other hosts may still sell it. Last listed by Tencent at ¥0.5/¥2 ($0.0695/$0.278) per 1M tokens.",
     "pricing_url": "https://cloud.tencent.com/document/product/1823/130055",
     "native_price": {
       "currency": "CNY",
@@ -9815,18 +9862,24 @@
       "fx_rate": 7.197,
       "fx_date": "2026-11-16"
     },
-    "price_note": "Tencent lists Hy4 flash in RMB on its TokenHub rate card at ¥0.5 in / ¥2 out / ¥0.02 cache-hit per 1M tokens. The USD above is that list rate at the 7.197 CNY/USD used for the other Hy4 rows ($0.0695 / $0.278 / $0.0028). Tencent billed Hy4 flash at 50% of list ($0.0347 / $0.139 / $0.0014) from launch until 2026-11-30 12:00:00 Beijing time (04:00 UTC); the card says the model returns to list price after that, and it is the list rate we publish from 2026-11-30.",
+    "price_note": "ARCHIVED first-party rate: what Tencent last charged for Hy4 flash, ¥0.5 in / ¥2 out / ¥0.02 cache-hit per 1M tokens, converted at the 7.197 CNY/USD used for the other Hy4 rows ($0.0695 / $0.278 / $0.0028). Its successor, Hy4.1 flash, is listed at the same rate. Tencent billed Hy4 flash at 50% of list ($0.0347 / $0.139 / $0.0014) from launch until 2026-11-30 12:00:00 Beijing time (04:00 UTC).",
     "tags": [
       "budget",
+      "open-weights",
       "moe",
       "agentic",
-      "multimodal"
+      "multimodal",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-24",
     "source": "verified",
-    "status_verified": "2026-11-30",
-    "status_source": "https://cloud.tencent.com/document/product/1823/130055"
+    "status_verified": "2026-12-27",
+    "status_source": "https://cloud.tencent.com/document/product/1823/130051",
+    "parameters": "220B (A12B)",
+    "availability_note": "Retired 2026-12-24: superseded by Hy4.1 flash (tencent-hy4-1-flash). That day the hy4-flash entry on Tencent's rate card and model list changed its name from Hy4 flash to Hy4.1 flash, with no separate Hy4 flash entry left. Tencent prints no switch date; ours comes from our own reads of the rate card on 2026-12-24.",
+    "retired_on": "2026-12-24",
+    "superseded_by": "tencent-hy4-1-flash"
   },
   {
     "id": "tencent-hunyuan-hy3-preview",

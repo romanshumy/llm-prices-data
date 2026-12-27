@@ -271928,5 +271928,26 @@
         "sha": "05e581bcda"
       }
     ]
+  },
+  "tencent-hy4-1-flash": {
+    "model": "Hy4.1 flash",
+    "provider": "Tencent",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "input_per_mtok": 0.0695,
+        "output_per_mtok": 0.278,
+        "cached_input_per_mtok": 0.0028,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://cloud.tencent.com/document/product/1823/130055",
+        "captured_at": "2026-12-27T14:24:06Z",
+        "snapshot": "data/evidence/tencent-hy4-1-flash/2026-12-27.txt",
+        "sha": "02a39750a8"
+      }
+    ]
   }
 }
