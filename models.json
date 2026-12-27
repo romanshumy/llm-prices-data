@@ -3090,6 +3090,42 @@
     "status_source": "https://docs.fireworks.ai/serverless/pricing"
   },
   {
+    "id": "fireworks-hy4-1-flash",
+    "provider": "Fireworks",
+    "model": "Hy4.1 flash",
+    "category": "budget",
+    "input_per_mtok": 0.07,
+    "output_per_mtok": 0.281,
+    "cached_input_per_mtok": 0.003,
+    "context_window": 524288,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-24",
+    "status": "Current",
+    "open_source": true,
+    "parameters": null,
+    "description": "Tencent's Hy4.1 flash on Fireworks' serverless API. $0.07/$0.281 per 1M tokens; cached input $0.003, the same rate Fireworks charges for Hy4 flash.",
+    "price_note": "Fireworks' model page for HY4.1 Flash prints its serverless rate as $0.07 / $0.003 / $0.281 per 1M tokens (input / cached input / output), read 2026-12-27. Fireworks' general pricing table lists HY4 Flash at the same rate but does not list HY4.1 Flash yet. The model page gives a 524k-token context length and image input. Tencent publishes the weights as tencent/Hy4.1-flash on Hugging Face.",
+    "pricing_url": "https://fireworks.ai/models/fireworks/hy4p1-flash",
+    "tags": [
+      "open-weights",
+      "budget",
+      "moe",
+      "agentic",
+      "multimodal",
+      "caching"
+    ],
+    "featured": false,
+    "promo": false,
+    "last_updated": "2026-12-27",
+    "released_source": "https://fireworks.ai/models/fireworks/hy4p1-flash",
+    "released_verified": "2026-12-27",
+    "status_verified": "2026-12-27",
+    "status_source": "https://fireworks.ai/models/fireworks/hy4p1-flash"
+  },
+  {
     "id": "fireworks-qwen4-max",
     "provider": "Fireworks",
     "model": "Qwen4-Max",
@@ -12386,14 +12422,15 @@
     "output_per_mtok": 0.0,
     "context_window": 64000,
     "modality": [
-      "text"
+      "text",
+      "image"
     ],
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "TypeSafe AI's flagship, and the first of what it calls System One models: you send a block of state plus typed questions — yes/no, choice or score — and get structured answers with calibrated probabilities back, instead of generated text. The billing follows that shape. TypeSafe charges for input tokens only, at $0.042 per 1M tokens ($42 per 1B, the unit its own rate card leads with), and the same card states that output tokens are free — so the $0 output on this row is a rate the maker published, not a number we are missing. Text in only; images, audio and video have to be turned into text or structured fields first. One request carries a 64,000-token budget covering the state and every question together, with a tighter 32,000-token limit on the state plus the single longest question.",
+    "description": "The earliest Jev that TypeSafe AI still sells, and one of what it calls System One models: you send a block of state plus typed questions — yes/no, choice or score — and get structured answers with calibrated probabilities back, instead of generated text. The billing follows that shape. TypeSafe charges for input tokens only, at $0.042 per 1M tokens ($42 per 1B, the unit its own rate card leads with), and the same card states that output tokens are free — so the $0 output on this row is a rate the maker published, not a number we are missing. It reads text, and images behind an opt-in header; audio and video have to be turned into text or structured fields first. One request carries a 64,000-token budget covering the state and every question together, with a tighter 32,000-token limit on the state plus the single longest question.",
     "price_note": "First-party list price. TypeSafe makes Jev and sells it only through its own API, so its models page is the rate card. That page prints one price for Jev 1.13: $42 per billion tokens, which is $0.042 per million — the same input rate in two units, not an input/output pair. Under the table TypeSafe states that it charges per input token and that output tokens are free, so the $0 output here is the maker's own published rate, not a promotion and not a missing number. LiteLLM's public price table lists the model at the same input rate with free output.",
-    "availability_note": "Sold only by TypeSafe, on a single endpoint (POST /v1/systemone). The versioned id is jev-1.13.0. The jev-latest alias, the default in TypeSafe's SDKs, still resolves to it today; jev-preview moved to jev-1.14.0 on October 14, 2026, and TypeSafe says jev-latest will follow about a week later. TypeSafe says it will give 60 days' warning before Jev 1.13 is formally deprecated. No reseller carries it and it is not on OpenRouter. TypeSafe no longer prints rate limits on the models page: they are set per organization and shown in the developer console, with higher limits on custom and enterprise plans. The rate card prints no release date for this version, and the models call that returns one needs an API key, so none is published here.",
+    "availability_note": "Sold only by TypeSafe, on a single endpoint (POST /v1/systemone). The versioned id is jev-1.13.0. No alias points to it any more: jev-latest resolves to jev-1.14.0 and jev-preview to jev-1.16.0. TypeSafe says Jev 1.13 is not being deprecated with the 1.16 release. TypeSafe says it will give 60 days' warning before Jev 1.13 is formally deprecated. No reseller carries it and it is not on OpenRouter. TypeSafe no longer prints rate limits on the models page: they are set per organization and shown in the developer console, with higher limits on custom and enterprise plans. The rate card prints no release date for this version, and the models call that returns one needs an API key, so none is published here.",
     "pricing_url": "https://docs.typesafe.ai/models",
     "tags": [
       "budget"
@@ -12402,7 +12439,7 @@
     "last_updated": "2026-09-20",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-10-18",
+    "status_verified": "2026-12-27",
     "status_source": "https://docs.typesafe.ai/models"
   },
   {
@@ -12414,14 +12451,15 @@
     "output_per_mtok": 0.0,
     "context_window": 64000,
     "modality": [
-      "text"
+      "text",
+      "image"
     ],
     "status": "Current",
     "open_source": false,
     "parameters": null,
-    "description": "TypeSafe AI's newest Jev release, available since October 14, 2026, and like Jev 1.13 a System One model: you send a block of state plus typed questions — yes/no, choice or score — and get structured answers with calibrated probabilities back, instead of generated text. TypeSafe describes it as small improvements across the board with the largest gain in multilingual support, and it is the only Jev that answers with a bounding box; image input and a longer context are available on both versions behind opt-in headers TypeSafe labels experimental. The billing is unchanged: input tokens only, at $0.042 per 1M tokens ($42 per 1B, the unit the rate card leads with), with output tokens free. One request carries a 64,000-token budget covering the state and every question together, with a 32,000-token limit on the state plus the single longest question; the long-context header raises both to 262,000 tokens at the same per-token price.",
+    "description": "TypeSafe AI's October 14, 2026 Jev release, followed by Jev 1.16 on December 16, 2026, and like it a System One model: you send a block of state plus typed questions — yes/no, choice or score — and get structured answers with calibrated probabilities back, instead of generated text. TypeSafe describes it as small improvements across the board over Jev 1.13 with the largest gain in multilingual support, and it added questions answered with a bounding box; image input and a longer context need opt-in headers. The billing is unchanged: input tokens only, at $0.042 per 1M tokens ($42 per 1B, the unit the rate card leads with), with output tokens free. One request carries a 64,000-token budget covering the state and every question together, with a 32,000-token limit on the state plus the single longest question; the long-context header raises both to 262,000 tokens at the same per-token price.",
     "price_note": "First-party list price. TypeSafe makes Jev and sells it only through its own API, so its models page is the rate card. That page prints one price for Jev 1.14, the same as for Jev 1.13: $42 per billion tokens, which is $0.042 per million — the same input rate in two units, not an input/output pair. Under the table TypeSafe states that you pay per input token and that output tokens are free, so the $0 output here is the maker's own published rate, not a promotion and not a missing number. LiteLLM's public price table lists jev-1.14.0 at the same input rate with free output.",
-    "availability_note": "Sold only by TypeSafe, on a single endpoint (POST /v1/systemone). The versioned id is jev-1.14.0. The jev-preview alias points to it; jev-latest, the default in TypeSafe's SDKs, still resolves to jev-1.13.0 and TypeSafe says it will move to 1.14 about a week after the October 14 release. TypeSafe says it will give 30 days' warning before this version is formally deprecated. No reseller carries it and it is not on OpenRouter. TypeSafe does not print rate limits on the models page: they are set per organization and shown in the developer console, with higher limits on custom and enterprise plans.",
+    "availability_note": "Sold only by TypeSafe, on a single endpoint (POST /v1/systemone). The versioned id is jev-1.14.0. The jev-latest alias, the default in TypeSafe's SDKs, points to it; jev-preview points to jev-1.16.0. TypeSafe says Jev 1.14 is not being deprecated with the 1.16 release. TypeSafe says it will give 30 days' warning before this version is formally deprecated. No reseller carries it and it is not on OpenRouter. TypeSafe does not print rate limits on the models page: they are set per organization and shown in the developer console, with higher limits on custom and enterprise plans.",
     "pricing_url": "https://docs.typesafe.ai/models",
     "tags": [
       "budget"
@@ -12430,10 +12468,59 @@
     "last_updated": "2026-10-18",
     "source": "verified",
     "promo": false,
-    "status_verified": "2026-10-18",
+    "status_verified": "2026-12-27",
     "status_source": "https://docs.typesafe.ai/models",
     "released": "2026-10-14",
     "released_source": "https://docs.typesafe.ai/models"
+  },
+  {
+    "id": "typesafe-jev-1-16",
+    "provider": "TypeSafe AI",
+    "model": "Jev 1.16",
+    "category": "budget",
+    "input_per_mtok": 0.021,
+    "output_per_mtok": 0.0,
+    "context_window": 64000,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-16",
+    "released_source": "https://docs.typesafe.ai/changelog",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "TypeSafe AI's newest Jev release, launched on December 16, 2026, and like its predecessors a System One model: you send a block of state plus typed questions (yes/no, choice, score or bounding box) and get structured answers with calibrated probabilities back, instead of generated text. TypeSafe says it checks numbers and evidence more reliably than Jev 1.14 and resists prompt injection better. It is the first Jev with long-term support: TypeSafe guarantees it through at least December 16, 2028. Billing is input tokens only; output tokens are free. TypeSafe sells it at half its standard rate through December 31, 2026 (UTC). One request carries 64,000 tokens covering the state and every question, with a 32,000-token limit on the state plus any one question; an opt-in header raises both to 262,000 tokens at the same per-token price.",
+    "price_note": "TypeSafe's models page prints an introductory rate of $0.021 per million input tokens for jev-1.16.0, 50% off through December 31, 2026 (UTC), and says the standard rate of $0.042 per million applies automatically from January 1, 2027 at 00:00 UTC. The $0.042 standard rate is the same as Jev 1.14 and Jev 1.13. Output tokens are free, so the $0 output is TypeSafe's own published rate, not a missing number. Requests to the US-only endpoint cost 1.1 times the model's rate.",
+    "promo": true,
+    "promo_until": "2026-12-31",
+    "promo_price": {
+      "input_per_mtok": 0.021
+    },
+    "availability_note": "Sold by TypeSafe on its own API (POST /v1/systemone) as jev-1.16.0. The jev-preview alias points to it; jev-latest, the default in TypeSafe's SDKs, points to jev-1.14.0. Image input and Box questions need an opt-in header, and TypeSafe describes them as not yet ready for production. Rate limits are set per organization and shown in the developer console.",
+    "pricing_url": "https://docs.typesafe.ai/models",
+    "tags": [
+      "budget"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-27",
+    "source": "verified",
+    "status_verified": "2026-12-27",
+    "status_source": "https://docs.typesafe.ai/models",
+    "scheduled_price_change": {
+      "effective_at": "2027-01-01T00:00:00Z",
+      "announced_on": "2026-12-27",
+      "source_url": "https://docs.typesafe.ai/models",
+      "reason": "TypeSafe's 50% introductory rate for Jev 1.16 runs through December 31 2026 (UTC); the standard $0.042 per million input tokens applies automatically from January 1 2027 at 00:00 UTC",
+      "decided_in": "MOD-2217",
+      "set": {
+        "input_per_mtok": 0.042,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "price_note": "TypeSafe's models page prints $42 per billion tokens, which is $0.042 per million, the same rate as Jev 1.14 and Jev 1.13. An introductory rate of $0.021 ran through December 31, 2026 (UTC). Output tokens are free, so the $0 output is TypeSafe's own published rate, not a missing number. Requests to the US-only endpoint cost 1.1 times the model's rate."
+      }
+    }
   },
   {
     "id": "apodex-apodex-1-1-mini",

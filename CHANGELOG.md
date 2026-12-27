@@ -7,6 +7,8 @@ links back to the provider's official pricing page on the site.
 ## 2026-12-27
 
 - **GLM-5.4** (Fireworks) launched — $1.4 in / $4.4 out per 1M tokens
+- **Hy4.1 flash** (Fireworks) launched — $0.07 in / $0.281 out per 1M tokens
+- **Jev 1.16** (TypeSafe AI) launched — $0.021 in / $0.0 out per 1M tokens
 
 ## 2026-12-26
 

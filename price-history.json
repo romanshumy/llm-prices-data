@@ -271886,5 +271886,47 @@
         "sha": "bb16ca489c"
       }
     ]
+  },
+  "fireworks-hy4-1-flash": {
+    "model": "Hy4.1 flash",
+    "provider": "Fireworks",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.281,
+        "cached_input_per_mtok": 0.003,
+        "context_window": 524288,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://fireworks.ai/models/fireworks/hy4p1-flash",
+        "captured_at": "2026-12-27T11:08:56Z",
+        "snapshot": "data/evidence/fireworks-hy4-1-flash/2026-12-27.txt",
+        "sha": "5b40a662c7"
+      }
+    ]
+  },
+  "typesafe-jev-1-16": {
+    "model": "Jev 1.16",
+    "provider": "TypeSafe AI",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "input_per_mtok": 0.021,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 64000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://docs.typesafe.ai/models",
+        "captured_at": "2026-12-27T11:08:56Z",
+        "snapshot": "data/evidence/typesafe-jev-1-16/2026-12-27.txt",
+        "sha": "05e581bcda"
+      }
+    ]
   }
 }
