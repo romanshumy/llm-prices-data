@@ -6020,11 +6020,11 @@ deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-20
 deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-21,snapshot,,0.2,0.6,0.006
 deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-22,snapshot,,0.2,0.6,0.006
 deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-23,snapshot,,0.2,0.6,0.006
-deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-24,snapshot,,0.2,0.6,0.006
-deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-25,snapshot,,0.2,0.6,0.006
-deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-26,snapshot,,0.2,0.6,0.006
-deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-27,snapshot,,0.2,0.6,0.006
-deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-28,snapshot,,0.2,0.6,0.006
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-24,price_drop,verified,0.098,0.294,0.0029
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-25,snapshot,,0.098,0.294,0.0029
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-26,snapshot,,0.098,0.294,0.0029
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-27,snapshot,,0.098,0.294,0.0029
+deepinfra-deepseek-v4-1-flash-1214,DeepSeek V4.1 Flash 1214,DeepInfra,2026-12-28,reverify,verified,0.098,0.294,0.0029
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-07-10,new_model,verified,0.09,0.18,
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-07-11,snapshot,,0.09,0.18,
 deepinfra-deepseek-v4-flash,DeepSeek V4 Flash,DeepInfra,2026-08-14,snapshot,,0.09,0.18,
@@ -6337,21 +6337,21 @@ deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-20,snapshot,,0.75,2.4,0.14
 deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-21,snapshot,,0.75,2.4,0.14
 deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-22,snapshot,,0.75,2.4,0.14
 deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-23,snapshot,,0.75,2.4,0.14
-deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-24,snapshot,,0.75,2.4,0.14
-deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-25,snapshot,,0.75,2.4,0.14
-deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-26,snapshot,,0.75,2.4,0.14
-deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-27,snapshot,,0.75,2.4,0.14
-deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-28,snapshot,,0.75,2.4,0.14
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-24,price_drop,verified,0.5625,1.8,0.105
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-25,snapshot,,0.5625,1.8,0.105
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-26,snapshot,,0.5625,1.8,0.105
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-27,snapshot,,0.5625,1.8,0.105
+deepinfra-glm-5-2,GLM-5.2,DeepInfra,2026-12-28,reverify,verified,0.5625,1.8,0.105
 deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-19,new_model,verified,0.9,4.0,0.2
 deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-20,snapshot,,0.9,4.0,0.2
 deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-21,snapshot,,0.9,4.0,0.2
 deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-22,snapshot,,0.9,4.0,0.2
 deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-23,snapshot,,0.9,4.0,0.2
-deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-24,snapshot,,0.9,4.0,0.2
-deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-25,snapshot,,0.9,4.0,0.2
-deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-26,snapshot,,0.9,4.0,0.2
-deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-27,snapshot,,0.9,4.0,0.2
-deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-28,snapshot,,0.9,4.0,0.2
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-24,price_drop,verified,0.5625,2.5,0.125
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-25,snapshot,,0.5625,2.5,0.125
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-26,snapshot,,0.5625,2.5,0.125
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-27,snapshot,,0.5625,2.5,0.125
+deepinfra-glm-5-3,GLM-5.3,DeepInfra,2026-12-28,reverify,verified,0.5625,2.5,0.125
 deepinfra-glm-5-3-flash,GLM-5.3-Flash,DeepInfra,2026-12-19,new_model,verified,0.15,0.5,0.03
 deepinfra-glm-5-3-flash,GLM-5.3-Flash,DeepInfra,2026-12-20,snapshot,,0.15,0.5,0.03
 deepinfra-glm-5-3-flash,GLM-5.3-Flash,DeepInfra,2026-12-21,snapshot,,0.15,0.5,0.03
@@ -6947,11 +6947,11 @@ deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-20,snapshot,,0.2,2.5,0.05
 deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-21,snapshot,,0.2,2.5,0.05
 deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-22,snapshot,,0.2,2.5,0.05
 deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-23,snapshot,,0.2,2.5,0.05
-deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-24,snapshot,,0.2,2.5,0.05
-deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-25,snapshot,,0.2,2.5,0.05
-deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-26,snapshot,,0.2,2.5,0.05
-deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-27,snapshot,,0.2,2.5,0.05
-deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-28,snapshot,,0.2,2.5,0.05
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-24,price_drop,verified,0.15,1.875,0.0375
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-25,snapshot,,0.15,1.875,0.0375
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-26,snapshot,,0.15,1.875,0.0375
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-27,snapshot,,0.15,1.875,0.0375
+deepinfra-qwen3-8-27b,Qwen3.8-27B,DeepInfra,2026-12-28,reverify,verified,0.15,1.875,0.0375
 deepinfra-qwen4-35b-a3b,Qwen4-35B-A3B,DeepInfra,2026-12-19,new_model,verified,0.06,0.36,0.003
 deepinfra-qwen4-35b-a3b,Qwen4-35B-A3B,DeepInfra,2026-12-20,snapshot,,0.06,0.36,0.003
 deepinfra-qwen4-35b-a3b,Qwen4-35B-A3B,DeepInfra,2026-12-21,snapshot,,0.06,0.36,0.003

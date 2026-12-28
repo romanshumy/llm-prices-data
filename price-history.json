@@ -268483,47 +268483,100 @@
       },
       {
         "date": "2026-12-24",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": 0.006,
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cached_input_per_mtok": 0.0029,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.2,
+            "new": 0.098,
+            "direction": "down",
+            "change_pct": -51.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.6,
+            "new": 0.294,
+            "direction": "down",
+            "change_pct": -51.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.006,
+            "new": 0.0029,
+            "direction": "down",
+            "change_pct": -51.7
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://web.archive.org/web/20261224115441/https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:13:20Z",
+        "snapshot": "data/evidence/deepinfra-deepseek-v4-1-flash-1214/2026-12-24.txt",
+        "sha": "cabcdff72b"
       },
       {
         "date": "2026-12-25",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": 0.006,
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cached_input_per_mtok": 0.0029,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 0.6,
+          "cached_input_per_mtok": 0.006
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-26",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": 0.006,
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cached_input_per_mtok": 0.0029,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 0.6,
+          "cached_input_per_mtok": 0.006
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-27",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": 0.006,
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cached_input_per_mtok": 0.0029,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 0.6,
+          "cached_input_per_mtok": 0.006
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-28",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.6,
-        "cached_input_per_mtok": 0.006,
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cached_input_per_mtok": 0.0029,
         "context_window": 1048576,
-        "event": "snapshot",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:12:55Z",
+        "snapshot": "data/evidence/deepinfra-deepseek-v4-1-flash-1214/2026-12-28.txt",
+        "sha": "73fd48fec9",
+        "event": "reverify",
         "changes": []
       }
     ]
@@ -268891,47 +268944,100 @@
       },
       {
         "date": "2026-12-24",
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.2,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.125,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.9,
+            "new": 0.5625,
+            "direction": "down",
+            "change_pct": -37.5
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 4.0,
+            "new": 2.5,
+            "direction": "down",
+            "change_pct": -37.5
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.2,
+            "new": 0.125,
+            "direction": "down",
+            "change_pct": -37.5
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://web.archive.org/web/20261224115441/https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:13:20Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-3/2026-12-24.txt",
+        "sha": "5d864d69d0"
       },
       {
         "date": "2026-12-25",
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.2,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.125,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.9,
+          "output_per_mtok": 4.0,
+          "cached_input_per_mtok": 0.2
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-26",
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.2,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.125,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.9,
+          "output_per_mtok": 4.0,
+          "cached_input_per_mtok": 0.2
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-27",
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.2,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.125,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.9,
+          "output_per_mtok": 4.0,
+          "cached_input_per_mtok": 0.2
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-28",
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 4.0,
-        "cached_input_per_mtok": 0.2,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.125,
         "context_window": 1048576,
-        "event": "snapshot",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:12:55Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-3/2026-12-28.txt",
+        "sha": "589906027f",
+        "event": "reverify",
         "changes": []
       }
     ]
@@ -269095,47 +269201,100 @@
       },
       {
         "date": "2026-12-24",
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 2.4,
-        "cached_input_per_mtok": 0.14,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 1.8,
+        "cached_input_per_mtok": 0.105,
         "context_window": 1048576,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.75,
+            "new": 0.5625,
+            "direction": "down",
+            "change_pct": -25.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 2.4,
+            "new": 1.8,
+            "direction": "down",
+            "change_pct": -25.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.14,
+            "new": 0.105,
+            "direction": "down",
+            "change_pct": -25.0
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://web.archive.org/web/20261224115441/https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:13:20Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-2/2026-12-24.txt",
+        "sha": "f0cdfb35fc"
       },
       {
         "date": "2026-12-25",
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 2.4,
-        "cached_input_per_mtok": 0.14,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 1.8,
+        "cached_input_per_mtok": 0.105,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.75,
+          "output_per_mtok": 2.4,
+          "cached_input_per_mtok": 0.14
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-26",
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 2.4,
-        "cached_input_per_mtok": 0.14,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 1.8,
+        "cached_input_per_mtok": 0.105,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.75,
+          "output_per_mtok": 2.4,
+          "cached_input_per_mtok": 0.14
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-27",
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 2.4,
-        "cached_input_per_mtok": 0.14,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 1.8,
+        "cached_input_per_mtok": 0.105,
         "context_window": 1048576,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.75,
+          "output_per_mtok": 2.4,
+          "cached_input_per_mtok": 0.14
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-28",
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 2.4,
-        "cached_input_per_mtok": 0.14,
+        "input_per_mtok": 0.5625,
+        "output_per_mtok": 1.8,
+        "cached_input_per_mtok": 0.105,
         "context_window": 1048576,
-        "event": "snapshot",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:12:55Z",
+        "snapshot": "data/evidence/deepinfra-glm-5-2/2026-12-28.txt",
+        "sha": "49d48728c3",
+        "event": "reverify",
         "changes": []
       }
     ]
@@ -269503,47 +269662,100 @@
       },
       {
         "date": "2026-12-24",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 2.5,
-        "cached_input_per_mtok": 0.05,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.875,
+        "cached_input_per_mtok": 0.0375,
         "context_window": 262144,
-        "event": "snapshot",
-        "changes": []
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.2,
+            "new": 0.15,
+            "direction": "down",
+            "change_pct": -25.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 2.5,
+            "new": 1.875,
+            "direction": "down",
+            "change_pct": -25.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.05,
+            "new": 0.0375,
+            "direction": "down",
+            "change_pct": -25.0
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://web.archive.org/web/20261224115441/https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:13:20Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-8-27b/2026-12-24.txt",
+        "sha": "4cec39ae39"
       },
       {
         "date": "2026-12-25",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 2.5,
-        "cached_input_per_mtok": 0.05,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.875,
+        "cached_input_per_mtok": 0.0375,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 2.5,
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-26",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 2.5,
-        "cached_input_per_mtok": 0.05,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.875,
+        "cached_input_per_mtok": 0.0375,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 2.5,
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-27",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 2.5,
-        "cached_input_per_mtok": 0.05,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.875,
+        "cached_input_per_mtok": 0.0375,
         "context_window": 262144,
         "event": "snapshot",
-        "changes": []
+        "changes": [],
+        "restated_from": {
+          "input_per_mtok": 0.2,
+          "output_per_mtok": 2.5,
+          "cached_input_per_mtok": 0.05
+        },
+        "restated_for": "2026-12-28"
       },
       {
         "date": "2026-12-28",
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 2.5,
-        "cached_input_per_mtok": 0.05,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.875,
+        "cached_input_per_mtok": 0.0375,
         "context_window": 262144,
-        "event": "snapshot",
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://deepinfra.com/pricing",
+        "captured_at": "2026-12-28T09:12:55Z",
+        "snapshot": "data/evidence/deepinfra-qwen3-8-27b/2026-12-28.txt",
+        "sha": "95bbffb56f",
+        "event": "reverify",
         "changes": []
       }
     ]
