@@ -6786,6 +6786,41 @@
     "status_source": "https://docs.perplexity.ai/docs/agent-api/models"
   },
   {
+    "id": "perplexity-hydra-1-flash",
+    "provider": "Perplexity",
+    "model": "Hydra 1 Flash",
+    "category": "budget",
+    "input_per_mtok": 0.15,
+    "output_per_mtok": 0.5,
+    "cached_input_per_mtok": 0.03,
+    "context_window": 1048576,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-12-16",
+    "released_source": "https://docs.perplexity.ai/docs/resources/changelog",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "321B",
+    "description": "Perplexity's own open-weight research model, trained further from Z.AI's GLM-5.3-Flash with reinforcement learning for web research, alone or as a team of agents. 1M-token context, up to 128,000 output tokens. $0.15/$0.50 per 1M tokens; cached input $0.03. Web searches are billed on top of tokens as a separate tool charge.",
+    "price_note": "First-party list price. Perplexity's Agent API model table prints $0.15 input, $0.50 output and $0.03 cache read per 1M tokens for perplexity/hydra-1-flash, with no flex or priority tier.",
+    "availability_note": "Sold by Perplexity through its Agent API and Orchestrator API under the model name perplexity/hydra-1-flash. The weights are on Hugging Face under the MIT license.",
+    "pricing_url": "https://docs.perplexity.ai/docs/agent-api/models",
+    "tags": [
+      "budget",
+      "reasoning",
+      "search",
+      "caching",
+      "long-context",
+      "open-weights"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-27",
+    "source": "verified",
+    "status_verified": "2026-12-27",
+    "status_source": "https://docs.perplexity.ai/docs/agent-api/models"
+  },
+  {
     "id": "perplexity-pplx-decider-v1-3",
     "provider": "Perplexity",
     "model": "pplx-decider-v1.3",
@@ -6852,6 +6887,39 @@
     "promo": false,
     "status_verified": "2026-11-13",
     "status_source": "https://docs.perplexity.ai/docs/resources/changelog"
+  },
+  {
+    "id": "perplexity-guardian-1-decider",
+    "provider": "Perplexity",
+    "model": "Guardian 1 Decider",
+    "category": "budget",
+    "input_per_mtok": 0.02,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-15",
+    "released_source": "https://docs.perplexity.ai/docs/resources/changelog",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Perplexity's decision model for cybersecurity. You send a log, an agent session or untrusted content with questions in plain English, and it returns a probability for each answer instead of generated text. Perplexity points it at prompt injection, agent sessions, audit logs, endpoint activity and phishing. $0.02 per 1M input tokens; output is free and there is no per-request fee.",
+    "price_note": "Perplexity's own pricing page lists guardian-1-decider at $0.02 per 1M input tokens, output tokens Free, per-request fee None, the same rate as pplx-decider-v1.3. The content you send, every question and any images all count as input. The $0 output here is Perplexity's published rate, not a missing number.",
+    "availability_note": "Sold by Perplexity through its Decisions API (POST /v1/decisions). It answers yes/no, choice and score questions, but not the `locate` questions pplx-decider-v1.3 accepts. Up to 8 images per request.",
+    "pricing_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-27",
+    "source": "verified",
+    "promo": false,
+    "status_verified": "2026-12-27",
+    "status_source": "https://docs.perplexity.ai/docs/getting-started/pricing"
   },
   {
     "id": "perplexity-pplx-decider-v1-2",
