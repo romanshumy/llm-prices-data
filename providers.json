@@ -3,7 +3,7 @@
     "id": "openai",
     "name": "OpenAI",
     "type": "commercial",
-    "description": "Maker of GPT and the OpenAI API. Its frontier GPT-6 family comes in Luna, Terra, Sol and Astra tiers and is sold alongside older GPT-5 models; it also publishes the open-weight gpt-oss family.",
+    "description": "Maker of GPT and the OpenAI API. Its GPT models come in several sizes, from low-cost versions to large reasoning models, alongside realtime audio and embedding models. It also publishes the open-weight gpt-oss family.",
     "url": "https://openai.com/",
     "pricing_url": "https://openai.com/api/pricing/",
     "affiliate_url": "https://platform.openai.com/signup",
@@ -25,7 +25,7 @@
     "id": "google",
     "name": "Google",
     "type": "commercial",
-    "description": "Maker of Gemini multimodal models with up to 2M context. The current Gemini 4 models are Hydrogen, Neon and Carbon; also open-weights Gemma.",
+    "description": "Maker of the Gemini family of multimodal models, sold in several sizes and including image and decision models. It also publishes the open-weight Gemma models.",
     "url": "https://ai.google.dev/",
     "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "affiliate_url": "https://aistudio.google.com/",
@@ -36,7 +36,7 @@
     "id": "xai",
     "name": "xAI",
     "type": "commercial",
-    "description": "Maker of Grok models. Current flagship Grok 4.7 offers 500K context at $2.00/$6.00 per 1M tokens.",
+    "description": "AI lab behind the Grok family of models for coding, agentic tasks and knowledge work.",
     "url": "https://x.ai/",
     "pricing_url": "https://docs.x.ai/developers/models",
     "affiliate_url": "https://console.x.ai/",
@@ -47,7 +47,7 @@
     "id": "deepseek",
     "name": "DeepSeek",
     "type": "commercial",
-    "description": "Chinese AI lab offering extremely cheap APIs with aggressive prompt caching. From 2026-08-16 it bills peak/off-peak by the hour, with off-peak at half the peak rate — see each model row for both.",
+    "description": "Chinese AI lab behind the DeepSeek models, sold in Flash and Pro versions with prompt caching. Its API bills peak and off-peak hours at different rates; see each model row for both.",
     "url": "https://www.deepseek.com/",
     "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
     "affiliate_url": "https://platform.deepseek.com/",
@@ -58,7 +58,7 @@
     "id": "mistral",
     "name": "Mistral",
     "type": "commercial",
-    "description": "European AI lab. Its flagship, Mistral Large 4, is generally available with open weights; the lineup also spans Mistral Small 4 and the smaller open-weight Ministral models.",
+    "description": "European AI lab. Its Mistral models run from large to small, alongside the compact Ministral models and Voxtral for audio. Many are released with open weights.",
     "url": "https://mistral.ai/",
     "pricing_url": "https://mistral.ai/pricing",
     "affiliate_url": "https://console.mistral.ai/",
@@ -69,7 +69,7 @@
     "id": "amazon",
     "name": "Amazon",
     "type": "commercial",
-    "description": "Maker of the Nova model family on AWS. Nova Micro at $0.035/$0.14 per 1M tokens is among the cheapest hosted APIs.",
+    "description": "Maker of the Nova model family, sold on AWS in sizes from Micro to Pro, and of Ergo, an open-weight model for agentic coding.",
     "url": "https://aws.amazon.com/nova/",
     "pricing_url": "https://aws.amazon.com/nova/pricing",
     "affiliate_url": "https://aws.amazon.com/",
@@ -80,7 +80,7 @@
     "id": "cohere",
     "name": "Cohere",
     "type": "commercial",
-    "description": "Enterprise-focused lab. Command A flagship at $2.50/$10 per 1M tokens with a 256K context — the same list price as the older Command R+ 08-2024, at a larger context. Command R 08-2024 covers cheaper workloads at $0.15/$0.60.",
+    "description": "Enterprise-focused AI lab. Its Command family covers text generation and its Embed models cover search and retrieval.",
     "url": "https://cohere.com/",
     "pricing_url": "https://cohere.com/pricing",
     "affiliate_url": "https://dashboard.cohere.com/",
@@ -102,7 +102,7 @@
     "id": "groq",
     "name": "Groq",
     "type": "hosting",
-    "description": "Inference platform running open models on custom LPU chips for extreme speed. Up to 1000 tokens/sec, cheapest hosted prices for many open models.",
+    "description": "Inference platform running open models on custom LPU chips built for speed.",
     "url": "https://groq.com/",
     "pricing_url": "https://groq.com/pricing",
     "affiliate_url": "https://console.groq.com/",
@@ -140,7 +140,7 @@
     "affiliate_url": "https://www.perplexity.ai/",
     "logo_color": "#20b8cd",
     "founded": 2022,
-    "description": "Search-augmented AI from Perplexity. Its Sonar search model is sold on the Agent API at $0.25/1M input and $2.50/1M output tokens, with each web search billed separately; the older Sonar models were retired on 2026-09-27."
+    "description": "AI search company. It sells its Sonar search model, the open-weight Hydra research model, and decision models that return probabilities instead of generated text. Web searches are billed separately from tokens."
   },
   {
     "id": "nvidia",
@@ -173,7 +173,7 @@
     "affiliate_url": "https://www.ai21.com/",
     "logo_color": "#e94560",
     "founded": 2017,
-    "description": "Israeli AI lab behind the Jamba hybrid SSM-Transformer models — Jamba Large and Jamba Mini ($0.20/$0.40 per 1M) with a 256K-token context."
+    "description": "Israeli AI lab behind the Jamba family of hybrid SSM-Transformer models, sold in Large and Mini sizes."
   },
   {
     "id": "reka",
@@ -184,7 +184,7 @@
     "affiliate_url": "https://www.reka.ai/",
     "logo_color": "#7c3aed",
     "founded": 2022,
-    "description": "Multimodal AI lab. Reka sells Reka Edge, a 7B vision-language model for on-device and physical-AI use, and Reka Flash 3, a 21B open-weight reasoning model, from $0.10/1M tokens; its API also serves open models from other labs."
+    "description": "Multimodal AI lab. It sells Reka Edge, a small vision-language model for on-device and physical-AI use, and Reka Flash, an open-weight reasoning model. Its API also serves open models from other labs."
   },
   {
     "id": "voyage",
@@ -206,7 +206,7 @@
     "affiliate_url": "https://www.alibabacloud.com/",
     "logo_color": "#ff6a00",
     "founded": 2009,
-    "description": "Alibaba's Qwen models on Model Studio, from Qwen3.7-Flash at $0.03/$0.13 per 1M tokens up to the Qwen4-Max flagship, with context windows up to 1M tokens."
+    "description": "Maker of the Qwen model family, sold on its Model Studio platform in Flash, Plus and Max versions. Some Qwen models are also released as open weights."
   },
   {
     "id": "zhipu",
@@ -228,7 +228,7 @@
     "affiliate_url": "https://platform.moonshot.cn/",
     "logo_color": "#222222",
     "founded": 2023,
-    "description": "Chinese AI lab behind the Kimi models. Kimi K3 and Kimi K3.1 Pro offer a 1M-token context from $2.00/1M input tokens; the older Kimi K2.6 and K2.7 Code are closed to new users."
+    "description": "Chinese AI lab behind the Kimi family of long-context models, which includes Pro and lower-cost Flash versions."
   },
   {
     "id": "minimax",
@@ -239,7 +239,7 @@
     "affiliate_url": "https://www.minimaxi.com/",
     "logo_color": "#ff3366",
     "founded": 2021,
-    "description": "Chinese AI lab. Its current models are MiniMax-M4 ($0.80/$3.10 per 1M tokens), MiniMax-M3 and the low-cost MiniMax-M3.1-Flash from $0.15/$0.60, all with a 1M-token context."
+    "description": "Chinese AI lab behind the MiniMax-M family of long-context language models, which includes low-cost Flash and faster Highspeed versions."
   },
   {
     "id": "01ai",
@@ -261,7 +261,7 @@
     "affiliate_url": "https://platform.baichuan-ai.com/",
     "logo_color": "#ff9500",
     "founded": 2023,
-    "description": "Chinese AI lab. Baichuan M2-32B is an open-weight 32B model priced at $0.07/1M for both input and output tokens."
+    "description": "Chinese AI lab behind the Baichuan family of language models, including the open-weight Baichuan M2."
   },
   {
     "id": "tencent",
@@ -282,13 +282,13 @@
     "affiliate_url": "https://platform.stepfun.ai/",
     "logo_color": "#0b5cff",
     "founded": 2023,
-    "description": "Shanghai AI lab behind the Step models. Its global Open Platform sells the Step 5 flagship and the open-weight Step 3.7 Flash and Step 3.5 Flash reasoning models in USD, pay-as-you-go."
+    "description": "Shanghai AI lab behind the Step model family, which includes open-weight Flash reasoning models. Its global Open Platform sells them in USD, pay-as-you-go."
   },
   {
     "id": "deepinfra",
     "name": "DeepInfra",
     "type": "hosting",
-    "description": "Serverless inference platform serving 100+ open-weight models (DeepSeek, Llama, Qwen, Gemma, Mistral) at pay-per-token rates — one of the cheapest per-token hosts for open models. No subscription or minimums.",
+    "description": "Serverless inference platform serving 100+ open-weight models (DeepSeek, Llama, Qwen, Gemma, Mistral) at pay-per-token rates. No subscription or minimums.",
     "url": "https://deepinfra.com/",
     "pricing_url": "https://deepinfra.com/pricing",
     "affiliate_url": "https://deepinfra.com/",
@@ -299,7 +299,7 @@
     "id": "meituan",
     "name": "Meituan",
     "type": "commercial",
-    "description": "Chinese technology company whose LongCat model family is served via the LongCat API Platform. LongCat-2.5 is offered pay-as-you-go at $0.30/1M input and $1.20/1M output tokens, with a 1M-token context.",
+    "description": "Chinese technology company whose LongCat model family is sold pay-as-you-go through the LongCat API Platform.",
     "url": "https://longcat.chat/",
     "pricing_url": "https://longcat.ai/platform/docs/pricing/longcat-2.5",
     "logo_color": "#ffd100",
@@ -309,7 +309,7 @@
     "id": "thinking-machines",
     "name": "Thinking Machines",
     "type": "commercial",
-    "description": "AI research lab founded by former OpenAI CTO Mira Murati. Its Inkling family ships as open weights on Hugging Face and is also sold as a first-party token-billed service through Tinker, the lab's fine-tuning and serverless-inference platform, from $0.15/1M input and $0.50/1M output (Inkling 2 Mini).",
+    "description": "AI research lab founded by former OpenAI CTO Mira Murati. Its Inkling family ships as open weights on Hugging Face and is also sold per token through Tinker, the lab's fine-tuning and serverless-inference platform.",
     "url": "https://thinkingmachines.ai/",
     "pricing_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/",
     "logo_color": "#1f3fd1",
@@ -319,7 +319,7 @@
     "id": "sakana",
     "name": "Sakana AI",
     "type": "commercial",
-    "description": "Tokyo research company founded by David Ha, Llion Jones and Ren Ito, known for nature-inspired and evolutionary approaches to model design. Its Fugu family is a learned multi-agent orchestration system sold as a single OpenAI-compatible API; Fugu Ultra is token-billed from $5.00/1M input and $30.00/1M output at or below 272K context, with higher rates above it. The service is not offered in the EU or EEA.",
+    "description": "Tokyo research company founded by David Ha, Llion Jones and Ren Ito, known for nature-inspired and evolutionary approaches to model design. Its Fugu family is a learned multi-agent orchestration system sold through one OpenAI-compatible API, and Namazu is its Japanese-specialised model. The Fugu service is not offered in the EU or EEA.",
     "url": "https://sakana.ai/",
     "pricing_url": "https://sakana.ai/fugu/",
     "logo_color": "#111827",
@@ -329,7 +329,7 @@
     "id": "upstage",
     "name": "Upstage",
     "type": "commercial",
-    "description": "Korean AI company behind the Solar model family and a document-intelligence suite (Document Parse, Information Extract). Solar Pro 4, its current flagship LLM, is sold first-party at $0.30/1M input and $1.20/1M output tokens; the small Solar Mini 4.5 starts at $0.01/$0.04.",
+    "description": "Korean AI company behind the Solar model family, sold in Pro and Mini sizes, and a document-intelligence suite (Document Parse, Information Extract).",
     "url": "https://www.upstage.ai/",
     "pricing_url": "https://www.upstage.ai/pricing",
     "logo_color": "#4d65ff",
@@ -339,7 +339,7 @@
     "id": "relace",
     "name": "Relace",
     "type": "commercial",
-    "description": "San Francisco lab building small, code-specific models for coding agents rather than general-purpose chat — retrieval, fast merge and context compaction. Relace Search is sold first-party from $1.00/1M input and $3.00/1M output tokens, and Relace Apply 3 from $0.85/1M input and $1.25/1M output.",
+    "description": "San Francisco lab building small, code-specific models for coding agents rather than general-purpose chat. Its models cover code retrieval (Relace Search), fast merging (Relace Apply) and context compaction.",
     "url": "https://www.relace.ai/",
     "pricing_url": "https://www.relace.ai/pricing",
     "logo_color": "#fcaa2d",
@@ -359,7 +359,7 @@
     "id": "inception",
     "name": "Inception",
     "type": "commercial",
-    "description": "Palo Alto lab building diffusion large language models (dLLMs), founded in 2024 by the Stanford, UCLA and Cornell researchers behind the diffusion-model line of work. Its Mercury family generates and refines many tokens in parallel by iterative denoising rather than decoding left to right, which Inception sells on latency. Mercury 3, released 2026-10-19, lists at $0.20/1M input and $0.70/1M output; Mercury 2.5 is $0.20/$0.75 and Mercury 2 $0.25/$0.75.",
+    "description": "Palo Alto lab building diffusion large language models (dLLMs), founded in 2024 by the Stanford, UCLA and Cornell researchers behind the diffusion-model line of work. Its Mercury family generates and refines many tokens in parallel by iterative denoising rather than decoding left to right, which Inception sells on latency.",
     "url": "https://www.inceptionlabs.ai/",
     "pricing_url": "https://docs.inceptionlabs.ai/get-started/models",
     "logo_color": "#2c9af2",
@@ -369,7 +369,7 @@
     "id": "inference-net",
     "name": "Inference.net",
     "type": "hosting",
-    "description": "San Francisco company (Inference R&D, Inc.) running a serverless, OpenAI-compatible inference marketplace: it buys data centres' otherwise-idle GPU minutes and resells them, and its catalogue is mostly other makers' models. The rows tracked here are the exception — the Schematron V2 pair are Inference.net's own 3B HTML-to-JSON extraction models, sold first-party and by nobody else, at $0.03/1M input and $0.15/1M output (Turbo) and $0.05/1M input and $0.23/1M output (Small). Its founding year is not stated on any of its own pages and secondary sources disagree, so none is published here.",
+    "description": "San Francisco company (Inference R&D, Inc.) running a serverless, OpenAI-compatible inference marketplace: it buys data centres' otherwise-idle GPU minutes and resells them, and its catalogue is mostly other makers' models. The rows tracked here are the exception: Schematron is Inference.net's own family of small HTML-to-JSON extraction models, sold first-party in Turbo and Small versions. Its founding year is not stated on any of its own pages and secondary sources disagree, so none is published here.",
     "url": "https://inference.net/",
     "pricing_url": "https://inference.net/models",
     "logo_color": "#171717"
@@ -378,7 +378,7 @@
     "id": "typesafe",
     "name": "TypeSafe AI",
     "type": "commercial",
-    "description": "A San Francisco lab that deliberately took the opposite research direction to chat: instead of RLHF, it trains with what it calls Reinforcement Learning for Calibrated Decisions (RLCD) to build \"System One models\" — models meant to be called by software rather than read by people. They evaluate a block of state against typed questions and return decisions with calibrated probabilities; they do not write replies, produce code, or explain their reasoning. It sells two versions of one model, Jev 1.13 and Jev 1.14 (released October 14, 2026), on one endpoint, and bills input tokens only at $0.042 per 1M for both, with output tokens free. TypeSafe states no founding year on any of its own pages, so none is published here.",
+    "description": "A San Francisco lab that deliberately took the opposite research direction to chat: instead of RLHF, it trains with what it calls Reinforcement Learning for Calibrated Decisions (RLCD) to build \"System One models\" — models meant to be called by software rather than read by people. They evaluate a block of state against typed questions and return decisions with calibrated probabilities; they do not write replies, produce code, or explain their reasoning. Its model family is Jev, sold on one endpoint and billed on input tokens only. TypeSafe states no founding year on any of its own pages, so none is published here.",
     "url": "https://typesafe.ai/",
     "pricing_url": "https://docs.typesafe.ai/models",
     "logo_color": "#1e1e1e"
@@ -405,7 +405,7 @@
     "id": "scaledown",
     "name": "ScaleDown",
     "type": "commercial",
-    "description": "A maker of small task-specific models meant to replace frontier-model calls on narrow jobs: Compress (shortens prompts and context), Summarize, Extract (entity extraction from a plain-English schema), Classify (calibrated label probabilities, plus a Jev-compatible decisions API) and Toolcall (picks one tool and fills its arguments). Its list price is a flat $0.05 per 1M text input tokens across the line and nothing for output, and it made every model free for December 2026. All five are tracked here. ScaleDown states no founding year on its own pages, so none is published here.",
+    "description": "A maker of small task-specific models meant to replace frontier-model calls on narrow jobs: Compress (shortens prompts and context), Summarize, Extract (entity extraction from a plain-English schema), Classify (calibrated label probabilities, plus a Jev-compatible decisions API) and Toolcall (picks one tool and fills its arguments). It bills text input tokens only. All five are tracked here. ScaleDown states no founding year on its own pages, so none is published here.",
     "url": "https://scaledown.ai/",
     "pricing_url": "https://scaledown.ai/",
     "logo_color": "#147ce4"
@@ -414,7 +414,7 @@
     "id": "moondream",
     "name": "Moondream",
     "type": "commercial",
-    "description": "The maker of Moondream, a family of small vision language models built by M87 Labs. The current Moondream 3 line is a mixture-of-experts with 9B total and 2B active parameters that answers questions about images, captions, reads text and points at, counts and detects objects. Moondream publishes the weights on Hugging Face, sells hosted inference per token on Moondream Cloud, and offers fine-tuning through Lens. Moondream states no founding year on its own pages, so none is published here.",
+    "description": "The maker of Moondream, a family of small vision language models built by M87 Labs. The Moondream 3 line is a mixture-of-experts with 9B total and 2B active parameters that answers questions about images, captions, reads text and points at, counts and detects objects. Moondream publishes the weights on Hugging Face, sells hosted inference per token on Moondream Cloud, and offers fine-tuning through Lens. Moondream states no founding year on its own pages, so none is published here.",
     "url": "https://moondream.ai/",
     "pricing_url": "https://moondream.ai/pricing",
     "logo_color": "#6c5ce7"
@@ -423,7 +423,7 @@
     "id": "particle-ai",
     "name": "Particle AI",
     "type": "commercial",
-    "description": "US company training models to solve tasks in fewer tokens, so the same work costs less. Its first model, Particle-1 (launched 2026-10-28), is an agentic coding model post-trained from DeepSeek V4.1 Flash with reinforcement learning. Particle sells it per token on its own OpenAI-compatible API, with half-price off-peak hours and a Flex tier at a further 50% off, and the same API also serves DeepSeek V4.1 Flash and GLM 5.3 Flash. Particle states no founding year on its own pages, so none is published here.",
+    "description": "US company training models to solve tasks in fewer tokens, so the same work costs less. Its first model, Particle-1 (launched 2026-10-28), is an agentic coding model post-trained from DeepSeek V4.1 Flash with reinforcement learning. Particle sells it per token on its own OpenAI-compatible API, with cheaper off-peak hours and a discounted Flex tier, and the same API also serves DeepSeek V4.1 Flash and GLM 5.3 Flash. Particle states no founding year on its own pages, so none is published here.",
     "url": "https://particle.ai/",
     "pricing_url": "https://docs.particle.ai/usage-billing",
     "logo_color": "#5b5bd6"
@@ -432,7 +432,7 @@
     "id": "liquid-ai",
     "name": "Liquid AI",
     "type": "commercial",
-    "description": "Company spun out of MIT CSAIL that builds Liquid Foundation Models (LFMs): small, fast open-weight models on its own hybrid architectures, designed to run on phones, laptops and other devices as well as in the cloud. The current lines are LFM2.5 (up to the 24B-parameter, 2B-active LFM2.5-24B-A2B) and LFM3, launched 2026-10-27 with text, vision, audio and omni models in the 2B class. Liquid sells API access per token on Liquid Console, at the same price as on OpenRouter and Vercel AI Gateway, and licenses its weights free to companies under $10M in annual revenue.",
+    "description": "Company spun out of MIT CSAIL that builds Liquid Foundation Models (LFMs): small, fast open-weight models on its own hybrid architectures, designed to run on phones, laptops and other devices as well as in the cloud. Its lines include LFM2.5 and LFM3, which has text, vision, audio and omni models. Liquid sells API access per token on Liquid Console and licenses its weights free to companies under $10M in annual revenue.",
     "url": "https://www.liquid.ai/",
     "pricing_url": "https://www.liquid.ai/pricing",
     "affiliate_url": "https://console.liquid.ai/",
@@ -442,7 +442,7 @@
     "id": "baidu",
     "name": "Baidu",
     "type": "commercial",
-    "description": "China's largest search company and the maker of the ERNIE models. Baidu sells ERNIE by the token on its Qianfan platform, which has a mainland edition billed in yuan and an international edition billed in US dollars, and it serves ERNIE itself on OpenRouter. The current API models are ERNIE 5.5 Flash Preview, launched 2026-11-11, and the lighter long-context ERNIE-Light-DT-1.0. Baidu has said the ERNIE 5.5 Flash weights will be released under Apache 2.0.",
+    "description": "China's largest search company and the maker of the ERNIE models. Baidu sells ERNIE by the token on its Qianfan platform, which has a mainland edition billed in yuan and an international edition billed in US dollars, and it serves ERNIE itself on OpenRouter. The family includes ERNIE Flash models and the long-context ERNIE-Light.",
     "url": "https://ernie.baidu.com/",
     "pricing_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en",
     "logo_color": "#2932e1"
@@ -491,7 +491,7 @@
     "id": "subquadratic",
     "name": "Subquadratic",
     "type": "commercial",
-    "description": "AI research company building language models whose attention cost grows subquadratically with context length, so very long prompts stay cheap. It sells SubQ Savant, a long-context reasoning model that reads up to 4M tokens in one request, and SubQ Snap, a decision model for routing, ranking and classification, on its own self-serve API (pay as you go, or $50 and $100 monthly credit plans spent at the same token prices). Subquadratic also serves Savant itself on OpenRouter. Its founding year is not stated on its own pages, so none is published here.",
+    "description": "AI research company building language models whose attention cost grows subquadratically with context length, so very long prompts stay cheap. It sells SubQ Savant, a long-context reasoning model that reads up to 4M tokens in one request, and SubQ Snap, a decision model for routing, ranking and classification, on its own self-serve API (pay as you go or monthly credit plans). Subquadratic also serves Savant itself on OpenRouter. Its founding year is not stated on its own pages, so none is published here.",
     "url": "https://subq.ai/",
     "pricing_url": "https://subq.ai/pricing",
     "logo_color": "#2b3a67"
