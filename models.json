@@ -13743,5 +13743,66 @@
         "price_note": "Subquadratic's pricing page prints SubQ Savant pay-as-you-go at $0.10 input, $0.50 output and $0.01 cached input per 1M tokens, at the same price for any prompt length. From launch until January 3 2027, 5 PM PST (2027-01-04T01:00Z) Subquadratic billed it at 50% off ($0.05 / $0.25 / $0.005), after extending the discount from its original December 27 end date. Subquadratic also sells subscriptions at $50 and $100 a month ($30 and $60 a month billed yearly) with weekly usage included."
       }
     }
+  },
+  {
+    "id": "subquadratic-subq-savant-1-4",
+    "provider": "Subquadratic",
+    "model": "SubQ Savant 1.4",
+    "category": "budget",
+    "input_per_mtok": 0.05,
+    "output_per_mtok": 0.25,
+    "cached_input_per_mtok": 0.005,
+    "context_window": 4194304,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-02",
+    "released_source": "https://docs.subq.ai/using-the-api/release-notes/",
+    "status": "Preview",
+    "open_source": false,
+    "parameters": null,
+    "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model, opened to everyone in public preview on December 2 2026 after a request-only early access that began November 11. It is the Preview build that the subq-savant-latest alias points to; SubQ Savant 1.5, released December 21, is the newer version at the same price. It reads up to 4M tokens (4,194,304) in one request, takes text, image and file input, supports function calling and structured outputs, and always reasons before it answers (low, high or max effort; reasoning bills as output). The rate is the same at any prompt length, with no long-context premium. Subquadratic sells it on its own pay-as-you-go API (model ID subq-savant-1.4), and it is also on Vercel AI Gateway. Priced at 50% off through January 3 2027 (5 PM PST); the full $0.10/$0.50 rate applies after that.",
+    "price_note": "Subquadratic's Models & pricing docs list subq-savant-1.4 at $0.05 input, $0.25 output and $0.005 cached input per 1M tokens, and Vercel AI Gateway charges the same. Its pricing page prints \"SubQ Savant\" without a version number, as \"Was $0.10, now $0.05\" input, \"Was $0.50, now $0.25\" output and \"Was $0.01, now $0.005\" cached input, under \"50% off through January 3rd, 5 PM PST\". The docs still showed the earlier December 27 end date on December 28, so we use the pricing page's date. Savant 1.4 opened to everyone on December 2 2026 at $0.10 / $0.50, was free for part of December until December 20, 11:59 PM PST, and has been 50% off since. We publish the rate you pay today; it doubles to $0.10 / $0.50 / $0.01 after January 3 2027, 5 PM PST (January 4, 01:00 UTC). Image input is billed separately at $0.10 per 1M tokens during the promo.",
+    "promo": true,
+    "promo_until": "2027-01-03",
+    "promo_price": {
+      "input_per_mtok": 0.05,
+      "output_per_mtok": 0.25,
+      "cached_input_per_mtok": 0.005
+    },
+    "availability_note": "Self-serve in public preview since December 2, 2026 on Subquadratic's pay-as-you-go API (model ID subq-savant-1.4, alias subq-savant-latest), and on Vercel AI Gateway as subquadratic/subq-savant-1.4.",
+    "pricing_url": "https://subq.ai/pricing",
+    "tags": [
+      "budget",
+      "long-context",
+      "reasoning",
+      "coding",
+      "agentic",
+      "multimodal",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-28",
+    "source": "verified",
+    "status_verified": "2026-12-28",
+    "status_source": "https://docs.subq.ai/using-the-api/models/",
+    "scheduled_price_change": {
+      "effective_at": "2027-01-04T01:00:00Z",
+      "announced_on": "2026-12-28",
+      "source_url": "https://subq.ai/pricing",
+      "reason": "Subquadratic's 50% launch discount on SubQ Savant was extended from December 27 to January 3 2027, 5 PM PST (the pricing page's promo markup ends 2027-01-04T01:00:00Z); the full pay-as-you-go rate applies from then",
+      "decided_in": "MOD-2227",
+      "set": {
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.01,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model, opened to everyone in public preview on December 2 2026 after a request-only early access that began November 11. It is the Preview build that the subq-savant-latest alias points to; SubQ Savant 1.5, released December 21, is the newer version at the same price. It reads up to 4M tokens (4,194,304) in one request, takes text, image and file input, supports function calling and structured outputs, and always reasons before it answers (low, high or max effort; reasoning bills as output). The rate is the same at any prompt length, with no long-context premium. Subquadratic sells it on its own pay-as-you-go API (model ID subq-savant-1.4), and it is also on Vercel AI Gateway. Priced at Subquadratic's full $0.10/$0.50 rate since January 4 2027 (01:00 UTC), when the 50% discount that ran through January 3 (5 PM PST) ended.",
+        "price_note": "Subquadratic's pricing page prints SubQ Savant pay-as-you-go at $0.10 input, $0.50 output and $0.01 cached input per 1M tokens, at the same price for any prompt length. It names no version number. Savant 1.4 opened to everyone on December 2 2026 at that rate, was free for part of December until December 20, 11:59 PM PST, and was then 50% off ($0.05 / $0.25 / $0.005) until January 3 2027, 5 PM PST (January 4, 01:00 UTC)."
+      }
+    }
   }
 ]

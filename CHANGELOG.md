@@ -8,6 +8,7 @@ links back to the provider's official pricing page on the site.
 
 - **Hydra 1 Flash** (Perplexity) launched — $0.15 in / $0.5 out per 1M tokens
 - **Guardian 1 Decider** (Perplexity) launched — $0.02 in / $0.0 out per 1M tokens
+- **SubQ Savant 1.4** (Subquadratic) launched — $0.05 in / $0.25 out per 1M tokens
 
 ## 2026-12-27
 

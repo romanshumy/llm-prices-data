@@ -273653,5 +273653,117 @@
         "sha": "b132b7f1b4"
       }
     ]
+  },
+  "subquadratic-subq-savant-1-4": {
+    "model": "SubQ Savant 1.4",
+    "provider": "Subquadratic",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.5,
+        "cached_input_per_mtok": 0.01,
+        "context_window": 4194304,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://web.archive.org/web/20261202162414/https://subq.ai/",
+        "captured_at": "2026-12-28T08:15:12Z",
+        "snapshot": "data/evidence/subquadratic-subq-savant-1-4/2026-12-02.txt",
+        "sha": "e4c5b1abec"
+      },
+      {
+        "date": "2026-12-11",
+        "input_per_mtok": 0.0,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": 0.0,
+        "context_window": 4194304,
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.1,
+            "new": 0.0,
+            "direction": "down",
+            "change_pct": -100.0
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.5,
+            "new": 0.0,
+            "direction": "down",
+            "change_pct": -100.0
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.01,
+            "new": 0.0,
+            "direction": "down",
+            "change_pct": -100.0
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://web.archive.org/web/20261211022622/https://subq.ai/",
+        "captured_at": "2026-12-28T08:15:12Z",
+        "snapshot": "data/evidence/subquadratic-subq-savant-1-4/2026-12-11.txt",
+        "sha": "10d97a8ceb"
+      },
+      {
+        "date": "2026-12-21",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.25,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 4194304,
+        "event": "price_increase",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.0,
+            "new": 0.05,
+            "direction": "up",
+            "change_pct": null
+          },
+          {
+            "field": "output_per_mtok",
+            "old": 0.0,
+            "new": 0.25,
+            "direction": "up",
+            "change_pct": null
+          },
+          {
+            "field": "cached_input_per_mtok",
+            "old": 0.0,
+            "new": 0.005,
+            "direction": "up",
+            "change_pct": null
+          }
+        ],
+        "detected_date": "2026-12-28",
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://web.archive.org/web/20261221113407/https://subq.ai/",
+        "captured_at": "2026-12-28T08:15:12Z",
+        "snapshot": "data/evidence/subquadratic-subq-savant-1-4/2026-12-21.txt",
+        "sha": "1cd842bc9d"
+      },
+      {
+        "date": "2026-12-28",
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.25,
+        "cached_input_per_mtok": 0.005,
+        "context_window": 4194304,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://subq.ai/pricing",
+        "captured_at": "2026-12-28T08:15:00Z",
+        "snapshot": "data/evidence/subquadratic-subq-savant-1-4/2026-12-28.txt",
+        "sha": "d7a5cc034a"
+      }
+    ]
   }
 }
