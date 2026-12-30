@@ -273670,5 +273670,101 @@
         "changes": []
       }
     ]
+  },
+  "nace-ai-drex-max-v2-5": {
+    "model": "Drex Max v2.5",
+    "provider": "Nace.AI",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "input_per_mtok": 0.035,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://www.nace.ai/blog/drex-max-v2-5",
+        "captured_at": "2026-12-30T14:19:23Z",
+        "snapshot": "data/evidence/nace-ai-drex-max-v2-5/2026-12-24.txt",
+        "sha": "4846cc9400"
+      },
+      {
+        "date": "2026-12-30",
+        "input_per_mtok": 0.035,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.nace.ai/docs/drex/reference/pricing",
+        "captured_at": "2026-12-30T14:23:19Z",
+        "snapshot": "data/evidence/nace-ai-drex-max-v2-5/2026-12-30.txt",
+        "sha": "b794b8e139"
+      }
+    ]
+  },
+  "nace-ai-drex-max-v2": {
+    "model": "Drex Max v2",
+    "provider": "Nace.AI",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://raw.githubusercontent.com/nace-ai/drex-browser-harness-pub/27a284a729eb82067e99ca37dc3f10f890e241da/src/drex.ts",
+        "captured_at": "2026-12-30T14:19:23Z",
+        "snapshot": "data/evidence/nace-ai-drex-max-v2/2026-12-11.txt",
+        "sha": "8f455edacc"
+      },
+      {
+        "date": "2026-12-24",
+        "input_per_mtok": 0.035,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "price_drop",
+        "changes": [
+          {
+            "field": "input_per_mtok",
+            "old": 0.04,
+            "new": 0.035,
+            "direction": "down",
+            "change_pct": -12.5
+          }
+        ],
+        "detected_date": "2026-12-30",
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://www.nace.ai/blog/drex-max-v2-5",
+        "captured_at": "2026-12-30T14:19:23Z",
+        "snapshot": "data/evidence/nace-ai-drex-max-v2/2026-12-24.txt",
+        "sha": "4846cc9400"
+      },
+      {
+        "date": "2026-12-30",
+        "input_per_mtok": 0.035,
+        "output_per_mtok": 0.0,
+        "cached_input_per_mtok": null,
+        "context_window": 262144,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.nace.ai/docs/drex/reference/pricing",
+        "captured_at": "2026-12-30T14:23:19Z",
+        "snapshot": "data/evidence/nace-ai-drex-max-v2/2026-12-30.txt",
+        "sha": "431dc404f9"
+      }
+    ]
   }
 }

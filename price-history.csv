@@ -16395,6 +16395,11 @@ moonshot-kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot,2026-12-27,snapshot,,0.3,1.2,0
 moonshot-kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot,2026-12-28,snapshot,,0.3,1.2,0.006
 moonshot-kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot,2026-12-29,snapshot,,0.3,1.2,0.006
 moonshot-kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot,2026-12-30,snapshot,,0.3,1.2,0.006
+nace-ai-drex-max-v2,Drex Max v2,Nace.AI,2026-12-11,backfill,verified,0.04,0.0,
+nace-ai-drex-max-v2,Drex Max v2,Nace.AI,2026-12-24,price_drop,verified,0.035,0.0,
+nace-ai-drex-max-v2,Drex Max v2,Nace.AI,2026-12-30,new_model,verified,0.035,0.0,
+nace-ai-drex-max-v2-5,Drex Max v2.5,Nace.AI,2026-12-24,backfill,verified,0.035,0.0,
+nace-ai-drex-max-v2-5,Drex Max v2.5,Nace.AI,2026-12-30,new_model,verified,0.035,0.0,
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-06-25,baseline,,0.6,3.6,
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-06-29,snapshot,,0.6,3.6,
 nvidia-llama-nemotron-ultra-253b,Llama Nemotron Ultra 253B,NVIDIA,2026-08-07,snapshot,,0.6,3.6,

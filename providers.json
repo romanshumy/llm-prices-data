@@ -495,5 +495,14 @@
     "url": "https://subq.ai/",
     "pricing_url": "https://subq.ai/pricing",
     "logo_color": "#2b3a67"
+  },
+  {
+    "id": "nace-ai",
+    "name": "Nace.AI",
+    "type": "commercial",
+    "description": "AI company in Palo Alto, California that builds Drex, a family of decision models. A Drex model reads text, documents or images with a set of typed questions and returns a probability for every allowed answer instead of writing text. Nace.AI sells Drex on its own self-serve API, next to Perception, its tools for parsing and extracting data from documents. Its founding year is not published here.",
+    "url": "https://www.nace.ai/",
+    "pricing_url": "https://console.nace.ai/docs/drex/reference/pricing",
+    "logo_color": "#000000"
   }
 ]

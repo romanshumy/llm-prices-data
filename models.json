@@ -13822,5 +13822,71 @@
         "price_note": "Subquadratic's pricing page prints SubQ Savant pay-as-you-go at $0.10 input, $0.50 output and $0.01 cached input per 1M tokens, at the same price for any prompt length. It names no version number. Savant 1.4 opened to everyone on December 2 2026 at that rate, was free for part of December until December 20, 11:59 PM PST, and was then 50% off ($0.05 / $0.25 / $0.005) until January 3 2027, 5 PM PST (January 4, 01:00 UTC)."
       }
     }
+  },
+  {
+    "id": "nace-ai-drex-max-v2-5",
+    "provider": "Nace.AI",
+    "model": "Drex Max v2.5",
+    "category": "budget",
+    "input_per_mtok": 0.035,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-24",
+    "released_source": "https://console.nace.ai/docs/drex/reference/models",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Nace.AI's decision model, released December 24, 2026. You send text, JSON or images with typed questions (yes/no, choice or score), and it returns a probability for every allowed answer instead of generated text. Nace.AI says it is built on Google's Gemma 4 31B and improves on Drex Max v2 most at knowing when it lacks the information to answer. One request can hold up to 262,144 tokens, counting the content, images and every question together. $0.035 per 1M input tokens; output tokens are not billed.",
+    "price_note": "Nace.AI's own pricing page lists drex-max-v2.5 at $0.035 per 1M input tokens and says output tokens are not billed, so the $0 output here is the maker's published rate, not a missing number. Image tokens count as input. There is no per-request or per-question fee.",
+    "availability_note": "Sold by Nace.AI on its own self-serve API (POST /v1/systemone) as drex-max-v2.5. The drex-latest alias and requests that name no model use this version.",
+    "pricing_url": "https://console.nace.ai/docs/drex/reference/pricing",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-30",
+    "source": "verified",
+    "promo": false,
+    "status_verified": "2026-12-30",
+    "status_source": "https://console.nace.ai/docs/drex/reference/models"
+  },
+  {
+    "id": "nace-ai-drex-max-v2",
+    "provider": "Nace.AI",
+    "model": "Drex Max v2",
+    "category": "budget",
+    "input_per_mtok": 0.035,
+    "output_per_mtok": 0.0,
+    "cached_input_per_mtok": null,
+    "context_window": 262144,
+    "modality": [
+      "text",
+      "image"
+    ],
+    "released": "2026-12-11",
+    "released_source": "https://console.nace.ai/docs/drex/reference/models",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Nace.AI's December 11, 2026 decision model, followed by Drex Max v2.5 on December 24. You send text, JSON or images with typed questions (yes/no, choice or score), and it returns a probability for every allowed answer instead of generated text. Nace.AI keeps v2 active for requests that name it, which suits teams that have tuned probability thresholds on its answers, and it also answers requests for Nace.AI's retired Drex models. One request can hold up to 262,144 tokens, counting the content, images and every question together. $0.035 per 1M input tokens; output tokens are not billed.",
+    "price_note": "Nace.AI's own pricing page lists drex-max-v2 at $0.035 per 1M input tokens, the same as Drex Max v2.5, and says output tokens are not billed, so the $0 output here is the maker's published rate, not a missing number. It cost $0.04 at launch. Image tokens count as input. There is no per-request or per-question fee.",
+    "availability_note": "Sold by Nace.AI on its own self-serve API (POST /v1/systemone) as drex-max-v2. Name that version to stay on it: the drex-latest alias points to Drex Max v2.5.",
+    "pricing_url": "https://console.nace.ai/docs/drex/reference/pricing",
+    "tags": [
+      "budget",
+      "multimodal"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-30",
+    "source": "verified",
+    "promo": false,
+    "status_verified": "2026-12-30",
+    "status_source": "https://console.nace.ai/docs/drex/reference/models"
   }
 ]

@@ -4,6 +4,11 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2026-12-30
+
+- **Drex Max v2.5** (Nace.AI) launched — $0.035 in / $0.0 out per 1M tokens
+- **Drex Max v2** (Nace.AI) launched — $0.035 in / $0.0 out per 1M tokens
+
 ## 2026-12-28
 
 - **Hydra 1 Flash** (Perplexity) launched — $0.15 in / $0.5 out per 1M tokens
