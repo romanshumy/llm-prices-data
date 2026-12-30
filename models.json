@@ -11796,10 +11796,10 @@
     ],
     "released": "2026-09-22",
     "released_source": "https://www.upstage.ai/blog/en/solar-mini-4",
-    "status": "Deprecated",
+    "status": "Retired",
     "open_source": false,
     "parameters": null,
-    "description": "Deprecated: from Dec 3 2026 (KST) Upstage routes the solar-mini-4 and solar-mini4 aliases to Solar Mini 4.5, and the pinned version solar-mini-4-260922 stops working after Dec 30 2026 (KST). Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. Upstage charges $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price.",
+    "description": "Retired by Upstage on Dec 30 2026 (KST). Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. The solar-mini-4 and solar-mini4 aliases have been served by Solar Mini 4.5 since Dec 3 2026. Last listed at $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price.",
     "pricing_url": "https://www.upstage.ai/pricing/api",
     "price_note": "Discounted pricing, per 1M tokens, exclusive of 10% VAT: input $0.05, cached input $0.005, output $0.20. This is 50% off Upstage's list price of $0.10 / $0.01 / $0.40, which its pricing page shows struck through beside the discounted figures. Upstage's schedule for this card has run the 50% rate since Oct 11 2026 with no end date. This rate applies only to requests naming solar-mini-4-260922. A request to the solar-mini-4 alias is now served by Solar Mini 4.5 and billed at that model's price.",
     "promo": true,
@@ -11814,35 +11814,18 @@
     "tags": [
       "budget",
       "caching",
-      "long-context"
+      "long-context",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-30",
     "source": "verified",
     "status_verified": "2026-12-07",
     "status_source": "https://console.upstage.ai/docs/models/history",
     "superseded_by": "upstage-solar-mini-4-5",
     "shutdown_date": "2026-12-30",
-    "availability_note": "Upstage is withdrawing Solar Mini 4. Since Dec 3 2026 (KST), requests naming solar-mini-4 or solar-mini4 are served by Solar Mini 4.5 (upstage-solar-mini-4-5), which Upstage names as the replacement. Solar Mini 4 itself is still reachable as solar-mini-4-260922 until Dec 30 2026 (KST), after which Upstage says requests naming it return an error; its pricing card reads 'End of service on 2026-12-30 (KST)'. OpenRouter no longer lists it. Read 2026-12-07.",
-    "scheduled_price_change": {
-      "effective_at": "2026-12-30T00:00:00Z",
-      "announced_on": "2026-12-07",
-      "source_url": "https://console.upstage.ai/docs/models/history",
-      "reason": "Upstage ends service for solar-mini-4-260922 on 2026-12-30 (KST)",
-      "decided_in": "MOD-2024",
-      "set": {
-        "status": "Retired",
-        "retired_on": "2026-12-30",
-        "tags": [
-          "budget",
-          "caching",
-          "long-context",
-          "retired"
-        ],
-        "description": "Retired by Upstage on Dec 30 2026 (KST). Upstage's compact Solar tier, a mixture-of-experts with just 3B active parameters for high-frequency, cost-sensitive agent work, with a 512K context window. The solar-mini-4 and solar-mini4 aliases have been served by Solar Mini 4.5 since Dec 3 2026. Last listed at $0.05/$0.20 per 1M tokens, half its $0.10/$0.40 list price.",
-        "availability_note": "Retired 2026-12-30: superseded by Solar Mini 4.5 (upstage-solar-mini-4-5). Upstage routed the solar-mini-4 and solar-mini4 aliases to Solar Mini 4.5 from Dec 3 2026 (KST) and ended service for the pinned version solar-mini-4-260922 on Dec 30 2026 (KST), after which requests naming it return an error."
-      }
-    }
+    "availability_note": "Retired 2026-12-30: superseded by Solar Mini 4.5 (upstage-solar-mini-4-5). Upstage routed the solar-mini-4 and solar-mini4 aliases to Solar Mini 4.5 from Dec 3 2026 (KST) and ended service for the pinned version solar-mini-4-260922 on Dec 30 2026 (KST), after which requests naming it return an error.",
+    "retired_on": "2026-12-30"
   },
   {
     "id": "upstage-solar-mini-4-5-preview",
