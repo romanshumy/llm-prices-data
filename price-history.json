@@ -275026,5 +275026,77 @@
         "changes": []
       }
     ]
+  },
+  "alibaba-qwen3-7-text-embedding": {
+    "model": "Qwen3.7-Text-Embedding",
+    "provider": "Alibaba",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": null,
+        "cached_input_per_mtok": null,
+        "context_window": 128000,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+        "captured_at": "2026-12-31T14:23:50Z",
+        "snapshot": "data/evidence/alibaba-qwen3-7-text-embedding/2026-12-03.txt",
+        "sha": "2b61da35f3"
+      },
+      {
+        "date": "2026-12-31",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": null,
+        "cached_input_per_mtok": null,
+        "context_window": 128000,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "captured_at": "2026-12-31T14:23:17Z",
+        "snapshot": "data/evidence/alibaba-qwen3-7-text-embedding/2026-12-31.txt",
+        "sha": "b3b738f25c"
+      }
+    ]
+  },
+  "alibaba-text-embedding-v4": {
+    "model": "text-embedding-v4",
+    "provider": "Alibaba",
+    "history": [
+      {
+        "date": "2026-09-09",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": null,
+        "cached_input_per_mtok": null,
+        "context_window": 8192,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "captured_at": "2026-12-31T14:23:50Z",
+        "snapshot": "data/evidence/alibaba-text-embedding-v4/2026-09-09.txt",
+        "sha": "b72fc5735b"
+      },
+      {
+        "date": "2026-12-31",
+        "input_per_mtok": 0.07,
+        "output_per_mtok": null,
+        "cached_input_per_mtok": null,
+        "context_window": 8192,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "captured_at": "2026-12-31T14:23:17Z",
+        "snapshot": "data/evidence/alibaba-text-embedding-v4/2026-12-31.txt",
+        "sha": "d6db321f3e"
+      }
+    ]
   }
 }

@@ -4,6 +4,11 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2026-12-31
+
+- **Qwen3.7-Text-Embedding** (Alibaba) launched — $0.07 in / $None out per 1M tokens
+- **text-embedding-v4** (Alibaba) launched — $0.07 in / $None out per 1M tokens
+
 ## 2026-12-30
 
 - **Drex Max v2.5** (Nace.AI) launched — $0.035 in / $0.0 out per 1M tokens

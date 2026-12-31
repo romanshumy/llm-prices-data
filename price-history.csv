@@ -1831,6 +1831,8 @@ alibaba-qwen3-7-plus,Qwen3.7-Plus,Alibaba,2026-12-28,snapshot,,0.4,1.6,
 alibaba-qwen3-7-plus,Qwen3.7-Plus,Alibaba,2026-12-29,snapshot,,0.4,1.6,
 alibaba-qwen3-7-plus,Qwen3.7-Plus,Alibaba,2026-12-30,snapshot,,0.4,1.6,
 alibaba-qwen3-7-plus,Qwen3.7-Plus,Alibaba,2026-12-31,snapshot,,0.4,1.6,
+alibaba-qwen3-7-text-embedding,Qwen3.7-Text-Embedding,Alibaba,2026-12-03,backfill,verified,0.07,,
+alibaba-qwen3-7-text-embedding,Qwen3.7-Text-Embedding,Alibaba,2026-12-31,new_model,verified,0.07,,
 alibaba-qwen3-8-2-4t-a95b,Qwen3.8-2.4T-A95B,Alibaba,2026-08-15,new_model,verified,2.0,6.0,
 alibaba-qwen3-8-2-4t-a95b,Qwen3.8-2.4T-A95B,Alibaba,2026-08-16,snapshot,,2.0,6.0,
 alibaba-qwen3-8-2-4t-a95b,Qwen3.8-2.4T-A95B,Alibaba,2026-10-02,snapshot,,2.0,6.0,
@@ -2634,6 +2636,8 @@ alibaba-qwq-plus,QwQ-Plus,Alibaba,2026-12-28,snapshot,,0.8,2.4,
 alibaba-qwq-plus,QwQ-Plus,Alibaba,2026-12-29,snapshot,,0.8,2.4,
 alibaba-qwq-plus,QwQ-Plus,Alibaba,2026-12-30,snapshot,,0.8,2.4,
 alibaba-qwq-plus,QwQ-Plus,Alibaba,2026-12-31,snapshot,,0.8,2.4,
+alibaba-text-embedding-v4,text-embedding-v4,Alibaba,2026-09-09,backfill,verified,0.07,,
+alibaba-text-embedding-v4,text-embedding-v4,Alibaba,2026-12-31,new_model,verified,0.07,,
 amazon-ergo-1-0,Ergo 1.0,Amazon,2026-12-05,new_model,verified,1.0,3.0,0.03
 amazon-ergo-1-0,Ergo 1.0,Amazon,2026-12-06,snapshot,,1.0,3.0,0.03
 amazon-ergo-1-0,Ergo 1.0,Amazon,2026-12-07,snapshot,,1.0,3.0,0.03

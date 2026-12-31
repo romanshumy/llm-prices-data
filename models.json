@@ -7383,6 +7383,68 @@
     "promo": false
   },
   {
+    "id": "alibaba-qwen3-7-text-embedding",
+    "provider": "Alibaba",
+    "model": "Qwen3.7-Text-Embedding",
+    "category": "embedding",
+    "input_per_mtok": 0.07,
+    "output_per_mtok": null,
+    "cached_input_per_mtok": null,
+    "context_window": 128000,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-07-31",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Alibaba's text embedding model based on Qwen3.7 (qwen3.7-text-embedding on Model Studio), for search, clustering and classification in 201 languages and dialects. Vectors run from 256 to 2,560 dimensions, 1,024 by default, and each input can be up to 128,000 tokens. $0.07 per 1M input tokens; output is not billed.",
+    "price_note": "Alibaba Model Studio International (Singapore) list price. The Global deployment scope and the China (Beijing) region list $0.069 per 1M instead, and Beijing bills batch calls at $0.035.",
+    "availability_note": "Released in Singapore on 2026-07-31. Alibaba's release list adds Virginia, Frankfurt, Tokyo, Hong Kong and Beijing on 2026-12-31.",
+    "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tags": [
+      "embedding"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-31",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "released_verified": "2026-12-31",
+    "status_verified": "2026-12-31",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+    "promo": false
+  },
+  {
+    "id": "alibaba-text-embedding-v4",
+    "provider": "Alibaba",
+    "model": "text-embedding-v4",
+    "category": "embedding",
+    "input_per_mtok": 0.07,
+    "output_per_mtok": null,
+    "cached_input_per_mtok": null,
+    "context_window": 8192,
+    "modality": [
+      "text"
+    ],
+    "released": "2025-08-25",
+    "status": "Current",
+    "open_source": false,
+    "parameters": null,
+    "description": "Alibaba's text embedding model from the Qwen3-Embedding series (text-embedding-v4 on Model Studio), for search, clustering and classification in more than 100 languages. Vectors run from 64 to 2,048 dimensions, 1,024 by default, and each input can be up to 8,192 tokens. $0.07 per 1M input tokens; output is not billed.",
+    "price_note": "Alibaba Model Studio International (Singapore) list price. Hong Kong lists the same $0.07 per 1M; the China (Beijing) region lists $0.072.",
+    "availability_note": "Released in Singapore on 2025-08-25, after the China (Beijing) region on 2025-06-05.",
+    "pricing_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tags": [
+      "embedding"
+    ],
+    "featured": false,
+    "last_updated": "2026-12-31",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "released_verified": "2026-12-31",
+    "status_verified": "2026-12-31",
+    "status_source": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+    "promo": false
+  },
+  {
     "id": "together-glm-5-3",
     "provider": "Together",
     "model": "GLM-5.3",
