@@ -4,6 +4,18 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2027-01-01
+
+- **Gemini 3.6 Flash** price change — input $0.75 → $1.50, output $3.75 → $7.50, cached input $0.075 → $0.15 per 1M tokens
+- **Gemini 3.8 Flash** price change — input $0.75 → $1.50, output $3.75 → $7.50, cached input $0.075 → $0.15 per 1M tokens
+- **Gemini 3.7 Flash** price change — input $0.75 → $1.50, output $3.75 → $7.50, cached input $0.075 → $0.15 per 1M tokens
+- **Jev 1.16** price change — input $0.021 → $0.042 per 1M tokens
+- **Summarize** price change — input $0.00 → $0.05 per 1M tokens
+- **Classify** price change — input $0.00 → $0.05 per 1M tokens
+- **Compress** price change — input $0.00 → $0.05 per 1M tokens
+- **Extract** price change — input $0.00 → $0.05 per 1M tokens
+- **Toolcall** price change — input $0.00 → $0.05 per 1M tokens
+
 ## 2026-12-31
 
 - **Qwen3.7-Text-Embedding** (Alibaba) launched — $0.07 in / $None out per 1M tokens
