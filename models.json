@@ -12617,6 +12617,41 @@
     "status_source": "https://docs.typesafe.ai/models"
   },
   {
+    "id": "apodex-flash-1-0",
+    "provider": "Apodex",
+    "model": "Apodex Flash 1.0",
+    "category": "budget",
+    "input_per_mtok": 0.15,
+    "output_per_mtok": 0.6,
+    "cached_input_per_mtok": 0.003,
+    "promo": false,
+    "price_note": "One flat rate across the full 1M context window: Apodex adds no surcharge for long prompts. Hosted tools such as web_search ($5 per 1,000 calls) are billed on top of tokens.",
+    "context_window": 1048576,
+    "modality": [
+      "text"
+    ],
+    "released": "2027-01-01",
+    "released_source": "https://www.apodex.com/flash",
+    "status": "Current",
+    "open_source": false,
+    "parameters": "200B (A7B)",
+    "description": "Apodex's text-only reasoning model for scientific research, coding and agentic work, launched on January 1, 2027 to replace Apodex 1.1 and Apodex 1.1 Mini. A Mixture-of-Experts model with about 200B total parameters and 7B active per token, a 1,048,576-token context window and up to 262,144 output tokens when streaming. Sold on Apodex's own API over OpenAI-compatible and Anthropic Messages endpoints at the same price; the weights are not available for download. Priced at $0.15 input / $0.003 cached / $0.60 output per 1M tokens.",
+    "pricing_url": "https://platform.apodex.ai/docs/pricing",
+    "tags": [
+      "budget",
+      "reasoning",
+      "long-context",
+      "caching",
+      "moe",
+      "agentic"
+    ],
+    "featured": false,
+    "last_updated": "2027-01-01",
+    "source": "verified",
+    "status_verified": "2027-01-01",
+    "status_source": "https://platform.apodex.ai/docs/pricing"
+  },
+  {
     "id": "apodex-apodex-1-1-mini",
     "provider": "Apodex",
     "model": "Apodex 1.1 Mini",
@@ -12632,21 +12667,25 @@
     ],
     "released": "2026-08-24",
     "released_source": "https://www.apodex.com/blog/apodex-1.1-scaling-agentic-intelligence-for-complex-work",
-    "status": "Current",
+    "status": "Retired",
     "open_source": true,
     "parameters": "35B",
-    "description": "Apodex's 35B open-weight (Apache-2.0) reasoning model, fine-tuned from Qwen3.5-35B-A3B for long-horizon research and agentic work — files, search, code execution and tool calls. Text only, 262,144-token context; it thinks before answering and bills those reasoning tokens as output. Served first-party over OpenAI-compatible and Anthropic Messages endpoints at the same price. Priced at $0.10 input / $0.01 cached / $1.00 output per 1M tokens.",
+    "description": "Retired by Apodex on January 1, 2027, when Apodex Flash 1.0 replaced it. Apodex's 35B open-weight (Apache-2.0) reasoning model, fine-tuned from Qwen3.5-35B-A3B for long-horizon research and agentic work — files, search, code execution and tool calls. Text only, 262,144-token context; it thinks before answering and bills those reasoning tokens as output. Was served first-party over OpenAI-compatible and Anthropic Messages endpoints at the same price. Last listed at $0.10 input / $0.01 cached / $1.00 output per 1M tokens.",
     "pricing_url": "https://platform.apodex.ai/docs/pricing",
     "tags": [
       "budget",
       "reasoning",
-      "open-source"
+      "open-source",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-11-23",
+    "last_updated": "2027-01-01",
     "source": "verified",
-    "status_verified": "2026-12-28",
-    "status_source": "https://platform.apodex.ai/docs/pricing"
+    "status_verified": "2027-01-01",
+    "status_source": "https://www.apodex.com/flash",
+    "retired_on": "2027-01-01",
+    "superseded_by": "apodex-flash-1-0",
+    "availability_note": "Retired 2027-01-01: superseded by Apodex Flash 1.0 (apodex-flash-1-0). Apodex now routes API calls that name apodex-1.1-mini to apodex-flash-1.0 and bills them at the Apodex Flash 1.0 price."
   },
   {
     "id": "apodex-apodex-1-1",
@@ -12664,20 +12703,24 @@
     ],
     "released": "2026-08-24",
     "released_source": "https://www.apodex.com/blog/apodex-1.1-scaling-agentic-intelligence-for-complex-work",
-    "status": "Current",
+    "status": "Retired",
     "open_source": false,
     "parameters": "397B",
-    "description": "Apodex's full 397B reasoning model, built for hard reasoning, long-context and quality-critical research work, and the model behind Apodex's own research workbench. Text only, 262,144-token context; it thinks before answering and bills those reasoning tokens as output. Served first-party over OpenAI-compatible and Anthropic Messages endpoints at the same price. Priced at $0.30 input / $0.03 cached / $3.00 output per 1M tokens.",
+    "description": "Retired by Apodex on January 1, 2027, when Apodex Flash 1.0 replaced it. Apodex's full 397B reasoning model, built for hard reasoning, long-context and quality-critical research work, and the model behind Apodex's own research workbench. Text only, 262,144-token context; it thinks before answering and bills those reasoning tokens as output. Was served first-party over OpenAI-compatible and Anthropic Messages endpoints at the same price. Last listed at $0.30 input / $0.03 cached / $3.00 output per 1M tokens.",
     "pricing_url": "https://platform.apodex.ai/docs/pricing",
     "tags": [
       "mid-tier",
-      "reasoning"
+      "reasoning",
+      "retired"
     ],
     "featured": false,
-    "last_updated": "2026-11-23",
+    "last_updated": "2027-01-01",
     "source": "verified",
-    "status_verified": "2026-12-28",
-    "status_source": "https://platform.apodex.ai/docs/pricing"
+    "status_verified": "2027-01-01",
+    "status_source": "https://www.apodex.com/flash",
+    "retired_on": "2027-01-01",
+    "superseded_by": "apodex-flash-1-0",
+    "availability_note": "Retired 2027-01-01: superseded by Apodex Flash 1.0 (apodex-flash-1-0). Apodex now routes API calls that name apodex-1.1 to apodex-flash-1.0 and bills them at the Apodex Flash 1.0 price."
   },
   {
     "id": "cloudflare-clef",

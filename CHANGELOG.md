@@ -15,6 +15,7 @@ links back to the provider's official pricing page on the site.
 - **Compress** price change — input $0.00 → $0.05 per 1M tokens
 - **Extract** price change — input $0.00 → $0.05 per 1M tokens
 - **Toolcall** price change — input $0.00 → $0.05 per 1M tokens
+- **Apodex Flash 1.0** (Apodex) launched — $0.15 in / $0.6 out per 1M tokens
 
 ## 2026-12-31
 

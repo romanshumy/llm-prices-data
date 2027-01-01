@@ -276535,5 +276535,26 @@
         "changes": []
       }
     ]
+  },
+  "apodex-flash-1-0": {
+    "model": "Apodex Flash 1.0",
+    "provider": "Apodex",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cached_input_per_mtok": 0.003,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://platform.apodex.ai/docs/pricing",
+        "captured_at": "2027-01-01T11:09:03Z",
+        "snapshot": "data/evidence/apodex-flash-1-0/2027-01-01.txt",
+        "sha": "ac8673e605"
+      }
+    ]
   }
 }

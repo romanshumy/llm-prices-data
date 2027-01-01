@@ -5027,6 +5027,7 @@ apodex-apodex-1-1-mini,Apodex 1.1 Mini,Apodex,2026-12-29,snapshot,,0.1,1.0,0.01
 apodex-apodex-1-1-mini,Apodex 1.1 Mini,Apodex,2026-12-30,snapshot,,0.1,1.0,0.01
 apodex-apodex-1-1-mini,Apodex 1.1 Mini,Apodex,2026-12-31,snapshot,,0.1,1.0,0.01
 apodex-apodex-1-1-mini,Apodex 1.1 Mini,Apodex,2027-01-01,snapshot,,0.1,1.0,0.01
+apodex-flash-1-0,Apodex Flash 1.0,Apodex,2027-01-01,new_model,verified,0.15,0.6,0.003
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-06-25,baseline,,0.07,0.07,
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-06-29,snapshot,,0.07,0.07,
 baichuan-m2-32b,Baichuan M2-32B,Baichuan,2026-10-03,snapshot,,0.07,0.07,
