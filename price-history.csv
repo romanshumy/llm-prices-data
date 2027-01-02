@@ -22346,6 +22346,8 @@ relace-search,Relace Search,Relace,2026-12-30,snapshot,,1.0,3.0,
 relace-search,Relace Search,Relace,2026-12-31,snapshot,,1.0,3.0,
 relace-search,Relace Search,Relace,2027-01-01,snapshot,,1.0,3.0,
 relace-search,Relace Search,Relace,2027-01-02,snapshot,,1.0,3.0,
+river-ai-river-1-base,River-1 Base,River AI,2027-01-01,backfill,verified,0.5,2.5,0.05
+river-ai-river-1-base,River-1 Base,River AI,2027-01-02,new_model,verified,0.5,2.5,0.05
 sakana-fugu-max,Fugu Max v1.0,Sakana AI,2026-09-11,new_model,verified,2.0,6.0,0.25
 sakana-fugu-max,Fugu Max v1.0,Sakana AI,2026-09-12,snapshot,,2.0,6.0,0.25
 sakana-fugu-max,Fugu Max v1.0,Sakana AI,2026-10-04,snapshot,,2.0,6.0,0.25

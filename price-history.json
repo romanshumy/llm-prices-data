@@ -277825,5 +277825,41 @@
         "changes": []
       }
     ]
+  },
+  "river-ai-river-1-base": {
+    "model": "River-1 Base",
+    "provider": "River AI",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 1048576,
+        "event": "backfill",
+        "changes": [],
+        "source": "verified",
+        "confidence": "unproven",
+        "evidence_url": "https://river.ai/changelog",
+        "captured_at": "2027-01-02T14:21:09Z",
+        "snapshot": "data/evidence/river-ai-river-1-base/2027-01-01.txt",
+        "sha": "4fa6be88d3"
+      },
+      {
+        "date": "2027-01-02",
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.5,
+        "cached_input_per_mtok": 0.05,
+        "context_window": 1048576,
+        "event": "new_model",
+        "changes": [],
+        "source": "verified",
+        "confidence": "verified",
+        "evidence_url": "https://console.river.ai/api/public/pricing",
+        "captured_at": "2027-01-02T14:23:58Z",
+        "snapshot": "data/evidence/river-ai-river-1-base/2027-01-02.txt",
+        "sha": "97077b4a4b"
+      }
+    ]
   }
 }

@@ -504,5 +504,14 @@
     "url": "https://www.nace.ai/",
     "pricing_url": "https://console.nace.ai/docs/drex/reference/pricing",
     "logo_color": "#000000"
+  },
+  {
+    "id": "river-ai",
+    "name": "River AI",
+    "type": "commercial",
+    "description": "US AI company that builds tools for training and serving models that organizations own. Its River-1 family is open-weight, starting with River-1 Base, a pretrained base model for developers to adapt. River sells it on its own self-serve API, next to training, reinforcement learning and inference for other makers' open models. Its founding year is not published here.",
+    "url": "https://river.ai/",
+    "pricing_url": "https://river.ai/pricing",
+    "logo_color": "#1f5f8b"
   }
 ]

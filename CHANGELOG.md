@@ -4,6 +4,10 @@ Newest first. Generated from the tracker's change detection; every price
 links back to the provider's official pricing page on the site.
 
 
+## 2027-01-02
+
+- **River-1 Base** (River AI) launched — $0.5 in / $2.5 out per 1M tokens
+
 ## 2027-01-01
 
 - **Gemini 3.6 Flash** price change — input $0.75 → $1.50, output $3.75 → $7.50, cached input $0.075 → $0.15 per 1M tokens

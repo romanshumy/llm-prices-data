@@ -13801,5 +13801,64 @@
     "promo": false,
     "status_verified": "2026-12-30",
     "status_source": "https://console.nace.ai/docs/drex/reference/models"
+  },
+  {
+    "id": "river-ai-river-1-base",
+    "provider": "River AI",
+    "model": "River-1 Base",
+    "category": "mid-tier",
+    "input_per_mtok": 0.5,
+    "output_per_mtok": 2.5,
+    "cached_input_per_mtok": 0.05,
+    "context_window": 1048576,
+    "modality": [
+      "text"
+    ],
+    "released": "2026-12-31",
+    "released_source": "https://river.ai/river-1-base",
+    "status": "Current",
+    "open_source": true,
+    "parameters": "2.66T (A52.8B)",
+    "description": "River AI's open-weight base model, announced December 31, 2026 and sold on River's API since January 1, 2027. It is pretrained only, not a chat or instruction-tuned model: it continues raw text or code, and has no chat template, reasoning mode or function calling. A Mixture-of-Experts model with 2.66 trillion total parameters and 52.8B active per token, text only, with a 1,048,576-token context window and up to 131,072 output tokens. River serves it only through its Completions API (POST /v1/completions). The weights are on Hugging Face under River's own license, which requires models built on it to keep \"River\" in their name. Priced at 50% off through January 8, 2027; the regular $1.00 input / $0.10 cached / $5.00 output per 1M tokens applies from January 9.",
+    "price_note": "River's pricing page lists River-1-Base at $1.00 input / $0.10 cached / $5.00 output per 1M tokens with a \"50% off\" badge, and says that price is before the discount and the offer runs through January 8. River's public price feed gives the discounted rate it bills now: $0.50 / $0.05 / $2.50. That is the rate shown here. The offer ends at midnight in California (January 9, 08:00 UTC). There is no separate fee for writing to the cache. River says its rates are subject to change.",
+    "promo": true,
+    "promo_until": "2027-01-08",
+    "promo_price": {
+      "input_per_mtok": 0.5,
+      "output_per_mtok": 2.5,
+      "cached_input_per_mtok": 0.05
+    },
+    "availability_note": "Sold on River AI's own pay-as-you-go API (model ID river/River-1-Base, Completions API only) and on OpenRouter as river/river-1-base, served by River itself.",
+    "pricing_url": "https://console.river.ai/api/public/pricing",
+    "price_unit": "per_1m_tokens",
+    "tags": [
+      "mid-tier",
+      "open-weights",
+      "moe",
+      "long-context",
+      "caching"
+    ],
+    "featured": false,
+    "last_updated": "2027-01-02",
+    "source": "verified",
+    "status_verified": "2027-01-02",
+    "status_source": "https://docs.river.ai/guides/inference-models/",
+    "scheduled_price_change": {
+      "effective_at": "2027-01-09T08:00:00Z",
+      "announced_on": "2027-01-02",
+      "source_url": "https://river.ai/pricing",
+      "reason": "River AI's 50% offer on River-1-Base runs through January 8, 2027 (the pricing page's code ends it at 2027-01-09T00:00 in California, 08:00Z); the regular price applies from then",
+      "decided_in": "MOD-2283",
+      "set": {
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 5.0,
+        "cached_input_per_mtok": 0.1,
+        "promo": false,
+        "promo_until": null,
+        "promo_price": null,
+        "description": "River AI's open-weight base model, announced December 31, 2026 and sold on River's API since January 1, 2027. It is pretrained only, not a chat or instruction-tuned model: it continues raw text or code, and has no chat template, reasoning mode or function calling. A Mixture-of-Experts model with 2.66 trillion total parameters and 52.8B active per token, text only, with a 1,048,576-token context window and up to 131,072 output tokens. River serves it only through its Completions API (POST /v1/completions). The weights are on Hugging Face under River's own license, which requires models built on it to keep \"River\" in their name. Priced at River's regular $1.00/$5.00 rate since January 9, 2027, when a 50% offer ended.",
+        "price_note": "River's pricing page lists River-1-Base at $1.00 input / $0.10 cached / $5.00 output per 1M tokens. Through January 8, 2027 River billed it at 50% off ($0.50 / $0.05 / $2.50). There is no separate fee for writing to the cache. River says its rates are subject to change."
+      }
+    }
   }
 ]
